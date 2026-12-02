@@ -1,0 +1,582 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>English Quest</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap">
+<style>
+/* Layout: menu lateral fixo + coluna principal com barra superior. Início = cena do herói, cartão "continuar", anel de progresso e 5 áreas de estudo. */
+:root{
+  color-scheme:dark;
+  --bg:#0e0a1f;
+  --bg-2:#130e2b;
+  --surface:#1a1338;
+  --surface-2:#241a4d;
+  --line:rgba(167,139,250,.2);
+  --text:#f2eeff;
+  --muted:#a9a1c9;
+  --accent:#7c3aed;
+  --accent-2:#a78bfa;
+  --accent-soft:#ddd6fe;
+  --flame:#fb923c;
+  --font-display:'Sora','Segoe UI',system-ui,sans-serif;
+  --font-body:'Inter','Segoe UI',system-ui,-apple-system,sans-serif;
+  --gutter:16px;
+}
+@media (min-width:900px){:root{--gutter:32px}}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 var(--font-body);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3,h4{font-family:var(--font-display);margin:0;line-height:1.2;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent-soft);outline-offset:2px}
+.muted{color:var(--muted)}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ic-lg{width:28px;height:28px}
+.ic-fill{fill:currentColor;stroke:none}
+
+/* App shell */
+.app{display:grid;grid-template-columns:minmax(0,1fr)}
+.sidebar{position:fixed;inset:0 auto 0 0;width:min(288px,86vw);z-index:40;background:var(--bg-2);border-right:1px solid var(--line);transform:translateX(-102%);visibility:hidden;transition:transform .2s ease,visibility 0s .2s}
+.sidebar.open{transform:none;visibility:visible;transition:transform .2s ease}
+.sidebar-in{height:100%;overflow-y:auto;display:flex;flex-direction:column;gap:22px;padding:calc(20px + env(safe-area-inset-top,0px)) 14px 20px max(16px,env(safe-area-inset-left,0px))}
+.scrim{position:fixed;inset:0;z-index:35;background:rgba(5,3,15,.6)}
+@media (min-width:900px){
+  .app{grid-template-columns:248px minmax(0,1fr)}
+  .sidebar{position:static;width:auto;transform:none;visibility:visible;z-index:auto}
+  .sidebar-in{position:sticky;top:0;height:100vh;padding-top:20px}
+  .menu-btn,.scrim,.top-brand{display:none!important}
+}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(124,58,237,.24);border:1px solid var(--line);color:var(--accent-soft)}
+.brand strong{display:block;font:700 1.05rem var(--font-display)}
+.brand span{display:block;font-size:.75rem;color:var(--muted)}
+.nav{display:grid;gap:4px}
+.nav-item{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 12px;border-radius:12px;border:1px solid transparent;text-decoration:none;color:var(--muted);font-weight:500}
+.nav-item:hover{color:var(--text);background:rgba(167,139,250,.08)}
+.nav-item.active{color:#fff;background:rgba(124,58,237,.26);border-color:rgba(167,139,250,.45)}
+.side-art{margin-top:auto;align-self:center;width:100%;max-width:190px;height:auto;-webkit-mask-image:radial-gradient(ellipse at 50% 55%,#000 48%,transparent 100%);mask-image:radial-gradient(ellipse at 50% 55%,#000 48%,transparent 100%)}
+
+/* Top bar */
+.topbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg)}
+.topbar-in{display:flex;align-items:center;gap:12px;padding:12px max(var(--gutter),env(safe-area-inset-right,0px)) 12px max(var(--gutter),env(safe-area-inset-left,0px))}
+.menu-btn{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center;cursor:pointer}
+.top-brand{font:700 1rem var(--font-display)}
+.top-right{margin-left:auto;display:flex;align-items:center;gap:12px}
+.streak{display:flex;align-items:center;gap:10px;padding:6px 16px 6px 10px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
+.streak .ic{width:26px;height:26px;color:var(--flame)}
+.streak small{display:block;font-size:.7rem;color:var(--muted);line-height:1.2}
+.streak strong{display:block;font:700 .95rem var(--font-display);line-height:1.2;font-variant-numeric:tabular-nums}
+.avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--surface-2);border:1px solid var(--line);color:var(--accent-soft)}
+
+/* Content */
+.content{max-width:1120px;margin-inline:auto;padding:8px max(var(--gutter),env(safe-area-inset-right,0px)) 56px max(var(--gutter),env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:24px}
+.state-msg{padding:48px 0;color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+.page-head{display:grid;gap:6px}
+.page-head h1{font-size:clamp(1.5rem,4vw,2rem)}
+.lead{color:var(--muted)}
+.sec-title{font:600 1.125rem var(--font-display)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:12px;border:1px solid transparent;font-weight:600;cursor:pointer;color:#fff;text-decoration:none;background:linear-gradient(180deg,#7c3aed,#6d28d9);box-shadow:0 6px 20px rgba(124,58,237,.32)}
+.btn:hover{filter:brightness(1.1)}
+.btn[disabled]{opacity:.4;cursor:not-allowed;box-shadow:none;filter:none}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--text);box-shadow:none}
+.btn-ghost:hover{background:rgba(167,139,250,.1)}
+.btn-sm{min-height:38px;padding:0 14px;font-size:.85rem}
+.btn-lg{min-height:54px;padding:0 36px;font-size:1.05rem}
+
+.bar{flex:1;min-width:0;height:8px;border-radius:999px;background:rgba(167,139,250,.16);overflow:hidden}
+.bar>span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#7c3aed,#a78bfa)}
+.bar-row{display:flex;align-items:center;gap:12px}
+.pct{min-width:3.2ch;text-align:right;color:var(--muted);font-size:.875rem;font-variant-numeric:tabular-nums}
+
+/* Home */
+.hero{position:relative;border-radius:18px;overflow:hidden;min-height:240px;border:1px solid var(--line);background:#1a1140}
+.hero-art{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:74% 60%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,10,31,.8),rgba(14,10,31,.2) 62%,transparent)}
+.hero-copy{position:relative;z-index:1;display:grid;gap:10px;align-content:center;min-height:240px;padding:28px clamp(18px,4vw,36px)}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.6rem);font-weight:700}
+.hero p{color:#e2dbfa;max-width:34ch}
+.hero-bar{width:56px;height:4px;border-radius:4px;background:var(--accent-2)}
+@media (max-width:640px){.hero,.hero-copy{min-height:290px}.hero-copy{align-content:end}.hero::after{background:linear-gradient(to top,rgba(14,10,31,.9),rgba(14,10,31,.15) 65%,transparent)}.hero-art{object-position:80% 30%}}
+.home-row{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.home-row{grid-template-columns:minmax(0,1fr) 260px}}
+.home-col{display:grid;gap:12px;align-content:start}
+.cont{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center}
+@media (max-width:520px){.cont{grid-template-columns:auto minmax(0,1fr)}.cont .btn{grid-column:1/-1}}
+.cont-ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(124,58,237,.22);color:var(--accent-soft)}
+.cont-main{min-width:0;display:grid;gap:6px}
+.cont-main h3{font-size:1.1rem}
+.prog{display:grid;gap:4px;justify-items:center;text-align:center}
+.prog h3{font-size:1rem}
+.ring-wrap{position:relative;width:132px;height:132px;margin:8px 0 4px}
+.ring{width:100%;height:100%}
+.ring-c{position:absolute;inset:0;display:grid;place-items:center;font:700 1.9rem var(--font-display);font-variant-numeric:tabular-nums}
+.areas{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:620px){.areas{grid-template-columns:repeat(2,minmax(0,1fr))}.area:last-child{grid-column:1/-1}}
+@media (min-width:1100px){.areas{grid-template-columns:repeat(6,minmax(0,1fr))}.area{grid-column:span 2}.area:nth-child(n+4){grid-column:span 3}}
+.area{display:flex;flex-direction:column;gap:6px;padding:18px 18px 0;overflow:hidden;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:16px;transition:border-color .15s,transform .15s}
+.area:hover{border-color:rgba(167,139,250,.55);transform:translateY(-2px)}
+.area .ic{width:28px;height:28px;color:var(--accent-2)}
+.area h3{font-size:1.1rem;margin-top:4px}
+.area p{color:var(--muted);font-size:.875rem}
+.area .bar-row{margin-top:8px}
+.scene{display:block;width:calc(100% + 36px);max-width:none;height:130px;margin:12px -18px 0;object-fit:cover;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 38%);mask-image:linear-gradient(to bottom,transparent,#000 38%)}
+
+/* Category page */
+.cat-head{display:flex;align-items:center;gap:16px}
+.cat-ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:rgba(124,58,237,.22);color:var(--accent-soft);flex:none}
+.cat-prog{display:grid;gap:8px}
+.cat-prog small{color:var(--muted)}
+.learn{display:grid;gap:16px;justify-items:start}
+.learn h2{font-size:1.25rem}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.result-ic{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(52,211,153,.16);color:#6ee7b7}
+.result{display:grid;gap:12px;justify-items:start}
+.word-card{display:grid;gap:22px}
+.word-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.step{color:var(--muted);font-size:.875rem}
+.dots{display:flex;gap:10px}
+.dot{position:relative;width:12px;height:12px;border-radius:50%;border:0;padding:0;background:rgba(167,139,250,.3);cursor:pointer}
+.dot::after{content:"";position:absolute;inset:-8px}
+.dot.on{background:var(--accent-2)}
+.word-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.word{font-size:clamp(2rem,6vw,2.75rem);font-weight:700;overflow-wrap:anywhere}
+.word:focus{outline:none}
+.chip{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-soft);background:rgba(124,58,237,.2);padding:3px 10px;border-radius:999px}
+.sec h4{font:600 .75rem var(--font-body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.meanings{margin:0;padding-left:1.2em;display:grid;gap:2px}
+.br-main{font:600 1.25rem var(--font-body);color:var(--accent-soft);overflow-wrap:anywhere}
+.legend{color:var(--muted);font-size:.8125rem;margin-top:6px}
+.ex{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.ex li{padding:12px 14px;border-radius:12px;background:var(--bg-2);border:1px solid var(--line)}
+.ex .en{font-weight:500}
+.ex .pt{color:var(--muted);font-size:.9rem;margin-top:2px}
+.word-nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* Vocabulary */
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--muted);font-weight:600;cursor:pointer}
+.tab.active{background:rgba(124,58,237,.24);color:#fff;border-color:rgba(167,139,250,.5)}
+.count{margin-left:6px;font-variant-numeric:tabular-nums;opacity:.85}
+.filters{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.filters{grid-template-columns:minmax(0,1fr) 220px}}
+.field{display:grid;gap:6px;font-size:.8125rem;color:var(--muted)}
+.field input,.field select{width:100%;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--text)}
+.vlist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.vrow{background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.vrow-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:6px 8px 6px 4px}
+.vrow-main{flex:1 1 220px;min-width:0;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;text-align:left;background:none;border:0;padding:8px 12px;border-radius:10px;cursor:pointer}
+.vrow-main::after{content:"";width:8px;height:8px;margin-left:auto;align-self:center;flex:none;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg)}
+.vrow-main[aria-expanded="true"]::after{transform:rotate(-135deg)}
+.vw{font:600 1.05rem var(--font-display);overflow-wrap:anywhere}
+.vtag{font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-soft);background:rgba(124,58,237,.2);padding:2px 8px;border-radius:999px}
+.vpt{color:var(--muted);min-width:0;overflow-wrap:anywhere}
+.vrow-body{display:grid;gap:16px;margin:4px 16px 0;padding:16px 0 18px;border-top:1px solid var(--line)}
+.empty{padding:28px 20px;border-radius:14px;border:1px dashed var(--line);color:var(--muted);display:grid;gap:12px;justify-items:start}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3 4.5v14c4 0 7 .5 9 2 2-1.5 5-2 9-2v-14c-4 0-7 .5-9 2z"/><path d="M12 6.5v14"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.5"/><circle cx="8" cy="17" r="2.5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.2-4.6A8 8 0 1 1 21 12z"/></symbol>
+    <symbol id="i-library" viewBox="0 0 24 24"><rect x="4" y="4" width="5" height="16" rx="1"/><rect x="11" y="4" width="5" height="16" rx="1"/><path d="m18 6.2 3 .8-3.5 13-3-.8z"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2.2 1-3.6 2.2-4.8.2 1.8.9 2.8 2 3.2C11.6 8.2 10.8 5 12 2z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></symbol>
+    <symbol id="i-gamepad" viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="11" rx="5"/><path d="M7.5 10v5M5 12.5h5"/><circle cx="15.5" cy="11.5" r=".8"/><circle cx="18" cy="13.5" r=".8"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  </defs>
+</svg>
+
+<div class="app">
+  <aside class="sidebar" id="sidebar" aria-label="Menu principal">
+    <div class="sidebar-in">
+      <div class="brand">
+        <div class="brand-mark"><svg class="ic ic-lg" aria-hidden="true"><use href="#i-gamepad"/></svg></div>
+        <div><strong>English Quest</strong><span>Aprenda Inglês Jogando</span></div>
+      </div>
+      <nav class="nav" aria-label="Seções">
+        <a class="nav-item" href="#inicio" data-route="inicio"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg>Início</a>
+        <a class="nav-item" href="#verbos" data-route="verbos"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg>Verbos</a>
+        <a class="nav-item" href="#substantivos" data-route="substantivos"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>Substantivos</a>
+        <a class="nav-item" href="#preposicoes" data-route="preposicoes"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg>Preposições</a>
+        <a class="nav-item" href="#adjetivos" data-route="adjetivos"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg>Adjetivos</a>
+        <a class="nav-item" href="#expressoes" data-route="expressoes"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Expressões</a>
+        <a class="nav-item" href="#vocabulario" data-route="vocabulario"><svg class="ic" aria-hidden="true"><use href="#i-library"/></svg>Vocabulário</a>
+      </nav>
+      <img class="side-art" src="img/sword.webp" alt="" aria-hidden="true" width="560" height="465" decoding="async">
+    </div>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <div class="main-col">
+    <header class="topbar">
+      <div class="topbar-in">
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="sidebar"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
+        <div class="top-brand">English Quest</div>
+        <div class="top-right">
+          <div class="streak">
+            <svg class="ic ic-fill" aria-hidden="true"><use href="#i-flame"/></svg>
+            <div><small>Sequência</small><strong id="streakVal">0 dias</strong></div>
+          </div>
+          <div class="avatar" aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg></div>
+        </div>
+      </div>
+    </header>
+    <main class="content" id="main"><p class="state-msg">Carregando palavras…</p></main>
+  </div>
+</div>
+
+<script id="core">
+const EQ = (() => {
+  const norm = s => String(s == null ? '' : s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+  const dayKey = d => {
+    const y = d.getFullYear(), m = String(d.getMonth() + 1).padStart(2, '0'), dd = String(d.getDate()).padStart(2, '0');
+    return y + '-' + m + '-' + dd;
+  };
+  const streak = (days, today) => {
+    const set = new Set(days);
+    const cur = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+    if (!set.has(dayKey(cur))) cur.setDate(cur.getDate() - 1);
+    let n = 0;
+    while (set.has(dayKey(cur))) { n++; cur.setDate(cur.getDate() - 1); }
+    return n;
+  };
+  const shuffle = (arr, rnd) => {
+    rnd = rnd || Math.random;
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(rnd() * (i + 1));
+      const t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  };
+  const pick = (entries, learned, n, rnd) => shuffle(entries.filter(e => !learned[e.id]), rnd).slice(0, n == null ? 5 : n);
+  const pct = (a, b) => {
+    if (!b) return 0;
+    const p = Math.round(a / b * 100);
+    return a < b ? Math.min(p, 99) : p;
+  };
+  const matches = (e, q) => {
+    const n = norm(q);
+    if (!n) return true;
+    return norm(e.w).includes(n) || e.pt.some(p => norm(p).includes(n));
+  };
+  return { norm, dayKey, streak, shuffle, pick, pct, matches };
+})();
+</script>
+
+<script id="app">
+(function () {
+  'use strict';
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const pl = (n, a, b) => n === 1 ? a : b;
+  const icon = (id, cls) => '<svg class="' + (cls || 'ic') + '" aria-hidden="true"><use href="#' + id + '"/></svg>';
+
+  const CATS = [
+    { key: 'verbos', name: 'Verbos', icon: 'i-book', desc: 'Aprenda e amplie seu repertório de verbos', scene: 'ruins' },
+    { key: 'substantivos', name: 'Substantivos', icon: 'i-layers', desc: 'Construa um vocabulário sólido', scene: 'tree' },
+    { key: 'preposicoes', name: 'Preposições', icon: 'i-link', desc: 'Entenda o uso das preposições em contexto', scene: 'arch' },
+    { key: 'adjetivos', name: 'Adjetivos', icon: 'i-sliders', desc: 'Descreva pessoas, coisas e situações', scene: 'valley' },
+    { key: 'expressoes', name: 'Expressões', icon: 'i-chat', desc: 'Frases prontas do inglês cotidiano', scene: 'castle' }
+  ];
+  const ROUTES = ['inicio'].concat(CATS.map(c => c.key), ['vocabulario']);
+
+  /* ---------- State (saved in this browser) ---------- */
+  const KEY = 'englishquest.v1';
+  function blank() { return { learned: {}, sessions: {}, days: [], last: null }; }
+  function readState() {
+    try {
+      const raw = localStorage.getItem(KEY);
+      if (raw) {
+        const s = JSON.parse(raw) || {};
+        return {
+          learned: (s.learned && typeof s.learned === 'object') ? s.learned : {},
+          sessions: (s.sessions && typeof s.sessions === 'object') ? s.sessions : {},
+          days: Array.isArray(s.days) ? s.days.filter(d => typeof d === 'string') : [],
+          last: typeof s.last === 'string' ? s.last : null
+        };
+      }
+    } catch (e) { /* storage unavailable: keep in memory */ }
+    return blank();
+  }
+  let state = readState();
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* ignore */ } }
+  const ui = { idx: {}, result: {}, vocab: { tab: 'nao', q: '', cat: 'all', open: {} } };
+
+  /* ---------- Data ---------- */
+  let DATA = {}, ALL = [], BYID = {}, loadState = 'loading';
+  async function loadData() {
+    loadState = 'loading'; render();
+    try {
+      const res = await Promise.all(CATS.map(async c => {
+        const r = await fetch('words/' + c.key + '.json');
+        if (!r.ok) throw new Error('http ' + r.status);
+        const arr = await r.json();
+        return [c.key, arr.map(e => Object.assign({}, e, { id: c.key + ':' + e.w, cat: c.key }))];
+      }));
+      DATA = {}; ALL = []; BYID = {};
+      res.forEach(pair => { DATA[pair[0]] = pair[1]; pair[1].forEach(e => { ALL.push(e); BYID[e.id] = e; }); });
+      loadState = 'ready';
+    } catch (err) { loadState = 'error'; }
+    render();
+  }
+
+  const learnedCount = k => DATA[k].filter(e => state.learned[e.id]).length;
+  const totalLearned = () => ALL.filter(e => state.learned[e.id]).length;
+  function activeSession(k) {
+    const ids = state.sessions[k];
+    if (!Array.isArray(ids)) return [];
+    const list = ids.map(i => BYID[i]).filter(e => e && !state.learned[e.id]);
+    if (!list.length && ids.length) { delete state.sessions[k]; save(); }
+    return list;
+  }
+  function addDay() {
+    const k = EQ.dayKey(new Date());
+    if (!state.days.includes(k)) state.days = state.days.concat(k).slice(-400);
+  }
+  function startSession(k) {
+    const chosen = EQ.pick(DATA[k], state.learned, 5);
+    if (!chosen.length) return;
+    state.sessions[k] = chosen.map(e => e.id);
+    state.last = k; save();
+    ui.idx[k] = 0; delete ui.result[k];
+    render();
+  }
+  function finishSession(k) {
+    const s = activeSession(k);
+    const now = Date.now();
+    s.forEach((e, i) => { state.learned[e.id] = now + i; });
+    addDay();
+    delete state.sessions[k];
+    state.last = k; save();
+    ui.result[k] = { n: s.length };
+    render();
+  }
+  function toggleLearned(id) {
+    if (state.learned[id]) delete state.learned[id];
+    else { state.learned[id] = Date.now(); addDay(); }
+    save(); renderChrome(); renderVocabList();
+  }
+
+  /* ---------- Pieces ---------- */
+  const bar = (p, label) => '<div class="bar" role="progressbar" aria-label="' + esc(label) + '" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + p + '"><span style="width:' + p + '%"></span></div>';
+
+  function ring(p) {
+    const r = 44, c = 2 * Math.PI * r;
+    const arc = p > 0 ? '<circle cx="60" cy="60" r="' + r + '" fill="none" stroke="url(#rg)" stroke-width="10" stroke-linecap="round" stroke-dasharray="' + (c * p / 100).toFixed(1) + ' ' + c.toFixed(1) + '" transform="rotate(-90 60 60)"/>' : '';
+    return '<svg class="ring" viewBox="0 0 120 120" role="img" aria-label="' + p + '% concluído"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient></defs><circle cx="60" cy="60" r="' + r + '" fill="none" stroke="rgba(167,139,250,.16)" stroke-width="10"/>' + arc + '</svg>';
+  }
+
+  const SCENE_POS = { ruins: '50% 100%', tree: '50% 85%', arch: '50% 100%', valley: '50% 90%', castle: '50% 45%' };
+  function scene(kind) {
+    return '<img class="scene" src="img/' + kind + '.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" style="object-position:' + (SCENE_POS[kind] || '50% 100%') + '">';
+  }
+
+  const HERO = '<img class="hero-art" src="img/hero.webp" alt="" aria-hidden="true" decoding="async" fetchpriority="high">';
+
+  function wordBody(e) {
+    return '<div class="sec"><h4>Significado</h4><ul class="meanings">' + e.pt.map(p => '<li>' + esc(p) + '</li>').join('') + '</ul></div>' +
+      '<div class="sec"><h4>Pronúncia aproximada para brasileiros</h4><p class="br-main">' + esc(e.br) + '</p><p class="legend">Letra maiúscula marca a sílaba mais forte. th e dh: língua entre os dentes. h: sopro suave, como um r fraco.</p></div>' +
+      (e.ex.length ? '<div class="sec"><h4>Frases de exemplo</h4><ol class="ex">' + e.ex.map(x => '<li><p class="en" lang="en">' + esc(x.en) + '</p><p class="pt">' + esc(x.pt) + '</p></li>').join('') + '</ol></div>' : '');
+  }
+
+  /* ---------- Views ---------- */
+  function continueTarget() {
+    const incomplete = c => learnedCount(c.key) < DATA[c.key].length;
+    let c = CATS.find(x => x.key === state.last);
+    if (!c || !incomplete(c)) c = CATS.find(incomplete);
+    return c || null;
+  }
+
+  function viewHome() {
+    const total = ALL.length, got = totalLearned(), p = EQ.pct(got, total);
+    const cont = continueTarget();
+    let contCard;
+    if (cont) {
+      const t = DATA[cont.key].length, g = learnedCount(cont.key), pc = EQ.pct(g, t), s = activeSession(cont.key).length;
+      const sub = s ? 'Sessão em andamento · ' + s + ' ' + pl(s, 'palavra', 'palavras') : g + ' de ' + t + ' palavras aprendidas';
+      const label = s || g ? 'Continuar' : 'Começar';
+      contCard = '<div class="card cont"><div class="cont-ic">' + icon(cont.icon, 'ic ic-lg') + '</div><div class="cont-main"><h3>' + esc(cont.name) + '</h3><p class="muted">' + sub + '</p><div class="bar-row">' + bar(pc, 'Progresso em ' + cont.name) + '<span class="pct">' + pc + '%</span></div></div><a class="btn" href="#' + cont.key + '">' + icon('i-play', 'ic ic-fill') + label + '</a></div>';
+    } else {
+      contCard = '<div class="card cont"><div class="cont-ic">' + icon('i-check', 'ic ic-lg') + '</div><div class="cont-main"><h3>Tudo concluído</h3><p class="muted">Você aprendeu todas as palavras disponíveis.</p></div><a class="btn btn-ghost" href="#vocabulario">Ver vocabulário</a></div>';
+    }
+    const areas = CATS.map(c => {
+      const t = DATA[c.key].length, g = learnedCount(c.key), pc = EQ.pct(g, t);
+      return '<a class="area" href="#' + c.key + '">' + icon(c.icon) + '<h3>' + esc(c.name) + '</h3><p>' + esc(c.desc) + '</p><div class="bar-row">' + bar(pc, 'Progresso em ' + c.name) + '<span class="pct">' + pc + '%</span></div><p class="muted">' + g + ' de ' + t + ' ' + pl(g, 'palavra', 'palavras') + '</p>' + scene(c.scene) + '</a>';
+    }).join('');
+    return '<section class="hero">' + HERO + '<div class="hero-copy"><h1>Sua Jornada no Inglês</h1><p>Aprenda, pratique e evolua no seu ritmo.</p><span class="hero-bar"></span></div></section>' +
+      '<div class="home-row"><div class="home-col"><h2 class="sec-title">Continuar Aprendendo</h2>' + contCard + '</div>' +
+      '<div class="home-col"><h2 class="sec-title">Seu Progresso</h2><div class="card prog"><div class="ring-wrap">' + ring(p) + '<div class="ring-c">' + p + '%</div></div><p class="muted">' + got + ' / ' + total + ' palavras</p></div></div></div>' +
+      '<section class="home-col"><h2 class="sec-title">Áreas de Estudo</h2><div class="areas">' + areas + '</div></section>';
+  }
+
+  function sessionCard(c, s) {
+    const i = Math.min(Math.max(ui.idx[c.key] || 0, 0), s.length - 1);
+    ui.idx[c.key] = i;
+    const e = s[i], last = i === s.length - 1;
+    const dots = s.map((_, j) => '<button class="dot' + (j === i ? ' on' : '') + '" type="button" data-action="goto" data-i="' + j + '" aria-label="Ir para a palavra ' + (j + 1) + ' de ' + s.length + '"' + (j === i ? ' aria-current="step"' : '') + '></button>').join('');
+    return '<article class="card word-card"><div class="word-top"><span class="step">Palavra ' + (i + 1) + ' de ' + s.length + '</span><div class="dots">' + dots + '</div></div>' +
+      '<div class="word-head"><h2 class="word" lang="en" tabindex="-1">' + esc(e.w) + '</h2><span class="chip">' + esc(c.name) + '</span></div>' +
+      wordBody(e) +
+      '<div class="word-nav"><button class="btn btn-ghost" type="button" data-action="prev"' + (i === 0 ? ' disabled' : '') + '>' + icon('i-left') + 'Anterior</button>' +
+      (last ? '<button class="btn" type="button" data-action="finish">' + icon('i-check') + 'Terminei</button>' : '<button class="btn" type="button" data-action="next">Próxima' + icon('i-right') + '</button>') +
+      '</div></article>';
+  }
+
+  function viewCat(c) {
+    const t = DATA[c.key].length, g = learnedCount(c.key), rem = t - g, pc = EQ.pct(g, t);
+    const s = activeSession(c.key);
+    let body;
+    if (s.length) body = sessionCard(c, s);
+    else if (ui.result[c.key]) {
+      const n = ui.result[c.key].n, done = rem === 0;
+      body = '<div class="card result"><div class="result-ic">' + icon('i-check', 'ic ic-lg') + '</div><h2>' + (done ? 'Categoria ' + esc(c.name) + ' concluída!' : 'Muito bem!') + '</h2><p class="muted">Você aprendeu ' + n + ' ' + pl(n, 'palavra', 'palavras') + (done ? ' e concluiu as ' + t + ' desta categoria.' : '. Elas já estão em Aprendido, no Vocabulário.') + '</p><div class="actions">' + (done ? '' : '<button class="btn" type="button" data-action="learn">Aprender mais ' + Math.min(5, rem) + '</button>') + '<a class="btn btn-ghost" href="#vocabulario">Ver vocabulário</a></div></div>';
+    } else if (rem === 0) {
+      body = '<div class="card result"><div class="result-ic">' + icon('i-check', 'ic ic-lg') + '</div><h2>Categoria ' + esc(c.name) + ' concluída!</h2><p class="muted">Você já aprendeu as ' + t + ' entradas desta categoria.</p><div class="actions"><a class="btn btn-ghost" href="#vocabulario">Ver vocabulário</a></div></div>';
+    } else {
+      const n = Math.min(5, rem);
+      body = '<div class="card learn"><h2>Pronto para estudar?</h2><p class="muted">' + (rem < 5 ? 'Restam apenas ' + rem + ' ' + pl(rem, 'palavra', 'palavras') + ' nesta categoria. Vou mostrar ' + (rem === 1 ? 'a que falta.' : 'todas.') : 'Vou sortear ' + n + ' palavras que você ainda não estudou.') + '</p><button class="btn btn-lg" type="button" data-action="learn">' + icon('i-play', 'ic ic-fill') + 'Aprender</button><p class="muted">' + rem + ' ' + pl(rem, 'palavra restante', 'palavras restantes') + ' em ' + esc(c.name) + '.</p></div>';
+    }
+    return '<div class="cat-head"><div class="cat-ic">' + icon(c.icon, 'ic ic-lg') + '</div><div class="page-head"><h1>' + esc(c.name) + '</h1><p class="lead">' + esc(c.desc) + '</p></div></div>' +
+      '<div class="card cat-prog"><div class="bar-row">' + bar(pc, 'Progresso em ' + c.name) + '<span class="pct">' + pc + '%</span></div><small>' + g + ' de ' + t + ' ' + pl(g, 'palavra aprendida', 'palavras aprendidas') + '</small></div>' + body;
+  }
+
+  function viewVocab() {
+    const v = ui.vocab;
+    return '<div class="page-head"><h1>Vocabulário</h1><p class="lead">Veja o que você já aprendeu e o que ainda falta.</p></div>' +
+      '<div class="tabs" role="tablist" aria-label="Situação das palavras">' +
+      '<button class="tab" type="button" role="tab" id="tab-sim" data-action="tab" data-tab="sim">Aprendido<span class="count" id="cnt-sim"></span></button>' +
+      '<button class="tab" type="button" role="tab" id="tab-nao" data-action="tab" data-tab="nao">Não aprendido<span class="count" id="cnt-nao"></span></button></div>' +
+      '<div class="filters"><label class="field"><span>Buscar</span><input id="vq" type="search" placeholder="Palavra em inglês ou significado" autocomplete="off" value="' + esc(v.q) + '"></label>' +
+      '<label class="field"><span>Categoria</span><select id="vc"><option value="all">Todas</option>' + CATS.map(c => '<option value="' + c.key + '"' + (v.cat === c.key ? ' selected' : '') + '>' + c.name + '</option>').join('') + '</select></label></div>' +
+      '<ul class="vlist" id="vlist" role="tabpanel"></ul>';
+  }
+
+  function renderVocabList() {
+    const list = $('#vlist'); if (!list) return;
+    const v = ui.vocab;
+    const yes = ALL.filter(e => state.learned[e.id]), no = ALL.filter(e => !state.learned[e.id]);
+    $('#cnt-sim').textContent = ' (' + yes.length + ')';
+    $('#cnt-nao').textContent = ' (' + no.length + ')';
+    ['sim', 'nao'].forEach(t => {
+      const b = $('#tab-' + t), on = v.tab === t;
+      b.classList.toggle('active', on); b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1;
+    });
+    list.setAttribute('aria-labelledby', 'tab-' + v.tab);
+    let items = (v.tab === 'sim' ? yes : no).filter(e => (v.cat === 'all' || e.cat === v.cat) && EQ.matches(e, v.q));
+    if (v.tab === 'sim') items.sort((a, b) => state.learned[b.id] - state.learned[a.id]);
+    else items.sort((a, b) => a.w.localeCompare(b.w, 'en'));
+    if (!items.length) {
+      let msg;
+      if (v.q || v.cat !== 'all') msg = 'Nenhuma palavra encontrada com esse filtro.';
+      else if (v.tab === 'sim') msg = 'Você ainda não marcou nenhuma palavra como aprendida. Use o botão Aprender em uma categoria ou marque palavras na aba Não aprendido.';
+      else msg = 'Você já aprendeu todas as palavras. Parabéns!';
+      list.innerHTML = '<li class="empty"><p>' + esc(msg) + '</p></li>';
+      return;
+    }
+    list.innerHTML = items.map(e => {
+      const c = CATS.find(x => x.key === e.cat), open = !!v.open[e.id];
+      return '<li class="vrow"><div class="vrow-top"><button class="vrow-main" type="button" data-action="expand" data-id="' + esc(e.id) + '" aria-expanded="' + open + '"><span class="vw" lang="en">' + esc(e.w) + '</span><span class="vtag">' + esc(c.name) + '</span><span class="vpt">' + esc(e.pt[0]) + '</span></button>' +
+        (v.tab === 'sim'
+          ? '<button class="btn btn-ghost btn-sm" type="button" data-action="toggle" data-id="' + esc(e.id) + '">Desmarcar</button>'
+          : '<button class="btn btn-sm" type="button" data-action="toggle" data-id="' + esc(e.id) + '">' + icon('i-check') + 'Marcar como aprendida</button>') +
+        '</div><div class="vrow-body"' + (open ? '' : ' hidden') + '>' + (open ? wordBody(e) : '') + '</div></li>';
+    }).join('');
+  }
+
+  /* ---------- Render + routing ---------- */
+  let lastRoute = null;
+  function route() {
+    const h = location.hash.replace('#', '');
+    return ROUTES.includes(h) ? h : 'inicio';
+  }
+  function renderChrome() {
+    const n = EQ.streak(state.days, new Date());
+    $('#streakVal').textContent = n + ' ' + pl(n, 'dia', 'dias');
+  }
+  function render() {
+    const r = route(), main = $('#main');
+    document.querySelectorAll('.nav-item').forEach(a => {
+      const on = a.dataset.route === r;
+      a.classList.toggle('active', on);
+      if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    renderChrome();
+    if (loadState === 'loading') { main.innerHTML = '<p class="state-msg">Carregando palavras…</p>'; return; }
+    if (loadState === 'error') {
+      main.innerHTML = '<div class="card learn"><h2>Não foi possível carregar as palavras</h2><p class="muted">Verifique sua conexão e tente de novo.</p><button class="btn" type="button" data-action="retry">Tentar de novo</button></div>';
+      return;
+    }
+    let html;
+    if (r === 'inicio') html = viewHome();
+    else if (r === 'vocabulario') html = viewVocab();
+    else html = viewCat(CATS.find(c => c.key === r));
+    main.innerHTML = html;
+    if (r === 'vocabulario') renderVocabList();
+    if (r !== lastRoute) window.scrollTo(0, 0);
+    lastRoute = r;
+  }
+
+  function setMenu(open) {
+    $('#sidebar').classList.toggle('open', open);
+    $('#scrim').hidden = !open;
+    const b = $('#menuBtn');
+    b.setAttribute('aria-expanded', String(open));
+    b.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+  }
+
+  /* ---------- Events ---------- */
+  document.addEventListener('click', ev => {
+    const t = ev.target.closest('[data-action]');
+    if (!t) return;
+    const a = t.dataset.action, r = route(), c = CATS.find(x => x.key === r);
+    if (a === 'learn' && c) startSession(c.key);
+    else if ((a === 'next' || a === 'prev' || a === 'goto') && c) {
+      const s = activeSession(c.key);
+      let i = ui.idx[c.key] || 0;
+      i = a === 'next' ? i + 1 : a === 'prev' ? i - 1 : Number(t.dataset.i);
+      ui.idx[c.key] = Math.max(0, Math.min(s.length - 1, i));
+      render();
+      const w = $('.word'); if (w) w.focus();
+    }
+    else if (a === 'finish' && c) finishSession(c.key);
+    else if (a === 'tab') { ui.vocab.tab = t.dataset.tab; renderVocabList(); }
+    else if (a === 'expand') {
+      const body = t.closest('.vrow').querySelector('.vrow-body');
+      const open = t.getAttribute('aria-expanded') !== 'true';
+      t.setAttribute('aria-expanded', String(open));
+      if (open && !body.innerHTML.trim()) body.innerHTML = wordBody(BYID[t.dataset.id]);
+      body.hidden = !open;
+      ui.vocab.open[t.dataset.id] = open;
+    }
+    else if (a === 'toggle') toggleLearned(t.dataset.id);
+    else if (a === 'retry') loadData();
+  });
+  document.addEventListener('input', ev => { if (ev.target.id === 'vq') { ui.vocab.q = ev.target.value; renderVocabList(); } });
+  document.addEventListener('change', ev => { if (ev.target.id === 'vc') { ui.vocab.cat = ev.target.value; renderVocabList(); } });
+  $('#menuBtn').addEventListener('click', () => setMenu($('#sidebar').classList.contains('open') ? false : true));
+  $('#scrim').addEventListener('click', () => setMenu(false));
+  document.addEventListener('keydown', ev => { if (ev.key === 'Escape') setMenu(false); });
+  window.addEventListener('hashchange', () => { setMenu(false); render(); });
+
+  loadData();
+})();
+</script>
+
+</body></html>

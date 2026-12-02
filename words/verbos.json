@@ -1,0 +1,2140 @@
+[
+ {
+  "w": "be",
+  "pt": [
+   "ser",
+   "estar"
+  ],
+  "br": "bi",
+  "ex": [
+   {
+    "en": "I am happy.",
+    "pt": "Eu estou feliz."
+   },
+   {
+    "en": "She is my sister.",
+    "pt": "Ela é minha irmã."
+   },
+   {
+    "en": "They are at home.",
+    "pt": "Eles estão em casa."
+   }
+  ]
+ },
+ {
+  "w": "do",
+  "pt": [
+   "fazer"
+  ],
+  "br": "du",
+  "ex": [
+   {
+    "en": "What do you do?",
+    "pt": "O que você faz?"
+   },
+   {
+    "en": "I do my homework.",
+    "pt": "Eu faço minha lição de casa."
+   },
+   {
+    "en": "What are you doing?",
+    "pt": "O que você está fazendo?"
+   }
+  ]
+ },
+ {
+  "w": "have",
+  "pt": [
+   "ter"
+  ],
+  "br": "hév",
+  "ex": [
+   {
+    "en": "I have a car.",
+    "pt": "Eu tenho um carro."
+   },
+   {
+    "en": "She has two brothers.",
+    "pt": "Ela tem dois irmãos."
+   },
+   {
+    "en": "Do you have time?",
+    "pt": "Você tem tempo?"
+   }
+  ]
+ },
+ {
+  "w": "go",
+  "pt": [
+   "ir"
+  ],
+  "br": "gôu",
+  "ex": [
+   {
+    "en": "I go to work every day.",
+    "pt": "Eu vou ao trabalho todos os dias."
+   },
+   {
+    "en": "Let's go home.",
+    "pt": "Vamos para casa."
+   },
+   {
+    "en": "Where are you going?",
+    "pt": "Para onde você está indo?"
+   }
+  ]
+ },
+ {
+  "w": "get",
+  "pt": [
+   "conseguir",
+   "obter",
+   "pegar"
+  ],
+  "br": "guét",
+  "ex": [
+   {
+    "en": "I get up early.",
+    "pt": "Eu acordo cedo."
+   },
+   {
+    "en": "Can you get my phone?",
+    "pt": "Você pode pegar meu celular?"
+   },
+   {
+    "en": "I don't get it.",
+    "pt": "Eu não entendo."
+   }
+  ]
+ },
+ {
+  "w": "know",
+  "pt": [
+   "saber",
+   "conhecer"
+  ],
+  "br": "nôu",
+  "ex": [
+   {
+    "en": "I know the answer.",
+    "pt": "Eu sei a resposta."
+   },
+   {
+    "en": "Do you know him?",
+    "pt": "Você o conhece?"
+   },
+   {
+    "en": "I don't know what to do.",
+    "pt": "Eu não sei o que fazer."
+   }
+  ]
+ },
+ {
+  "w": "come",
+  "pt": [
+   "vir"
+  ],
+  "br": "kâm",
+  "ex": [
+   {
+    "en": "Come here, please.",
+    "pt": "Venha aqui, por favor."
+   },
+   {
+    "en": "Are you coming with us?",
+    "pt": "Você vem conosco?"
+   },
+   {
+    "en": "She came home late.",
+    "pt": "Ela chegou em casa tarde."
+   }
+  ]
+ },
+ {
+  "w": "want",
+  "pt": [
+   "querer"
+  ],
+  "br": "uánt",
+  "ex": [
+   {
+    "en": "I want some water.",
+    "pt": "Eu quero um pouco de água."
+   },
+   {
+    "en": "Do you want to eat?",
+    "pt": "Você quer comer?"
+   },
+   {
+    "en": "I don't want to leave.",
+    "pt": "Eu não quero ir embora."
+   }
+  ]
+ },
+ {
+  "w": "think",
+  "pt": [
+   "pensar",
+   "achar"
+  ],
+  "br": "thínk",
+  "ex": [
+   {
+    "en": "I think you're right.",
+    "pt": "Eu acho que você está certo."
+   },
+   {
+    "en": "What do you think?",
+    "pt": "O que você acha?"
+   },
+   {
+    "en": "I'm thinking about you.",
+    "pt": "Estou pensando em você."
+   }
+  ]
+ },
+ {
+  "w": "see",
+  "pt": [
+   "ver"
+  ],
+  "br": "si",
+  "ex": [
+   {
+    "en": "I can see you.",
+    "pt": "Eu consigo ver você."
+   },
+   {
+    "en": "Did you see that?",
+    "pt": "Você viu aquilo?"
+   },
+   {
+    "en": "See you tomorrow!",
+    "pt": "Até amanhã!"
+   }
+  ]
+ },
+ {
+  "w": "say",
+  "pt": [
+   "dizer"
+  ],
+  "br": "sêi",
+  "ex": [
+   {
+    "en": "What did you say?",
+    "pt": "O que você disse?"
+   },
+   {
+    "en": "She says hello.",
+    "pt": "Ela diz olá."
+   },
+   {
+    "en": "Don't say that!",
+    "pt": "Não diga isso!"
+   }
+  ]
+ },
+ {
+  "w": "look",
+  "pt": [
+   "olhar"
+  ],
+  "br": "luk",
+  "ex": [
+   {
+    "en": "Look at me.",
+    "pt": "Olhe para mim."
+   },
+   {
+    "en": "I'm looking for my keys.",
+    "pt": "Estou procurando minhas chaves."
+   },
+   {
+    "en": "She looks happy.",
+    "pt": "Ela parece feliz."
+   }
+  ]
+ },
+ {
+  "w": "take",
+  "pt": [
+   "pegar",
+   "levar",
+   "tomar"
+  ],
+  "br": "têik",
+  "ex": [
+   {
+    "en": "Take this book.",
+    "pt": "Pegue este livro."
+   },
+   {
+    "en": "I take the bus every day.",
+    "pt": "Eu pego o ônibus todos os dias."
+   },
+   {
+    "en": "I need to take a shower.",
+    "pt": "Preciso tomar banho."
+   }
+  ]
+ },
+ {
+  "w": "tell",
+  "pt": [
+   "contar",
+   "dizer"
+  ],
+  "br": "tél",
+  "ex": [
+   {
+    "en": "Tell me the truth.",
+    "pt": "Conte-me a verdade."
+   },
+   {
+    "en": "I told you already.",
+    "pt": "Eu já te disse."
+   },
+   {
+    "en": "Don't tell anyone.",
+    "pt": "Não conte a ninguém."
+   }
+  ]
+ },
+ {
+  "w": "let",
+  "pt": [
+   "deixar",
+   "permitir"
+  ],
+  "br": "lét",
+  "ex": [
+   {
+    "en": "Let me help you.",
+    "pt": "Deixe-me ajudar você."
+   },
+   {
+    "en": "Let him go.",
+    "pt": "Deixe-o ir."
+   },
+   {
+    "en": "Let me think.",
+    "pt": "Deixe-me pensar."
+   }
+  ]
+ },
+ {
+  "w": "make",
+  "pt": [
+   "fazer",
+   "criar"
+  ],
+  "br": "mêik",
+  "ex": [
+   {
+    "en": "You make me happy.",
+    "pt": "Você me faz feliz."
+   },
+   {
+    "en": "She made a mistake.",
+    "pt": "Ela cometeu um erro."
+   },
+   {
+    "en": "Let's make a plan.",
+    "pt": "Vamos fazer um plano."
+   }
+  ]
+ },
+ {
+  "w": "need",
+  "pt": [
+   "precisar"
+  ],
+  "br": "nid",
+  "ex": [
+   {
+    "en": "I need your help.",
+    "pt": "Preciso da sua ajuda."
+   },
+   {
+    "en": "Do you need anything?",
+    "pt": "Você precisa de alguma coisa?"
+   },
+   {
+    "en": "We don't need to hurry.",
+    "pt": "Não precisamos nos apressar."
+   }
+  ]
+ },
+ {
+  "w": "give",
+  "pt": [
+   "dar"
+  ],
+  "br": "guiv",
+  "ex": [
+   {
+    "en": "Give me a minute.",
+    "pt": "Dê-me um minuto."
+   },
+   {
+    "en": "She gave me a gift.",
+    "pt": "Ela me deu um presente."
+   },
+   {
+    "en": "Don't give up.",
+    "pt": "Não desista."
+   }
+  ]
+ },
+ {
+  "w": "thank",
+  "pt": [
+   "agradecer"
+  ],
+  "br": "thénk",
+  "ex": [
+   {
+    "en": "Thank you for your help.",
+    "pt": "Obrigado pela sua ajuda."
+   },
+   {
+    "en": "I want to thank you.",
+    "pt": "Quero agradecer a você."
+   },
+   {
+    "en": "She thanked me yesterday.",
+    "pt": "Ela me agradeceu ontem."
+   }
+  ]
+ },
+ {
+  "w": "mean",
+  "pt": [
+   "significar",
+   "querer dizer"
+  ],
+  "br": "min",
+  "ex": [
+   {
+    "en": "What does this word mean?",
+    "pt": "O que esta palavra significa?"
+   },
+   {
+    "en": "What do you mean?",
+    "pt": "O que você quer dizer?"
+   },
+   {
+    "en": "I didn't mean to hurt you.",
+    "pt": "Eu não quis magoar você."
+   }
+  ]
+ },
+ {
+  "w": "find",
+  "pt": [
+   "encontrar"
+  ],
+  "br": "fáind",
+  "ex": [
+   {
+    "en": "I can't find my phone.",
+    "pt": "Não consigo encontrar meu celular."
+   },
+   {
+    "en": "She found a new job.",
+    "pt": "Ela encontrou um novo emprego."
+   },
+   {
+    "en": "We need to find a solution.",
+    "pt": "Precisamos encontrar uma solução."
+   }
+  ]
+ },
+ {
+  "w": "talk",
+  "pt": [
+   "conversar",
+   "falar"
+  ],
+  "br": "tók",
+  "ex": [
+   {
+    "en": "Can we talk?",
+    "pt": "Podemos conversar?"
+   },
+   {
+    "en": "I talked to my friend.",
+    "pt": "Conversei com meu amigo."
+   },
+   {
+    "en": "I don't want to talk about it.",
+    "pt": "Não quero falar sobre isso."
+   }
+  ]
+ },
+ {
+  "w": "ask",
+  "pt": [
+   "perguntar",
+   "pedir"
+  ],
+  "br": "ésk",
+  "ex": [
+   {
+    "en": "Can I ask you something?",
+    "pt": "Posso perguntar uma coisa?"
+   },
+   {
+    "en": "She asked my name.",
+    "pt": "Ela perguntou meu nome."
+   },
+   {
+    "en": "I want to ask for help.",
+    "pt": "Quero pedir ajuda."
+   }
+  ]
+ },
+ {
+  "w": "use",
+  "pt": [
+   "usar"
+  ],
+  "br": "iuz",
+  "ex": [
+   {
+    "en": "Can I use your phone?",
+    "pt": "Posso usar seu celular?"
+   },
+   {
+    "en": "I use this computer every day.",
+    "pt": "Uso este computador todos os dias."
+   },
+   {
+    "en": "How do you use this?",
+    "pt": "Como você usa isso?"
+   }
+  ]
+ },
+ {
+  "w": "work",
+  "pt": [
+   "trabalhar",
+   "funcionar"
+  ],
+  "br": "uârk",
+  "ex": [
+   {
+    "en": "I work from home.",
+    "pt": "Trabalho de casa."
+   },
+   {
+    "en": "Does this computer work?",
+    "pt": "Este computador funciona?"
+   },
+   {
+    "en": "My phone isn't working.",
+    "pt": "Meu celular não está funcionando."
+   }
+  ]
+ },
+ {
+  "w": "call",
+  "pt": [
+   "chamar",
+   "ligar"
+  ],
+  "br": "kól",
+  "ex": [
+   {
+    "en": "Call me later.",
+    "pt": "Ligue para mim mais tarde."
+   },
+   {
+    "en": "I called you yesterday.",
+    "pt": "Liguei para você ontem."
+   },
+   {
+    "en": "I'll call you tomorrow.",
+    "pt": "Vou ligar para você amanhã."
+   }
+  ]
+ },
+ {
+  "w": "try",
+  "pt": [
+   "tentar"
+  ],
+  "br": "trái",
+  "ex": [
+   {
+    "en": "Try again.",
+    "pt": "Tente novamente."
+   },
+   {
+    "en": "I want to try something new.",
+    "pt": "Quero experimentar algo novo."
+   },
+   {
+    "en": "I'm trying my best.",
+    "pt": "Estou fazendo o meu melhor."
+   }
+  ]
+ },
+ {
+  "w": "feel",
+  "pt": [
+   "sentir"
+  ],
+  "br": "fil",
+  "ex": [
+   {
+    "en": "I feel good today.",
+    "pt": "Estou me sentindo bem hoje."
+   },
+   {
+    "en": "How do you feel?",
+    "pt": "Como você se sente?"
+   },
+   {
+    "en": "I felt something strange.",
+    "pt": "Senti algo estranho."
+   }
+  ]
+ },
+ {
+  "w": "become",
+  "pt": [
+   "tornar-se"
+  ],
+  "br": "bi-KÂM",
+  "ex": [
+   {
+    "en": "I want to become a teacher.",
+    "pt": "Quero me tornar professor."
+   },
+   {
+    "en": "She became famous.",
+    "pt": "Ela ficou famosa."
+   },
+   {
+    "en": "It's becoming difficult.",
+    "pt": "Está ficando difícil."
+   }
+  ]
+ },
+ {
+  "w": "leave",
+  "pt": [
+   "sair",
+   "deixar"
+  ],
+  "br": "liv",
+  "ex": [
+   {
+    "en": "I have to leave now.",
+    "pt": "Tenho que sair agora."
+   },
+   {
+    "en": "Don't leave me alone.",
+    "pt": "Não me deixe sozinho."
+   },
+   {
+    "en": "She left the house early.",
+    "pt": "Ela saiu de casa cedo."
+   }
+  ]
+ },
+ {
+  "w": "put",
+  "pt": [
+   "colocar"
+  ],
+  "br": "put",
+  "ex": [
+   {
+    "en": "Put it here.",
+    "pt": "Coloque isso aqui."
+   },
+   {
+    "en": "She put the keys on the table.",
+    "pt": "Ela colocou as chaves na mesa."
+   },
+   {
+    "en": "Put your phone away.",
+    "pt": "Guarde seu celular."
+   }
+  ]
+ },
+ {
+  "w": "keep",
+  "pt": [
+   "manter",
+   "guardar"
+  ],
+  "br": "kip",
+  "ex": [
+   {
+    "en": "Keep the change.",
+    "pt": "Fique com o troco."
+   },
+   {
+    "en": "Keep your eyes open.",
+    "pt": "Mantenha os olhos abertos."
+   },
+   {
+    "en": "I want to keep this.",
+    "pt": "Quero guardar isso."
+   }
+  ]
+ },
+ {
+  "w": "begin",
+  "pt": [
+   "começar"
+  ],
+  "br": "bi-GUIN",
+  "ex": [
+   {
+    "en": "Let's begin.",
+    "pt": "Vamos começar."
+   },
+   {
+    "en": "The movie begins at eight.",
+    "pt": "O filme começa às oito."
+   },
+   {
+    "en": "It began to rain.",
+    "pt": "Começou a chover."
+   }
+  ]
+ },
+ {
+  "w": "seem",
+  "pt": [
+   "parecer"
+  ],
+  "br": "sim",
+  "ex": [
+   {
+    "en": "You seem tired.",
+    "pt": "Você parece cansado."
+   },
+   {
+    "en": "It seems easy.",
+    "pt": "Parece fácil."
+   },
+   {
+    "en": "She seems happy.",
+    "pt": "Ela parece feliz."
+   }
+  ]
+ },
+ {
+  "w": "help",
+  "pt": [
+   "ajudar"
+  ],
+  "br": "hélp",
+  "ex": [
+   {
+    "en": "Can you help me?",
+    "pt": "Você pode me ajudar?"
+   },
+   {
+    "en": "I want to help you.",
+    "pt": "Quero ajudar você."
+   },
+   {
+    "en": "She helped her brother.",
+    "pt": "Ela ajudou o irmão dela."
+   }
+  ]
+ },
+ {
+  "w": "turn",
+  "pt": [
+   "virar",
+   "transformar"
+  ],
+  "br": "târn",
+  "ex": [
+   {
+    "en": "Turn left here.",
+    "pt": "Vire à esquerda aqui."
+   },
+   {
+    "en": "Turn off the lights.",
+    "pt": "Apague as luzes."
+   },
+   {
+    "en": "He turned around.",
+    "pt": "Ele se virou."
+   }
+  ]
+ },
+ {
+  "w": "start",
+  "pt": [
+   "começar",
+   "iniciar"
+  ],
+  "br": "stárt",
+  "ex": [
+   {
+    "en": "Let's start now.",
+    "pt": "Vamos começar agora."
+   },
+   {
+    "en": "I started a new job.",
+    "pt": "Comecei um novo emprego."
+   },
+   {
+    "en": "When does the class start?",
+    "pt": "Quando a aula começa?"
+   }
+  ]
+ },
+ {
+  "w": "show",
+  "pt": [
+   "mostrar"
+  ],
+  "br": "chôu",
+  "ex": [
+   {
+    "en": "Show me your phone.",
+    "pt": "Mostre-me seu celular."
+   },
+   {
+    "en": "She showed me a picture.",
+    "pt": "Ela me mostrou uma foto."
+   },
+   {
+    "en": "Can you show me how?",
+    "pt": "Você pode me mostrar como?"
+   }
+  ]
+ },
+ {
+  "w": "hear",
+  "pt": [
+   "ouvir"
+  ],
+  "br": "hír",
+  "ex": [
+   {
+    "en": "Can you hear me?",
+    "pt": "Você consegue me ouvir?"
+   },
+   {
+    "en": "I heard a noise.",
+    "pt": "Ouvi um barulho."
+   },
+   {
+    "en": "I can't hear anything.",
+    "pt": "Não consigo ouvir nada."
+   }
+  ]
+ },
+ {
+  "w": "play",
+  "pt": [
+   "jogar",
+   "brincar",
+   "tocar"
+  ],
+  "br": "plêi",
+  "ex": [
+   {
+    "en": "I play video games.",
+    "pt": "Eu jogo videogame."
+   },
+   {
+    "en": "The children are playing outside.",
+    "pt": "As crianças estão brincando lá fora."
+   },
+   {
+    "en": "She plays the piano.",
+    "pt": "Ela toca piano."
+   }
+  ]
+ },
+ {
+  "w": "run",
+  "pt": [
+   "correr",
+   "administrar"
+  ],
+  "br": "rân",
+  "ex": [
+   {
+    "en": "I run every morning.",
+    "pt": "Eu corro todas as manhãs."
+   },
+   {
+    "en": "He runs very fast.",
+    "pt": "Ele corre muito rápido."
+   },
+   {
+    "en": "I need to run.",
+    "pt": "Preciso ir correndo."
+   }
+  ]
+ },
+ {
+  "w": "move",
+  "pt": [
+   "mover",
+   "mudar"
+  ],
+  "br": "muv",
+  "ex": [
+   {
+    "en": "Move your chair.",
+    "pt": "Mova sua cadeira."
+   },
+   {
+    "en": "I want to move to another city.",
+    "pt": "Quero me mudar para outra cidade."
+   },
+   {
+    "en": "Don't move!",
+    "pt": "Não se mexa!"
+   }
+  ]
+ },
+ {
+  "w": "like",
+  "pt": [
+   "gostar"
+  ],
+  "br": "láik",
+  "ex": [
+   {
+    "en": "I like this song.",
+    "pt": "Eu gosto desta música."
+   },
+   {
+    "en": "Do you like coffee?",
+    "pt": "Você gosta de café?"
+   },
+   {
+    "en": "She likes watching movies.",
+    "pt": "Ela gosta de assistir a filmes."
+   }
+  ]
+ },
+ {
+  "w": "live",
+  "pt": [
+   "viver",
+   "morar"
+  ],
+  "br": "liv",
+  "ex": [
+   {
+    "en": "I live in Brazil.",
+    "pt": "Eu moro no Brasil."
+   },
+   {
+    "en": "She lives alone.",
+    "pt": "Ela mora sozinha."
+   },
+   {
+    "en": "I want to live here.",
+    "pt": "Quero morar aqui."
+   }
+  ]
+ },
+ {
+  "w": "believe",
+  "pt": [
+   "acreditar"
+  ],
+  "br": "bi-LIV",
+  "ex": [
+   {
+    "en": "I believe you.",
+    "pt": "Eu acredito em você."
+   },
+   {
+    "en": "Do you believe in God?",
+    "pt": "Você acredita em Deus?"
+   },
+   {
+    "en": "I can't believe it!",
+    "pt": "Não consigo acreditar!"
+   }
+  ]
+ },
+ {
+  "w": "hold",
+  "pt": [
+   "segurar",
+   "manter"
+  ],
+  "br": "hôuld",
+  "ex": [
+   {
+    "en": "Hold my hand.",
+    "pt": "Segure minha mão."
+   },
+   {
+    "en": "Can you hold this?",
+    "pt": "Você pode segurar isto?"
+   },
+   {
+    "en": "She held the baby.",
+    "pt": "Ela segurou o bebê."
+   }
+  ]
+ },
+ {
+  "w": "bring",
+  "pt": [
+   "trazer"
+  ],
+  "br": "bring",
+  "ex": [
+   {
+    "en": "Bring me some water.",
+    "pt": "Traga-me um pouco de água."
+   },
+   {
+    "en": "She brought her friend.",
+    "pt": "Ela trouxe sua amiga."
+   },
+   {
+    "en": "Don't forget to bring your keys.",
+    "pt": "Não se esqueça de trazer suas chaves."
+   }
+  ]
+ },
+ {
+  "w": "happen",
+  "pt": [
+   "acontecer"
+  ],
+  "br": "HÉ-pen",
+  "ex": [
+   {
+    "en": "What happened?",
+    "pt": "O que aconteceu?"
+   },
+   {
+    "en": "It happens all the time.",
+    "pt": "Isso acontece o tempo todo."
+   },
+   {
+    "en": "What will happen next?",
+    "pt": "O que vai acontecer depois?"
+   }
+  ]
+ },
+ {
+  "w": "write",
+  "pt": [
+   "escrever"
+  ],
+  "br": "ráit",
+  "ex": [
+   {
+    "en": "I write every day.",
+    "pt": "Eu escrevo todos os dias."
+   },
+   {
+    "en": "Write your name here.",
+    "pt": "Escreva seu nome aqui."
+   },
+   {
+    "en": "She wrote me a letter.",
+    "pt": "Ela me escreveu uma carta."
+   }
+  ]
+ },
+ {
+  "w": "sit",
+  "pt": [
+   "sentar"
+  ],
+  "br": "sit",
+  "ex": [
+   {
+    "en": "Sit down, please.",
+    "pt": "Sente-se, por favor."
+   },
+   {
+    "en": "I want to sit here.",
+    "pt": "Quero sentar aqui."
+   },
+   {
+    "en": "She sat next to me.",
+    "pt": "Ela sentou ao meu lado."
+   }
+  ]
+ },
+ {
+  "w": "stand",
+  "pt": [
+   "ficar em pé"
+  ],
+  "br": "sténd",
+  "ex": [
+   {
+    "en": "Please stand up.",
+    "pt": "Por favor, fique de pé."
+   },
+   {
+    "en": "I can't stand here.",
+    "pt": "Não posso ficar aqui."
+   },
+   {
+    "en": "She stood near the door.",
+    "pt": "Ela ficou perto da porta."
+   }
+  ]
+ },
+ {
+  "w": "lose",
+  "pt": [
+   "perder"
+  ],
+  "br": "luz",
+  "ex": [
+   {
+    "en": "Don't lose hope.",
+    "pt": "Não perca a esperança."
+   },
+   {
+    "en": "I lost my keys.",
+    "pt": "Perdi minhas chaves."
+   },
+   {
+    "en": "I don't want to lose you.",
+    "pt": "Não quero perder você."
+   }
+  ]
+ },
+ {
+  "w": "pay",
+  "pt": [
+   "pagar"
+  ],
+  "br": "pêi",
+  "ex": [
+   {
+    "en": "I need to pay the bill.",
+    "pt": "Preciso pagar a conta."
+   },
+   {
+    "en": "She paid for dinner.",
+    "pt": "Ela pagou o jantar."
+   },
+   {
+    "en": "Can I pay by card?",
+    "pt": "Posso pagar com cartão?"
+   }
+  ]
+ },
+ {
+  "w": "meet",
+  "pt": [
+   "encontrar",
+   "conhecer"
+  ],
+  "br": "mit",
+  "ex": [
+   {
+    "en": "Nice to meet you.",
+    "pt": "Prazer em conhecer você."
+   },
+   {
+    "en": "I met him yesterday.",
+    "pt": "Eu o encontrei ontem."
+   },
+   {
+    "en": "Let's meet tomorrow.",
+    "pt": "Vamos nos encontrar amanhã."
+   }
+  ]
+ },
+ {
+  "w": "include",
+  "pt": [
+   "incluir"
+  ],
+  "br": "in-KLUD",
+  "ex": [
+   {
+    "en": "The price includes breakfast.",
+    "pt": "O preço inclui o café da manhã."
+   },
+   {
+    "en": "Don't forget to include my name.",
+    "pt": "Não se esqueça de incluir meu nome."
+   },
+   {
+    "en": "The package includes everything.",
+    "pt": "O pacote inclui tudo."
+   }
+  ]
+ },
+ {
+  "w": "continue",
+  "pt": [
+   "continuar"
+  ],
+  "br": "ken-TI-niu",
+  "ex": [
+   {
+    "en": "Please continue.",
+    "pt": "Por favor, continue."
+   },
+   {
+    "en": "I want to continue studying.",
+    "pt": "Quero continuar estudando."
+   },
+   {
+    "en": "She continued talking.",
+    "pt": "Ela continuou falando."
+   }
+  ]
+ },
+ {
+  "w": "set",
+  "pt": [
+   "colocar",
+   "definir"
+  ],
+  "br": "sét",
+  "ex": [
+   {
+    "en": "Set the table.",
+    "pt": "Arrume a mesa."
+   },
+   {
+    "en": "I need to set an alarm.",
+    "pt": "Preciso configurar um alarme."
+   },
+   {
+    "en": "She set a new record.",
+    "pt": "Ela estabeleceu um novo recorde."
+   }
+  ]
+ },
+ {
+  "w": "learn",
+  "pt": [
+   "aprender"
+  ],
+  "br": "lârn",
+  "ex": [
+   {
+    "en": "I want to learn English.",
+    "pt": "Quero aprender inglês."
+   },
+   {
+    "en": "She learns quickly.",
+    "pt": "Ela aprende rapidamente."
+   },
+   {
+    "en": "I learned something new today.",
+    "pt": "Aprendi algo novo hoje."
+   }
+  ]
+ },
+ {
+  "w": "change",
+  "pt": [
+   "mudar",
+   "trocar"
+  ],
+  "br": "tchêindj",
+  "ex": [
+   {
+    "en": "I need to change my clothes.",
+    "pt": "Preciso trocar de roupa."
+   },
+   {
+    "en": "People can change.",
+    "pt": "As pessoas podem mudar."
+   },
+   {
+    "en": "She changed her mind.",
+    "pt": "Ela mudou de ideia."
+   }
+  ]
+ },
+ {
+  "w": "lead",
+  "pt": [
+   "liderar",
+   "conduzir"
+  ],
+  "br": "lid",
+  "ex": [
+   {
+    "en": "He leads the team.",
+    "pt": "Ele lidera a equipe."
+   },
+   {
+    "en": "She led us to the door.",
+    "pt": "Ela nos conduziu até a porta."
+   },
+   {
+    "en": "Who will lead the meeting?",
+    "pt": "Quem vai liderar a reunião?"
+   }
+  ]
+ },
+ {
+  "w": "understand",
+  "pt": [
+   "entender"
+  ],
+  "br": "ân-der-STÉND",
+  "ex": [
+   {
+    "en": "I understand you.",
+    "pt": "Eu entendo você."
+   },
+   {
+    "en": "Do you understand me?",
+    "pt": "Você me entende?"
+   },
+   {
+    "en": "I didn't understand the question.",
+    "pt": "Não entendi a pergunta."
+   }
+  ]
+ },
+ {
+  "w": "watch",
+  "pt": [
+   "assistir",
+   "observar"
+  ],
+  "br": "uátch",
+  "ex": [
+   {
+    "en": "I watch TV at night.",
+    "pt": "Assisto à televisão à noite."
+   },
+   {
+    "en": "Watch out!",
+    "pt": "Cuidado!"
+   },
+   {
+    "en": "We watched a movie yesterday.",
+    "pt": "Assistimos a um filme ontem."
+   }
+  ]
+ },
+ {
+  "w": "follow",
+  "pt": [
+   "seguir"
+  ],
+  "br": "FÁ-lôu",
+  "ex": [
+   {
+    "en": "Follow me.",
+    "pt": "Siga-me."
+   },
+   {
+    "en": "I follow him on Instagram.",
+    "pt": "Eu sigo ele no Instagram."
+   },
+   {
+    "en": "She followed the instructions.",
+    "pt": "Ela seguiu as instruções."
+   }
+  ]
+ },
+ {
+  "w": "stop",
+  "pt": [
+   "parar"
+  ],
+  "br": "stáp",
+  "ex": [
+   {
+    "en": "Stop talking.",
+    "pt": "Pare de falar."
+   },
+   {
+    "en": "The car stopped suddenly.",
+    "pt": "O carro parou de repente."
+   },
+   {
+    "en": "I need to stop working.",
+    "pt": "Preciso parar de trabalhar."
+   }
+  ]
+ },
+ {
+  "w": "create",
+  "pt": [
+   "criar"
+  ],
+  "br": "kri-ÊIT",
+  "ex": [
+   {
+    "en": "I want to create a website.",
+    "pt": "Quero criar um site."
+   },
+   {
+    "en": "She created a new account.",
+    "pt": "Ela criou uma nova conta."
+   },
+   {
+    "en": "Let's create something together.",
+    "pt": "Vamos criar algo juntos."
+   }
+  ]
+ },
+ {
+  "w": "speak",
+  "pt": [
+   "falar"
+  ],
+  "br": "spik",
+  "ex": [
+   {
+    "en": "Do you speak English?",
+    "pt": "Você fala inglês?"
+   },
+   {
+    "en": "I need to speak with you.",
+    "pt": "Preciso falar com você."
+   },
+   {
+    "en": "She spoke to her teacher.",
+    "pt": "Ela falou com seu professor."
+   }
+  ]
+ },
+ {
+  "w": "read",
+  "pt": [
+   "ler"
+  ],
+  "br": "rid",
+  "ex": [
+   {
+    "en": "I read every night.",
+    "pt": "Eu leio todas as noites."
+   },
+   {
+    "en": "Read this sentence.",
+    "pt": "Leia esta frase."
+   },
+   {
+    "en": "She reads the Bible every day.",
+    "pt": "Ela lê a Bíblia todos os dias."
+   }
+  ]
+ },
+ {
+  "w": "allow",
+  "pt": [
+   "permitir"
+  ],
+  "br": "a-LÁU",
+  "ex": [
+   {
+    "en": "They don't allow smoking here.",
+    "pt": "Eles não permitem fumar aqui."
+   },
+   {
+    "en": "My parents allow me to go out.",
+    "pt": "Meus pais me permitem sair."
+   },
+   {
+    "en": "This app allows you to edit videos.",
+    "pt": "Este aplicativo permite que você edite vídeos."
+   }
+  ]
+ },
+ {
+  "w": "add",
+  "pt": [
+   "adicionar"
+  ],
+  "br": "éd",
+  "ex": [
+   {
+    "en": "Add some salt.",
+    "pt": "Adicione um pouco de sal."
+   },
+   {
+    "en": "I want to add something.",
+    "pt": "Quero adicionar uma coisa."
+   },
+   {
+    "en": "She added me on Instagram.",
+    "pt": "Ela me adicionou no Instagram."
+   }
+  ]
+ },
+ {
+  "w": "spend",
+  "pt": [
+   "gastar",
+   "passar (tempo)"
+  ],
+  "br": "spénd",
+  "ex": [
+   {
+    "en": "I spend too much money.",
+    "pt": "Eu gasto dinheiro demais."
+   },
+   {
+    "en": "We spent the day together.",
+    "pt": "Passamos o dia juntos."
+   },
+   {
+    "en": "How much time do you spend studying?",
+    "pt": "Quanto tempo você passa estudando?"
+   }
+  ]
+ },
+ {
+  "w": "grow",
+  "pt": [
+   "crescer",
+   "cultivar"
+  ],
+  "br": "grôu",
+  "ex": [
+   {
+    "en": "Children grow quickly.",
+    "pt": "As crianças crescem rapidamente."
+   },
+   {
+    "en": "I want to grow as a person.",
+    "pt": "Quero crescer como pessoa."
+   },
+   {
+    "en": "She grows vegetables.",
+    "pt": "Ela cultiva vegetais."
+   }
+  ]
+ },
+ {
+  "w": "open",
+  "pt": [
+   "abrir"
+  ],
+  "br": "Ô-pen",
+  "ex": [
+   {
+    "en": "Open the door.",
+    "pt": "Abra a porta."
+   },
+   {
+    "en": "The store opens at nine.",
+    "pt": "A loja abre às nove."
+   },
+   {
+    "en": "Can you open this box?",
+    "pt": "Você pode abrir esta caixa?"
+   }
+  ]
+ },
+ {
+  "w": "walk",
+  "pt": [
+   "caminhar"
+  ],
+  "br": "uók",
+  "ex": [
+   {
+    "en": "I walk to work.",
+    "pt": "Vou caminhando para o trabalho."
+   },
+   {
+    "en": "Let's walk together.",
+    "pt": "Vamos caminhar juntos."
+   },
+   {
+    "en": "She walked home yesterday.",
+    "pt": "Ela caminhou para casa ontem."
+   }
+  ]
+ },
+ {
+  "w": "win",
+  "pt": [
+   "vencer",
+   "ganhar"
+  ],
+  "br": "uín",
+  "ex": [
+   {
+    "en": "I want to win.",
+    "pt": "Quero vencer."
+   },
+   {
+    "en": "She won the game.",
+    "pt": "Ela ganhou o jogo."
+   },
+   {
+    "en": "Our team always wins.",
+    "pt": "Nosso time sempre vence."
+   }
+  ]
+ },
+ {
+  "w": "offer",
+  "pt": [
+   "oferecer"
+  ],
+  "br": "Ó-fer",
+  "ex": [
+   {
+    "en": "Can I offer you some coffee?",
+    "pt": "Posso lhe oferecer um café?"
+   },
+   {
+    "en": "She offered me a job.",
+    "pt": "Ela me ofereceu um emprego."
+   },
+   {
+    "en": "They offer free delivery.",
+    "pt": "Eles oferecem entrega grátis."
+   }
+  ]
+ },
+ {
+  "w": "remember",
+  "pt": [
+   "lembrar"
+  ],
+  "br": "ri-MÉM-ber",
+  "ex": [
+   {
+    "en": "I remember you.",
+    "pt": "Eu me lembro de você."
+   },
+   {
+    "en": "Remember to call me.",
+    "pt": "Lembre-se de me ligar."
+   },
+   {
+    "en": "I can't remember his name.",
+    "pt": "Não consigo lembrar o nome dele."
+   }
+  ]
+ },
+ {
+  "w": "love",
+  "pt": [
+   "amar"
+  ],
+  "br": "lâv",
+  "ex": [
+   {
+    "en": "I love you.",
+    "pt": "Eu amo você."
+   },
+   {
+    "en": "She loves animals.",
+    "pt": "Ela ama animais."
+   },
+   {
+    "en": "I love listening to music.",
+    "pt": "Adoro ouvir música."
+   }
+  ]
+ },
+ {
+  "w": "consider",
+  "pt": [
+   "considerar"
+  ],
+  "br": "ken-SI-der",
+  "ex": [
+   {
+    "en": "I will consider your idea.",
+    "pt": "Vou considerar sua ideia."
+   },
+   {
+    "en": "She considers him a friend.",
+    "pt": "Ela o considera um amigo."
+   },
+   {
+    "en": "You should consider this option.",
+    "pt": "Você deveria considerar esta opção."
+   }
+  ]
+ },
+ {
+  "w": "appear",
+  "pt": [
+   "aparecer",
+   "parecer"
+  ],
+  "br": "a-PÍR",
+  "ex": [
+   {
+    "en": "He appeared suddenly.",
+    "pt": "Ele apareceu de repente."
+   },
+   {
+    "en": "A message appeared on my screen.",
+    "pt": "Uma mensagem apareceu na minha tela."
+   },
+   {
+    "en": "She appears to be tired.",
+    "pt": "Ela parece estar cansada."
+   }
+  ]
+ },
+ {
+  "w": "buy",
+  "pt": [
+   "comprar"
+  ],
+  "br": "bái",
+  "ex": [
+   {
+    "en": "I want to buy a new phone.",
+    "pt": "Quero comprar um celular novo."
+   },
+   {
+    "en": "She bought a dress.",
+    "pt": "Ela comprou um vestido."
+   },
+   {
+    "en": "Where did you buy it?",
+    "pt": "Onde você comprou isso?"
+   }
+  ]
+ },
+ {
+  "w": "wait",
+  "pt": [
+   "esperar"
+  ],
+  "br": "uêit",
+  "ex": [
+   {
+    "en": "Wait for me.",
+    "pt": "Espere por mim."
+   },
+   {
+    "en": "I'm waiting for the bus.",
+    "pt": "Estou esperando o ônibus."
+   },
+   {
+    "en": "We waited for an hour.",
+    "pt": "Esperamos por uma hora."
+   }
+  ]
+ },
+ {
+  "w": "serve",
+  "pt": [
+   "servir"
+  ],
+  "br": "sârv",
+  "ex": [
+   {
+    "en": "They serve breakfast here.",
+    "pt": "Eles servem café da manhã aqui."
+   },
+   {
+    "en": "She served me some food.",
+    "pt": "Ela me serviu um pouco de comida."
+   },
+   {
+    "en": "This room serves as an office.",
+    "pt": "Este quarto serve como escritório."
+   }
+  ]
+ },
+ {
+  "w": "die",
+  "pt": [
+   "morrer"
+  ],
+  "br": "dái",
+  "ex": [
+   {
+    "en": "Plants die without water.",
+    "pt": "As plantas morrem sem água."
+   },
+   {
+    "en": "His grandfather died last year.",
+    "pt": "O avô dele morreu no ano passado."
+   },
+   {
+    "en": "I don't want to die.",
+    "pt": "Não quero morrer."
+   }
+  ]
+ },
+ {
+  "w": "send",
+  "pt": [
+   "enviar"
+  ],
+  "br": "sénd",
+  "ex": [
+   {
+    "en": "Send me a message.",
+    "pt": "Envie-me uma mensagem."
+   },
+   {
+    "en": "I sent you an email.",
+    "pt": "Enviei um e-mail para você."
+   },
+   {
+    "en": "She sends pictures every day.",
+    "pt": "Ela envia fotos todos os dias."
+   }
+  ]
+ },
+ {
+  "w": "expect",
+  "pt": [
+   "esperar",
+   "ter expectativa"
+  ],
+  "br": "iks-PÉKT",
+  "ex": [
+   {
+    "en": "I expect a call today.",
+    "pt": "Espero uma ligação hoje."
+   },
+   {
+    "en": "What did you expect?",
+    "pt": "O que você esperava?"
+   },
+   {
+    "en": "I didn't expect that.",
+    "pt": "Eu não esperava por isso."
+   }
+  ]
+ },
+ {
+  "w": "build",
+  "pt": [
+   "construir"
+  ],
+  "br": "bild",
+  "ex": [
+   {
+    "en": "They build houses.",
+    "pt": "Eles constroem casas."
+   },
+   {
+    "en": "I want to build a business.",
+    "pt": "Quero construir um negócio."
+   },
+   {
+    "en": "He built this house.",
+    "pt": "Ele construiu esta casa."
+   }
+  ]
+ },
+ {
+  "w": "stay",
+  "pt": [
+   "ficar",
+   "permanecer"
+  ],
+  "br": "stêi",
+  "ex": [
+   {
+    "en": "Stay here.",
+    "pt": "Fique aqui."
+   },
+   {
+    "en": "I want to stay home.",
+    "pt": "Quero ficar em casa."
+   },
+   {
+    "en": "She stayed with her friend.",
+    "pt": "Ela ficou com a amiga dela."
+   }
+  ]
+ },
+ {
+  "w": "fall",
+  "pt": [
+   "cair"
+  ],
+  "br": "fól",
+  "ex": [
+   {
+    "en": "Be careful not to fall.",
+    "pt": "Tenha cuidado para não cair."
+   },
+   {
+    "en": "The glass fell on the floor.",
+    "pt": "O copo caiu no chão."
+   },
+   {
+    "en": "Leaves fall in autumn.",
+    "pt": "As folhas caem no outono."
+   }
+  ]
+ },
+ {
+  "w": "cut",
+  "pt": [
+   "cortar"
+  ],
+  "br": "kât",
+  "ex": [
+   {
+    "en": "Cut the paper.",
+    "pt": "Corte o papel."
+   },
+   {
+    "en": "I cut my finger.",
+    "pt": "Cortei meu dedo."
+   },
+   {
+    "en": "She cut her hair yesterday.",
+    "pt": "Ela cortou o cabelo ontem."
+   }
+  ]
+ },
+ {
+  "w": "reach",
+  "pt": [
+   "alcançar",
+   "chegar"
+  ],
+  "br": "ritch",
+  "ex": [
+   {
+    "en": "I can't reach the shelf.",
+    "pt": "Não consigo alcançar a prateleira."
+   },
+   {
+    "en": "We reached our goal.",
+    "pt": "Alcançamos nosso objetivo."
+   },
+   {
+    "en": "Call me when you reach home.",
+    "pt": "Ligue para mim quando chegar em casa."
+   }
+  ]
+ },
+ {
+  "w": "kill",
+  "pt": [
+   "matar"
+  ],
+  "br": "kil",
+  "ex": [
+   {
+    "en": "The movie almost killed me with fear.",
+    "pt": "O filme quase me matou de medo."
+   },
+   {
+    "en": "Smoking can kill you.",
+    "pt": "Fumar pode matar você."
+   },
+   {
+    "en": "He killed the character in the game.",
+    "pt": "Ele matou o personagem no jogo."
+   }
+  ]
+ },
+ {
+  "w": "remain",
+  "pt": [
+   "permanecer"
+  ],
+  "br": "ri-MÊIN",
+  "ex": [
+   {
+    "en": "Please remain calm.",
+    "pt": "Por favor, mantenha a calma."
+   },
+   {
+    "en": "Only two people remained.",
+    "pt": "Apenas duas pessoas permaneceram."
+   },
+   {
+    "en": "The problem remains unsolved.",
+    "pt": "O problema continua sem solução."
+   }
+  ]
+ },
+ {
+  "w": "break",
+  "pt": [
+   "quebrar"
+  ],
+  "br": "brêik",
+  "ex": [
+   {
+    "en": "Don't break the glass.",
+    "pt": "Não quebre o vidro."
+   },
+   {
+    "en": "I broke my phone.",
+    "pt": "Quebrei meu celular."
+   },
+   {
+    "en": "Let's take a break.",
+    "pt": "Vamos fazer uma pausa."
+   }
+  ]
+ },
+ {
+  "w": "choose",
+  "pt": [
+   "escolher"
+  ],
+  "br": "tchuz",
+  "ex": [
+   {
+    "en": "You can choose anything.",
+    "pt": "Você pode escolher qualquer coisa."
+   },
+   {
+    "en": "I chose the blue one.",
+    "pt": "Escolhi o azul."
+   },
+   {
+    "en": "Choose your favorite song.",
+    "pt": "Escolha sua música favorita."
+   }
+  ]
+ },
+ {
+  "w": "explain",
+  "pt": [
+   "explicar"
+  ],
+  "br": "iks-PLÊIN",
+  "ex": [
+   {
+    "en": "Can you explain this to me?",
+    "pt": "Você pode me explicar isso?"
+   },
+   {
+    "en": "She explained everything.",
+    "pt": "Ela explicou tudo."
+   },
+   {
+    "en": "Let me explain.",
+    "pt": "Deixe-me explicar."
+   }
+  ]
+ },
+ {
+  "w": "hope",
+  "pt": [
+   "esperar",
+   "ter esperança"
+  ],
+  "br": "hôup",
+  "ex": [
+   {
+    "en": "I hope you're okay.",
+    "pt": "Espero que você esteja bem."
+   },
+   {
+    "en": "We hope to see you soon.",
+    "pt": "Esperamos ver você em breve."
+   },
+   {
+    "en": "I hope it doesn't rain.",
+    "pt": "Espero que não chova."
+   }
+  ]
+ },
+ {
+  "w": "agree",
+  "pt": [
+   "concordar"
+  ],
+  "br": "a-GRI",
+  "ex": [
+   {
+    "en": "I agree with you.",
+    "pt": "Eu concordo com você."
+   },
+   {
+    "en": "She agreed to help me.",
+    "pt": "Ela concordou em me ajudar."
+   },
+   {
+    "en": "We don't agree on everything.",
+    "pt": "Não concordamos em tudo."
+   }
+  ]
+ },
+ {
+  "w": "forget",
+  "pt": [
+   "esquecer"
+  ],
+  "br": "fer-GUÉT",
+  "ex": [
+   {
+    "en": "Don't forget me.",
+    "pt": "Não se esqueça de mim."
+   },
+   {
+    "en": "I forgot your name.",
+    "pt": "Esqueci seu nome."
+   },
+   {
+    "en": "Don't forget to call her.",
+    "pt": "Não se esqueça de ligar para ela."
+   }
+  ]
+ },
+ {
+  "w": "eat",
+  "pt": [
+   "comer"
+  ],
+  "br": "it",
+  "ex": [
+   {
+    "en": "I eat breakfast every morning.",
+    "pt": "Eu tomo café da manhã todas as manhãs."
+   },
+   {
+    "en": "What do you want to eat?",
+    "pt": "O que você quer comer?"
+   },
+   {
+    "en": "We ate pizza yesterday.",
+    "pt": "Comemos pizza ontem."
+   }
+  ]
+ },
+ {
+  "w": "drink",
+  "pt": [
+   "beber"
+  ],
+  "br": "drínk",
+  "ex": [
+   {
+    "en": "I drink water every day.",
+    "pt": "Eu bebo água todos os dias."
+   },
+   {
+    "en": "Do you want something to drink?",
+    "pt": "Você quer algo para beber?"
+   },
+   {
+    "en": "She drank all the juice.",
+    "pt": "Ela bebeu todo o suco."
+   }
+  ]
+ }
+]

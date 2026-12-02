@@ -1,0 +1,2102 @@
+[
+ {
+  "w": "of",
+  "pt": [
+   "de"
+  ],
+  "br": "âv",
+  "ex": [
+   {
+    "en": "This is a picture of my family.",
+    "pt": "Esta é uma foto da minha família."
+   },
+   {
+    "en": "I am afraid of spiders.",
+    "pt": "Tenho medo de aranhas."
+   },
+   {
+    "en": "The name of the book is interesting.",
+    "pt": "O nome do livro é interessante."
+   }
+  ]
+ },
+ {
+  "w": "in",
+  "pt": [
+   "em, dentro de"
+  ],
+  "br": "in",
+  "ex": [
+   {
+    "en": "I live in Brazil.",
+    "pt": "Eu moro no Brasil."
+   },
+   {
+    "en": "She is in the kitchen.",
+    "pt": "Ela está na cozinha."
+   },
+   {
+    "en": "There is water in the bottle.",
+    "pt": "Há água na garrafa."
+   }
+  ]
+ },
+ {
+  "w": "to",
+  "pt": [
+   "para, a"
+  ],
+  "br": "tu",
+  "ex": [
+   {
+    "en": "I go to school every day.",
+    "pt": "Eu vou à escola todos os dias."
+   },
+   {
+    "en": "She gave the book to me.",
+    "pt": "Ela me deu o livro."
+   },
+   {
+    "en": "We are going to the supermarket.",
+    "pt": "Nós estamos indo ao supermercado."
+   }
+  ]
+ },
+ {
+  "w": "for",
+  "pt": [
+   "para, por"
+  ],
+  "br": "fór",
+  "ex": [
+   {
+    "en": "This gift is for you.",
+    "pt": "Este presente é para você."
+   },
+   {
+    "en": "I work for a big company.",
+    "pt": "Eu trabalho para uma grande empresa."
+   },
+   {
+    "en": "Thank you for your help.",
+    "pt": "Obrigado pela sua ajuda."
+   }
+  ]
+ },
+ {
+  "w": "with",
+  "pt": [
+   "com"
+  ],
+  "br": "uídh",
+  "ex": [
+   {
+    "en": "I live with my parents.",
+    "pt": "Eu moro com meus pais."
+   },
+   {
+    "en": "She is talking with her friend.",
+    "pt": "Ela está conversando com a amiga dela."
+   },
+   {
+    "en": "I want coffee with milk.",
+    "pt": "Eu quero café com leite."
+   }
+  ]
+ },
+ {
+  "w": "on",
+  "pt": [
+   "em, sobre"
+  ],
+  "br": "án",
+  "ex": [
+   {
+    "en": "The book is on the table.",
+    "pt": "O livro está sobre a mesa."
+   },
+   {
+    "en": "I work on Mondays.",
+    "pt": "Eu trabalho às segundas-feiras."
+   },
+   {
+    "en": "There is a picture on the wall.",
+    "pt": "Há um quadro na parede."
+   }
+  ]
+ },
+ {
+  "w": "at",
+  "pt": [
+   "em, a"
+  ],
+  "br": "ét",
+  "ex": [
+   {
+    "en": "I am at home.",
+    "pt": "Estou em casa."
+   },
+   {
+    "en": "She arrives at eight o'clock.",
+    "pt": "Ela chega às oito horas."
+   },
+   {
+    "en": "We met at the restaurant.",
+    "pt": "Nós nos encontramos no restaurante."
+   }
+  ]
+ },
+ {
+  "w": "by",
+  "pt": [
+   "por, perto de"
+  ],
+  "br": "bái",
+  "ex": [
+   {
+    "en": "This book was written by John.",
+    "pt": "Este livro foi escrito por John."
+   },
+   {
+    "en": "I go to work by bus.",
+    "pt": "Eu vou ao trabalho de ônibus."
+   },
+   {
+    "en": "She is standing by the window.",
+    "pt": "Ela está parada perto da janela."
+   }
+  ]
+ },
+ {
+  "w": "from",
+  "pt": [
+   "de, desde"
+  ],
+  "br": "frâm",
+  "ex": [
+   {
+    "en": "I am from Brazil.",
+    "pt": "Eu sou do Brasil."
+   },
+   {
+    "en": "This letter is from my brother.",
+    "pt": "Esta carta é do meu irmão."
+   },
+   {
+    "en": "She works from Monday to Friday.",
+    "pt": "Ela trabalha de segunda a sexta."
+   }
+  ]
+ },
+ {
+  "w": "about",
+  "pt": [
+   "sobre, a respeito de"
+  ],
+  "br": "a-BÁUT",
+  "ex": [
+   {
+    "en": "We are talking about English.",
+    "pt": "Estamos falando sobre inglês."
+   },
+   {
+    "en": "I know a lot about computers.",
+    "pt": "Sei muito sobre computadores."
+   },
+   {
+    "en": "What is this movie about?",
+    "pt": "Sobre o que é este filme?"
+   }
+  ]
+ },
+ {
+  "w": "into",
+  "pt": [
+   "para dentro de"
+  ],
+  "br": "ÍN-tu",
+  "ex": [
+   {
+    "en": "She walked into the room.",
+    "pt": "Ela entrou na sala."
+   },
+   {
+    "en": "He put the money into his pocket.",
+    "pt": "Ele colocou o dinheiro no bolso."
+   },
+   {
+    "en": "The cat jumped into the box.",
+    "pt": "O gato pulou para dentro da caixa."
+   }
+  ]
+ },
+ {
+  "w": "like",
+  "pt": [
+   "como, semelhante a"
+  ],
+  "br": "láik",
+  "ex": [
+   {
+    "en": "She looks like her mother.",
+    "pt": "Ela se parece com a mãe dela."
+   },
+   {
+    "en": "He runs like a professional athlete.",
+    "pt": "Ele corre como um atleta profissional."
+   },
+   {
+    "en": "I want a house like yours.",
+    "pt": "Quero uma casa como a sua."
+   }
+  ]
+ },
+ {
+  "w": "through",
+  "pt": [
+   "através de"
+  ],
+  "br": "thru",
+  "ex": [
+   {
+    "en": "We walked through the forest.",
+    "pt": "Caminhamos pela floresta."
+   },
+   {
+    "en": "The light came through the window.",
+    "pt": "A luz entrou pela janela."
+   },
+   {
+    "en": "She looked through the glass.",
+    "pt": "Ela olhou através do vidro."
+   }
+  ]
+ },
+ {
+  "w": "over",
+  "pt": [
+   "sobre, acima de"
+  ],
+  "br": "Ô-ver",
+  "ex": [
+   {
+    "en": "The plane flew over the city.",
+    "pt": "O avião voou sobre a cidade."
+   },
+   {
+    "en": "Put a blanket over the bed.",
+    "pt": "Coloque um cobertor sobre a cama."
+   },
+   {
+    "en": "There is a bridge over the river.",
+    "pt": "Há uma ponte sobre o rio."
+   }
+  ]
+ },
+ {
+  "w": "before",
+  "pt": [
+   "antes de"
+  ],
+  "br": "bi-FÓR",
+  "ex": [
+   {
+    "en": "Wash your hands before dinner.",
+    "pt": "Lave as mãos antes do jantar."
+   },
+   {
+    "en": "I always wake up before sunrise.",
+    "pt": "Sempre acordo antes do nascer do sol."
+   },
+   {
+    "en": "Think before you speak.",
+    "pt": "Pense antes de falar."
+   }
+  ]
+ },
+ {
+  "w": "between",
+  "pt": [
+   "entre"
+  ],
+  "br": "bi-TUIN",
+  "ex": [
+   {
+    "en": "The bank is between the school and the hospital.",
+    "pt": "O banco fica entre a escola e o hospital."
+   },
+   {
+    "en": "I sat between my friends.",
+    "pt": "Sentei entre meus amigos."
+   },
+   {
+    "en": "There is a big difference between them.",
+    "pt": "Há uma grande diferença entre eles."
+   }
+  ]
+ },
+ {
+  "w": "after",
+  "pt": [
+   "depois de"
+  ],
+  "br": "ÉF-ter",
+  "ex": [
+   {
+    "en": "I sleep after lunch.",
+    "pt": "Eu durmo depois do almoço."
+   },
+   {
+    "en": "She called me after work.",
+    "pt": "Ela me ligou depois do trabalho."
+   },
+   {
+    "en": "We went home after the movie.",
+    "pt": "Fomos para casa depois do filme."
+   }
+  ]
+ },
+ {
+  "w": "without",
+  "pt": [
+   "sem"
+  ],
+  "br": "ui-DHÁUT",
+  "ex": [
+   {
+    "en": "I can't live without music.",
+    "pt": "Não consigo viver sem música."
+   },
+   {
+    "en": "She left without saying goodbye.",
+    "pt": "Ela saiu sem se despedir."
+   },
+   {
+    "en": "He drinks coffee without sugar.",
+    "pt": "Ele bebe café sem açúcar."
+   }
+  ]
+ },
+ {
+  "w": "under",
+  "pt": [
+   "embaixo de"
+  ],
+  "br": "ÂN-der",
+  "ex": [
+   {
+    "en": "The dog is under the table.",
+    "pt": "O cachorro está embaixo da mesa."
+   },
+   {
+    "en": "I found my keys under the bed.",
+    "pt": "Encontrei minhas chaves debaixo da cama."
+   },
+   {
+    "en": "The children are playing under the tree.",
+    "pt": "As crianças estão brincando debaixo da árvore."
+   }
+  ]
+ },
+ {
+  "w": "against",
+  "pt": [
+   "contra"
+  ],
+  "br": "a-GUÉNST",
+  "ex": [
+   {
+    "en": "He is against the idea.",
+    "pt": "Ele é contra a ideia."
+   },
+   {
+    "en": "The ladder is against the wall.",
+    "pt": "A escada está encostada na parede."
+   },
+   {
+    "en": "We played against another team.",
+    "pt": "Jogamos contra outro time."
+   }
+  ]
+ },
+ {
+  "w": "during",
+  "pt": [
+   "durante"
+  ],
+  "br": "DU-ring",
+  "ex": [
+   {
+    "en": "I fell asleep during the movie.",
+    "pt": "Adormeci durante o filme."
+   },
+   {
+    "en": "She studied during the night.",
+    "pt": "Ela estudou durante a noite."
+   },
+   {
+    "en": "Don't talk during the lesson.",
+    "pt": "Não converse durante a aula."
+   }
+  ]
+ },
+ {
+  "w": "out of",
+  "pt": [
+   "para fora de, sem"
+  ],
+  "br": "áut âv",
+  "ex": [
+   {
+    "en": "He walked out of the house.",
+    "pt": "Ele saiu de casa."
+   },
+   {
+    "en": "She took the keys out of her bag.",
+    "pt": "Ela tirou as chaves da bolsa."
+   },
+   {
+    "en": "We are out of milk.",
+    "pt": "Estamos sem leite."
+   }
+  ]
+ },
+ {
+  "w": "across",
+  "pt": [
+   "através de, do outro lado de"
+  ],
+  "br": "a-KRÓS",
+  "ex": [
+   {
+    "en": "She walked across the street.",
+    "pt": "Ela atravessou a rua."
+   },
+   {
+    "en": "There is a park across the road.",
+    "pt": "Há um parque do outro lado da estrada."
+   },
+   {
+    "en": "We drove across the country.",
+    "pt": "Atravessamos o país de carro."
+   }
+  ]
+ },
+ {
+  "w": "down",
+  "pt": [
+   "para baixo, ao longo de"
+  ],
+  "br": "dáun",
+  "ex": [
+   {
+    "en": "He walked down the stairs.",
+    "pt": "Ele desceu as escadas."
+   },
+   {
+    "en": "She ran down the hill.",
+    "pt": "Ela desceu a colina correndo."
+   },
+   {
+    "en": "We drove down the street.",
+    "pt": "Dirigimos pela rua."
+   }
+  ]
+ },
+ {
+  "w": "behind",
+  "pt": [
+   "atrás de"
+  ],
+  "br": "bi-HÁIND",
+  "ex": [
+   {
+    "en": "The car is behind the house.",
+    "pt": "O carro está atrás da casa."
+   },
+   {
+    "en": "She is standing behind me.",
+    "pt": "Ela está parada atrás de mim."
+   },
+   {
+    "en": "The sun disappeared behind the clouds.",
+    "pt": "O sol desapareceu atrás das nuvens."
+   }
+  ]
+ },
+ {
+  "w": "since",
+  "pt": [
+   "desde"
+  ],
+  "br": "sins",
+  "ex": [
+   {
+    "en": "I have lived here since 2020.",
+    "pt": "Moro aqui desde 2020."
+   },
+   {
+    "en": "She has been sick since Monday.",
+    "pt": "Ela está doente desde segunda-feira."
+   },
+   {
+    "en": "We haven't talked since yesterday.",
+    "pt": "Não conversamos desde ontem."
+   }
+  ]
+ },
+ {
+  "w": "up",
+  "pt": [
+   "para cima, ao longo de"
+  ],
+  "br": "âp",
+  "ex": [
+   {
+    "en": "He climbed up the mountain.",
+    "pt": "Ele subiu a montanha."
+   },
+   {
+    "en": "She walked up the stairs.",
+    "pt": "Ela subiu as escadas."
+   },
+   {
+    "en": "We drove up the road.",
+    "pt": "Dirigimos estrada acima."
+   }
+  ]
+ },
+ {
+  "w": "until",
+  "pt": [
+   "até"
+  ],
+  "br": "an-TIL",
+  "ex": [
+   {
+    "en": "I work until five o'clock.",
+    "pt": "Trabalho até as cinco horas."
+   },
+   {
+    "en": "Stay here until tomorrow.",
+    "pt": "Fique aqui até amanhã."
+   },
+   {
+    "en": "She waited until midnight.",
+    "pt": "Ela esperou até meia-noite."
+   }
+  ]
+ },
+ {
+  "w": "among",
+  "pt": [
+   "entre (vários)"
+  ],
+  "br": "a-MÂNG",
+  "ex": [
+   {
+    "en": "She was sitting among her friends.",
+    "pt": "Ela estava sentada entre seus amigos."
+   },
+   {
+    "en": "This is popular among teenagers.",
+    "pt": "Isso é popular entre adolescentes."
+   },
+   {
+    "en": "He felt comfortable among strangers.",
+    "pt": "Ele se sentiu confortável entre desconhecidos."
+   }
+  ]
+ },
+ {
+  "w": "above",
+  "pt": [
+   "acima de"
+  ],
+  "br": "a-BÂV",
+  "ex": [
+   {
+    "en": "The lamp is above the table.",
+    "pt": "A lâmpada está acima da mesa."
+   },
+   {
+    "en": "The temperature is above zero.",
+    "pt": "A temperatura está acima de zero."
+   },
+   {
+    "en": "Her apartment is above mine.",
+    "pt": "O apartamento dela fica acima do meu."
+   }
+  ]
+ },
+ {
+  "w": "along",
+  "pt": [
+   "ao longo de"
+  ],
+  "br": "a-LÓNG",
+  "ex": [
+   {
+    "en": "We walked along the beach.",
+    "pt": "Caminhamos ao longo da praia."
+   },
+   {
+    "en": "There are trees along the road.",
+    "pt": "Há árvores ao longo da estrada."
+   },
+   {
+    "en": "He ran along the river.",
+    "pt": "Ele correu ao longo do rio."
+   }
+  ]
+ },
+ {
+  "w": "as",
+  "pt": [
+   "como, na qualidade de"
+  ],
+  "br": "éz",
+  "ex": [
+   {
+    "en": "He works as a teacher.",
+    "pt": "Ele trabalha como professor."
+   },
+   {
+    "en": "I use this room as an office.",
+    "pt": "Uso este cômodo como escritório."
+   },
+   {
+    "en": "She was hired as a manager.",
+    "pt": "Ela foi contratada como gerente."
+   }
+  ]
+ },
+ {
+  "w": "off",
+  "pt": [
+   "fora de, afastado de"
+  ],
+  "br": "óf",
+  "ex": [
+   {
+    "en": "Take your shoes off the bed.",
+    "pt": "Tire seus sapatos de cima da cama."
+   },
+   {
+    "en": "The cat jumped off the chair.",
+    "pt": "O gato pulou da cadeira."
+   },
+   {
+    "en": "He fell off his bike.",
+    "pt": "Ele caiu da bicicleta."
+   }
+  ]
+ },
+ {
+  "w": "around",
+  "pt": [
+   "ao redor de"
+  ],
+  "br": "a-RÁUND",
+  "ex": [
+   {
+    "en": "We walked around the park.",
+    "pt": "Caminhamos ao redor do parque."
+   },
+   {
+    "en": "There are many shops around here.",
+    "pt": "Há muitas lojas por aqui."
+   },
+   {
+    "en": "She put her arms around me.",
+    "pt": "Ela colocou os braços ao meu redor."
+   }
+  ]
+ },
+ {
+  "w": "near",
+  "pt": [
+   "perto de"
+  ],
+  "br": "nír",
+  "ex": [
+   {
+    "en": "I live near the beach.",
+    "pt": "Moro perto da praia."
+   },
+   {
+    "en": "There is a hospital near my house.",
+    "pt": "Há um hospital perto da minha casa."
+   },
+   {
+    "en": "She sat near the window.",
+    "pt": "Ela sentou perto da janela."
+   }
+  ]
+ },
+ {
+  "w": "inside",
+  "pt": [
+   "dentro de"
+  ],
+  "br": "in-SÁID",
+  "ex": [
+   {
+    "en": "The children are inside the house.",
+    "pt": "As crianças estão dentro da casa."
+   },
+   {
+    "en": "There is a letter inside the box.",
+    "pt": "Há uma carta dentro da caixa."
+   },
+   {
+    "en": "He left his phone inside the car.",
+    "pt": "Ele deixou o celular dentro do carro."
+   }
+  ]
+ },
+ {
+  "w": "outside",
+  "pt": [
+   "fora de"
+  ],
+  "br": "áut-SÁID",
+  "ex": [
+   {
+    "en": "She is waiting outside the school.",
+    "pt": "Ela está esperando do lado de fora da escola."
+   },
+   {
+    "en": "The dog is outside the house.",
+    "pt": "O cachorro está fora de casa."
+   },
+   {
+    "en": "We ate outside the restaurant.",
+    "pt": "Comemos do lado de fora do restaurante."
+   }
+  ]
+ },
+ {
+  "w": "beyond",
+  "pt": [
+   "além de"
+  ],
+  "br": "bi-ÁND",
+  "ex": [
+   {
+    "en": "The village is beyond the mountains.",
+    "pt": "A vila fica além das montanhas."
+   },
+   {
+    "en": "This problem is beyond my knowledge.",
+    "pt": "Este problema está além do meu conhecimento."
+   },
+   {
+    "en": "The road continues beyond the bridge.",
+    "pt": "A estrada continua além da ponte."
+   }
+  ]
+ },
+ {
+  "w": "toward",
+  "pt": [
+   "em direção a"
+  ],
+  "br": "tu-UÓRD",
+  "ex": [
+   {
+    "en": "She walked toward the door.",
+    "pt": "Ela caminhou em direção à porta."
+   },
+   {
+    "en": "He moved toward me.",
+    "pt": "Ele se aproximou de mim."
+   },
+   {
+    "en": "The dog ran toward its owner.",
+    "pt": "O cachorro correu em direção ao dono."
+   }
+  ]
+ },
+ {
+  "w": "within",
+  "pt": [
+   "dentro de, no prazo de"
+  ],
+  "br": "ui-DHÍN",
+  "ex": [
+   {
+    "en": "I will finish within an hour.",
+    "pt": "Vou terminar dentro de uma hora."
+   },
+   {
+    "en": "The answer is within the book.",
+    "pt": "A resposta está dentro do livro."
+   },
+   {
+    "en": "Please stay within the limits.",
+    "pt": "Por favor, permaneça dentro dos limites."
+   }
+  ]
+ },
+ {
+  "w": "upon",
+  "pt": [
+   "sobre, em"
+  ],
+  "br": "a-PÁN",
+  "ex": [
+   {
+    "en": "Once upon a time, there was a king.",
+    "pt": "Era uma vez um rei."
+   },
+   {
+    "en": "The decision depends upon you.",
+    "pt": "A decisão depende de você."
+   },
+   {
+    "en": "She placed her hand upon his shoulder.",
+    "pt": "Ela colocou a mão sobre o ombro dele."
+   }
+  ]
+ },
+ {
+  "w": "onto",
+  "pt": [
+   "para cima de"
+  ],
+  "br": "ÁN-tu",
+  "ex": [
+   {
+    "en": "The cat jumped onto the table.",
+    "pt": "O gato pulou para cima da mesa."
+   },
+   {
+    "en": "He climbed onto the roof.",
+    "pt": "Ele subiu no telhado."
+   },
+   {
+    "en": "She put the books onto the shelf.",
+    "pt": "Ela colocou os livros na prateleira."
+   }
+  ]
+ },
+ {
+  "w": "past",
+  "pt": [
+   "passando por, além de"
+  ],
+  "br": "pést",
+  "ex": [
+   {
+    "en": "We walked past the school.",
+    "pt": "Passamos pela escola."
+   },
+   {
+    "en": "The bus went past my house.",
+    "pt": "O ônibus passou pela minha casa."
+   },
+   {
+    "en": "It is past midnight.",
+    "pt": "Já passou da meia-noite."
+   }
+  ]
+ },
+ {
+  "w": "except",
+  "pt": [
+   "exceto"
+  ],
+  "br": "ik-SÉPT",
+  "ex": [
+   {
+    "en": "Everyone came except John.",
+    "pt": "Todos vieram, exceto John."
+   },
+   {
+    "en": "I like all fruits except bananas.",
+    "pt": "Gosto de todas as frutas, exceto bananas."
+   },
+   {
+    "en": "The store is open every day except Sunday.",
+    "pt": "A loja abre todos os dias, exceto domingo."
+   }
+  ]
+ },
+ {
+  "w": "despite",
+  "pt": [
+   "apesar de"
+  ],
+  "br": "di-SPÁIT",
+  "ex": [
+   {
+    "en": "Despite the rain, we went outside.",
+    "pt": "Apesar da chuva, fomos para fora."
+   },
+   {
+    "en": "She smiled despite her problems.",
+    "pt": "Ela sorriu apesar dos problemas."
+   },
+   {
+    "en": "Despite being tired, he kept working.",
+    "pt": "Apesar de estar cansado, ele continuou trabalhando."
+   }
+  ]
+ },
+ {
+  "w": "throughout",
+  "pt": [
+   "por todo, durante todo"
+  ],
+  "br": "thru-ÁUT",
+  "ex": [
+   {
+    "en": "It rained throughout the night.",
+    "pt": "Choveu durante toda a noite."
+   },
+   {
+    "en": "She traveled throughout Europe.",
+    "pt": "Ela viajou por toda a Europa."
+   },
+   {
+    "en": "The news spread throughout the country.",
+    "pt": "A notícia se espalhou por todo o país."
+   }
+  ]
+ },
+ {
+  "w": "beneath",
+  "pt": [
+   "debaixo de"
+  ],
+  "br": "bi-NITH",
+  "ex": [
+   {
+    "en": "The treasure is beneath the ground.",
+    "pt": "O tesouro está debaixo da terra."
+   },
+   {
+    "en": "The cat was hiding beneath the bed.",
+    "pt": "O gato estava escondido debaixo da cama."
+   },
+   {
+    "en": "We found a small box beneath the table.",
+    "pt": "Encontramos uma pequena caixa debaixo da mesa."
+   }
+  ]
+ },
+ {
+  "w": "underneath",
+  "pt": [
+   "embaixo de"
+  ],
+  "br": "ân-der-NITH",
+  "ex": [
+   {
+    "en": "My shoes are underneath the bed.",
+    "pt": "Meus sapatos estão embaixo da cama."
+   },
+   {
+    "en": "There is a box underneath the desk.",
+    "pt": "Há uma caixa embaixo da escrivaninha."
+   },
+   {
+    "en": "The keys were underneath the newspaper.",
+    "pt": "As chaves estavam embaixo do jornal."
+   }
+  ]
+ },
+ {
+  "w": "beside",
+  "pt": [
+   "ao lado de"
+  ],
+  "br": "bi-SÁID",
+  "ex": [
+   {
+    "en": "She sat beside me.",
+    "pt": "Ela sentou ao meu lado."
+   },
+   {
+    "en": "The hotel is beside the beach.",
+    "pt": "O hotel fica ao lado da praia."
+   },
+   {
+    "en": "He placed the bag beside the door.",
+    "pt": "Ele colocou a bolsa ao lado da porta."
+   }
+  ]
+ },
+ {
+  "w": "opposite",
+  "pt": [
+   "em frente a, oposto a"
+  ],
+  "br": "Á-pe-zit",
+  "ex": [
+   {
+    "en": "The bank is opposite the supermarket.",
+    "pt": "O banco fica em frente ao supermercado."
+   },
+   {
+    "en": "She sat opposite me.",
+    "pt": "Ela sentou na minha frente."
+   },
+   {
+    "en": "My house is opposite the park.",
+    "pt": "Minha casa fica em frente ao parque."
+   }
+  ]
+ },
+ {
+  "w": "below",
+  "pt": [
+   "abaixo de"
+  ],
+  "br": "bi-LÔU",
+  "ex": [
+   {
+    "en": "The temperature is below zero.",
+    "pt": "A temperatura está abaixo de zero."
+   },
+   {
+    "en": "The village is below the mountain.",
+    "pt": "A vila fica abaixo da montanha."
+   },
+   {
+    "en": "Please write your name below the line.",
+    "pt": "Por favor, escreva seu nome abaixo da linha."
+   }
+  ]
+ },
+ {
+  "w": "alongside",
+  "pt": [
+   "ao lado de"
+  ],
+  "br": "a-lóng-SÁID",
+  "ex": [
+   {
+    "en": "She walked alongside her brother.",
+    "pt": "Ela caminhou ao lado do irmão."
+   },
+   {
+    "en": "The boat sailed alongside the ship.",
+    "pt": "O barco navegou ao lado do navio."
+   },
+   {
+    "en": "He worked alongside experienced teachers.",
+    "pt": "Ele trabalhou ao lado de professores experientes."
+   }
+  ]
+ },
+ {
+  "w": "amid",
+  "pt": [
+   "em meio a"
+  ],
+  "br": "a-MÍD",
+  "ex": [
+   {
+    "en": "He stood amid the crowd.",
+    "pt": "Ele ficou em meio à multidão."
+   },
+   {
+    "en": "The house was built amid the trees.",
+    "pt": "A casa foi construída em meio às árvores."
+   },
+   {
+    "en": "She remained calm amid the chaos.",
+    "pt": "Ela permaneceu calma em meio ao caos."
+   }
+  ]
+ },
+ {
+  "w": "amidst",
+  "pt": [
+   "em meio a"
+  ],
+  "br": "a-MÍDST",
+  "ex": [
+   {
+    "en": "She found peace amidst the noise.",
+    "pt": "Ela encontrou paz em meio ao barulho."
+   },
+   {
+    "en": "The castle stood amidst the mountains.",
+    "pt": "O castelo ficava em meio às montanhas."
+   },
+   {
+    "en": "He smiled amidst all the difficulties.",
+    "pt": "Ele sorriu em meio a todas as dificuldades."
+   }
+  ]
+ },
+ {
+  "w": "inside of",
+  "pt": [
+   "dentro de"
+  ],
+  "br": "in-SÁID âv",
+  "ex": [
+   {
+    "en": "There is food inside of the refrigerator.",
+    "pt": "Há comida dentro da geladeira."
+   },
+   {
+    "en": "The children are inside of the house.",
+    "pt": "As crianças estão dentro da casa."
+   },
+   {
+    "en": "I found money inside of the drawer.",
+    "pt": "Encontrei dinheiro dentro da gaveta."
+   }
+  ]
+ },
+ {
+  "w": "outside of",
+  "pt": [
+   "fora de"
+  ],
+  "br": "áut-SÁID âv",
+  "ex": [
+   {
+    "en": "He was waiting outside of the building.",
+    "pt": "Ele estava esperando do lado de fora do prédio."
+   },
+   {
+    "en": "There is a restaurant outside of the hotel.",
+    "pt": "Há um restaurante fora do hotel."
+   },
+   {
+    "en": "I rarely travel outside of Brazil.",
+    "pt": "Raramente viajo para fora do Brasil."
+   }
+  ]
+ },
+ {
+  "w": "ahead of",
+  "pt": [
+   "à frente de"
+  ],
+  "br": "a-HÉD âv",
+  "ex": [
+   {
+    "en": "She is walking ahead of us.",
+    "pt": "Ela está caminhando à nossa frente."
+   },
+   {
+    "en": "We arrived ahead of schedule.",
+    "pt": "Chegamos antes do previsto."
+   },
+   {
+    "en": "He is ahead of everyone in the race.",
+    "pt": "Ele está à frente de todos na corrida."
+   }
+  ]
+ },
+ {
+  "w": "apart from",
+  "pt": [
+   "além de, exceto"
+  ],
+  "br": "a-PÁRT frâm",
+  "ex": [
+   {
+    "en": "Apart from English, I also study Spanish.",
+    "pt": "Além de inglês, também estudo espanhol."
+   },
+   {
+    "en": "Apart from John, everyone agreed.",
+    "pt": "Exceto John, todos concordaram."
+   },
+   {
+    "en": "Apart from a small mistake, the work was perfect.",
+    "pt": "Tirando um pequeno erro, o trabalho estava perfeito."
+   }
+  ]
+ },
+ {
+  "w": "because of",
+  "pt": [
+   "por causa de"
+  ],
+  "br": "bi-KÂZ âv",
+  "ex": [
+   {
+    "en": "We stayed home because of the rain.",
+    "pt": "Ficamos em casa por causa da chuva."
+   },
+   {
+    "en": "He was late because of traffic.",
+    "pt": "Ele se atrasou por causa do trânsito."
+   },
+   {
+    "en": "She succeeded because of her hard work.",
+    "pt": "Ela teve sucesso por causa de seu trabalho árduo."
+   }
+  ]
+ },
+ {
+  "w": "due to",
+  "pt": [
+   "devido a"
+  ],
+  "br": "DU tu",
+  "ex": [
+   {
+    "en": "The flight was delayed due to bad weather.",
+    "pt": "O voo atrasou devido ao mau tempo."
+   },
+   {
+    "en": "The store is closed due to renovations.",
+    "pt": "A loja está fechada devido a reformas."
+   },
+   {
+    "en": "He missed the meeting due to an emergency.",
+    "pt": "Ele perdeu a reunião devido a uma emergência."
+   }
+  ]
+ },
+ {
+  "w": "in front of",
+  "pt": [
+   "na frente de"
+  ],
+  "br": "in frânt âv",
+  "ex": [
+   {
+    "en": "The car is in front of the house.",
+    "pt": "O carro está na frente da casa."
+   },
+   {
+    "en": "She is standing in front of the mirror.",
+    "pt": "Ela está parada na frente do espelho."
+   },
+   {
+    "en": "There is a tree in front of my window.",
+    "pt": "Há uma árvore na frente da minha janela."
+   }
+  ]
+ },
+ {
+  "w": "in spite of",
+  "pt": [
+   "apesar de"
+  ],
+  "br": "in spáit âv",
+  "ex": [
+   {
+    "en": "In spite of the cold, we went swimming.",
+    "pt": "Apesar do frio, fomos nadar."
+   },
+   {
+    "en": "He continued working in spite of the pain.",
+    "pt": "Ele continuou trabalhando apesar da dor."
+   },
+   {
+    "en": "In spite of everything, she remained happy.",
+    "pt": "Apesar de tudo, ela permaneceu feliz."
+   }
+  ]
+ },
+ {
+  "w": "instead of",
+  "pt": [
+   "em vez de"
+  ],
+  "br": "in-STÉD âv",
+  "ex": [
+   {
+    "en": "I drank water instead of soda.",
+    "pt": "Bebi água em vez de refrigerante."
+   },
+   {
+    "en": "She watched a movie instead of studying.",
+    "pt": "Ela assistiu a um filme em vez de estudar."
+   },
+   {
+    "en": "Let's walk instead of taking the bus.",
+    "pt": "Vamos caminhar em vez de pegar o ônibus."
+   }
+  ]
+ },
+ {
+  "w": "next to",
+  "pt": [
+   "ao lado de"
+  ],
+  "br": "nékst tu",
+  "ex": [
+   {
+    "en": "I live next to a supermarket.",
+    "pt": "Moro ao lado de um supermercado."
+   },
+   {
+    "en": "She sat next to her mother.",
+    "pt": "Ela sentou ao lado da mãe."
+   },
+   {
+    "en": "The bathroom is next to the bedroom.",
+    "pt": "O banheiro fica ao lado do quarto."
+   }
+  ]
+ },
+ {
+  "w": "close to",
+  "pt": [
+   "perto de"
+  ],
+  "br": "klôus tu",
+  "ex": [
+   {
+    "en": "My school is close to my house.",
+    "pt": "Minha escola fica perto da minha casa."
+   },
+   {
+    "en": "The hotel is close to the beach.",
+    "pt": "O hotel fica perto da praia."
+   },
+   {
+    "en": "We are close to the finish line.",
+    "pt": "Estamos perto da linha de chegada."
+   }
+  ]
+ },
+ {
+  "w": "far from",
+  "pt": [
+   "longe de"
+  ],
+  "br": "fár frâm",
+  "ex": [
+   {
+    "en": "My house is far from the city center.",
+    "pt": "Minha casa fica longe do centro da cidade."
+   },
+   {
+    "en": "The beach is far from here.",
+    "pt": "A praia fica longe daqui."
+   },
+   {
+    "en": "His opinion is far from the truth.",
+    "pt": "A opinião dele está longe da verdade."
+   }
+  ]
+ },
+ {
+  "w": "according to",
+  "pt": [
+   "de acordo com"
+  ],
+  "br": "a-KÓR-ding tu",
+  "ex": [
+   {
+    "en": "According to the news, it will rain tomorrow.",
+    "pt": "De acordo com as notícias, vai chover amanhã."
+   },
+   {
+    "en": "According to my teacher, this is correct.",
+    "pt": "De acordo com meu professor, isso está correto."
+   },
+   {
+    "en": "According to the rules, we must wait.",
+    "pt": "De acordo com as regras, precisamos esperar."
+   }
+  ]
+ },
+ {
+  "w": "as for",
+  "pt": [
+   "quanto a"
+  ],
+  "br": "éz fór",
+  "ex": [
+   {
+    "en": "As for me, I prefer coffee.",
+    "pt": "Quanto a mim, prefiro café."
+   },
+   {
+    "en": "As for the money, we can discuss it later.",
+    "pt": "Quanto ao dinheiro, podemos conversar sobre isso depois."
+   },
+   {
+    "en": "As for John, I haven't seen him today.",
+    "pt": "Quanto a John, não o vi hoje."
+   }
+  ]
+ },
+ {
+  "w": "as well as",
+  "pt": [
+   "assim como, além de"
+  ],
+  "br": "éz uél éz",
+  "ex": [
+   {
+    "en": "She speaks English as well as Spanish.",
+    "pt": "Ela fala inglês assim como espanhol."
+   },
+   {
+    "en": "He plays football as well as basketball.",
+    "pt": "Ele joga futebol assim como basquete."
+   },
+   {
+    "en": "I bought bread as well as milk.",
+    "pt": "Comprei pão além de leite."
+   }
+  ]
+ },
+ {
+  "w": "in addition to",
+  "pt": [
+   "além de"
+  ],
+  "br": "in a-DÍ-chen tu",
+  "ex": [
+   {
+    "en": "In addition to English, she speaks French.",
+    "pt": "Além de inglês, ela fala francês."
+   },
+   {
+    "en": "In addition to his job, he studies at night.",
+    "pt": "Além do trabalho, ele estuda à noite."
+   },
+   {
+    "en": "In addition to the book, I bought a notebook.",
+    "pt": "Além do livro, comprei um caderno."
+   }
+  ]
+ },
+ {
+  "w": "in case of",
+  "pt": [
+   "em caso de"
+  ],
+  "br": "in kêis âv",
+  "ex": [
+   {
+    "en": "In case of fire, use the stairs.",
+    "pt": "Em caso de incêndio, use as escadas."
+   },
+   {
+    "en": "In case of emergency, call this number.",
+    "pt": "Em caso de emergência, ligue para este número."
+   },
+   {
+    "en": "In case of rain, the event will be canceled.",
+    "pt": "Em caso de chuva, o evento será cancelado."
+   }
+  ]
+ },
+ {
+  "w": "in place of",
+  "pt": [
+   "no lugar de"
+  ],
+  "br": "in plêis âv",
+  "ex": [
+   {
+    "en": "I used honey in place of sugar.",
+    "pt": "Usei mel no lugar de açúcar."
+   },
+   {
+    "en": "She went to the meeting in place of her boss.",
+    "pt": "Ela foi à reunião no lugar do chefe."
+   },
+   {
+    "en": "You can use water in place of milk.",
+    "pt": "Você pode usar água no lugar de leite."
+   }
+  ]
+ },
+ {
+  "w": "in terms of",
+  "pt": [
+   "em termos de"
+  ],
+  "br": "in târmz âv",
+  "ex": [
+   {
+    "en": "This computer is better in terms of performance.",
+    "pt": "Este computador é melhor em termos de desempenho."
+   },
+   {
+    "en": "In terms of quality, this product is excellent.",
+    "pt": "Em termos de qualidade, este produto é excelente."
+   },
+   {
+    "en": "We need to improve in terms of speed.",
+    "pt": "Precisamos melhorar em termos de velocidade."
+   }
+  ]
+ },
+ {
+  "w": "on behalf of",
+  "pt": [
+   "em nome de"
+  ],
+  "br": "án bi-HÉF âv",
+  "ex": [
+   {
+    "en": "I am speaking on behalf of my team.",
+    "pt": "Estou falando em nome da minha equipe."
+   },
+   {
+    "en": "She accepted the award on behalf of her father.",
+    "pt": "Ela aceitou o prêmio em nome do pai."
+   },
+   {
+    "en": "On behalf of everyone, thank you.",
+    "pt": "Em nome de todos, obrigado."
+   }
+  ]
+ },
+ {
+  "w": "with regard to",
+  "pt": [
+   "com relação a"
+  ],
+  "br": "uídh ri-GÁRD tu",
+  "ex": [
+   {
+    "en": "I have a question with regard to your project.",
+    "pt": "Tenho uma pergunta com relação ao seu projeto."
+   },
+   {
+    "en": "With regard to the payment, everything is ready.",
+    "pt": "Com relação ao pagamento, está tudo pronto."
+   },
+   {
+    "en": "We need more information with regard to this problem.",
+    "pt": "Precisamos de mais informações sobre este problema."
+   }
+  ]
+ },
+ {
+  "w": "with respect to",
+  "pt": [
+   "no que diz respeito a"
+  ],
+  "br": "uídh ri-SPÉKT tu",
+  "ex": [
+   {
+    "en": "With respect to your question, I agree.",
+    "pt": "No que diz respeito à sua pergunta, concordo."
+   },
+   {
+    "en": "We made changes with respect to the schedule.",
+    "pt": "Fizemos mudanças em relação ao cronograma."
+   },
+   {
+    "en": "With respect to quality, this product is excellent.",
+    "pt": "No que diz respeito à qualidade, este produto é excelente."
+   }
+  ]
+ },
+ {
+  "w": "by means of",
+  "pt": [
+   "por meio de"
+  ],
+  "br": "bái minz âv",
+  "ex": [
+   {
+    "en": "We communicate by means of email.",
+    "pt": "Nós nos comunicamos por meio de e-mail."
+   },
+   {
+    "en": "The machine works by means of electricity.",
+    "pt": "A máquina funciona por meio de eletricidade."
+   },
+   {
+    "en": "He escaped by means of a small boat.",
+    "pt": "Ele escapou por meio de um pequeno barco."
+   }
+  ]
+ },
+ {
+  "w": "for the sake of",
+  "pt": [
+   "em benefício de, pelo bem de"
+  ],
+  "br": "fór dhe sêik âv",
+  "ex": [
+   {
+    "en": "I did it for the sake of my family.",
+    "pt": "Fiz isso pelo bem da minha família."
+   },
+   {
+    "en": "Let's stay together for the sake of the children.",
+    "pt": "Vamos ficar juntos pelo bem das crianças."
+   },
+   {
+    "en": "She changed her habits for the sake of her health.",
+    "pt": "Ela mudou seus hábitos em benefício da saúde."
+   }
+  ]
+ },
+ {
+  "w": "in accordance with",
+  "pt": [
+   "de acordo com"
+  ],
+  "br": "in a-KÓR-dens uídh",
+  "ex": [
+   {
+    "en": "Everything was done in accordance with the rules.",
+    "pt": "Tudo foi feito de acordo com as regras."
+   },
+   {
+    "en": "We acted in accordance with the law.",
+    "pt": "Agimos de acordo com a lei."
+   },
+   {
+    "en": "The project was completed in accordance with the plan.",
+    "pt": "O projeto foi concluído de acordo com o plano."
+   }
+  ]
+ },
+ {
+  "w": "in comparison with",
+  "pt": [
+   "em comparação com"
+  ],
+  "br": "in kem-PÉ-ri-sen uídh",
+  "ex": [
+   {
+    "en": "This computer is cheap in comparison with that one.",
+    "pt": "Este computador é barato em comparação com aquele."
+   },
+   {
+    "en": "In comparison with last year, sales increased.",
+    "pt": "Em comparação com o ano passado, as vendas aumentaram."
+   },
+   {
+    "en": "My room is small in comparison with yours.",
+    "pt": "Meu quarto é pequeno em comparação com o seu."
+   }
+  ]
+ },
+ {
+  "w": "in contrast to",
+  "pt": [
+   "em contraste com"
+  ],
+  "br": "in KÁN-trést tu",
+  "ex": [
+   {
+    "en": "In contrast to his brother, he is very quiet.",
+    "pt": "Em contraste com o irmão, ele é muito quieto."
+   },
+   {
+    "en": "The city is noisy in contrast to the countryside.",
+    "pt": "A cidade é barulhenta, em contraste com o campo."
+   },
+   {
+    "en": "In contrast to yesterday, today is sunny.",
+    "pt": "Em contraste com ontem, hoje está ensolarado."
+   }
+  ]
+ },
+ {
+  "w": "in exchange for",
+  "pt": [
+   "em troca de"
+  ],
+  "br": "in iks-TCHÊINDJ fór",
+  "ex": [
+   {
+    "en": "He gave me his watch in exchange for my phone.",
+    "pt": "Ele me deu seu relógio em troca do meu celular."
+   },
+   {
+    "en": "She worked in exchange for food.",
+    "pt": "Ela trabalhou em troca de comida."
+   },
+   {
+    "en": "I received a gift in exchange for my help.",
+    "pt": "Recebi um presente em troca da minha ajuda."
+   }
+  ]
+ },
+ {
+  "w": "in relation to",
+  "pt": [
+   "em relação a"
+  ],
+  "br": "in ri-LÊI-chen tu",
+  "ex": [
+   {
+    "en": "We need more information in relation to this case.",
+    "pt": "Precisamos de mais informações em relação a este caso."
+   },
+   {
+    "en": "His salary increased in relation to his experience.",
+    "pt": "O salário dele aumentou em relação à experiência."
+   },
+   {
+    "en": "I have a question in relation to your offer.",
+    "pt": "Tenho uma pergunta em relação à sua oferta."
+   }
+  ]
+ },
+ {
+  "w": "in response to",
+  "pt": [
+   "em resposta a"
+  ],
+  "br": "in ri-SPÁNS tu",
+  "ex": [
+   {
+    "en": "She smiled in response to his question.",
+    "pt": "Ela sorriu em resposta à pergunta dele."
+   },
+   {
+    "en": "The company changed its policy in response to complaints.",
+    "pt": "A empresa mudou sua política em resposta às reclamações."
+   },
+   {
+    "en": "He wrote a letter in response to the invitation.",
+    "pt": "Ele escreveu uma carta em resposta ao convite."
+   }
+  ]
+ },
+ {
+  "w": "in connection with",
+  "pt": [
+   "em conexão com, relacionado a"
+  ],
+  "br": "in ke-NÉK-chen uídh",
+  "ex": [
+   {
+    "en": "I am calling in connection with your order.",
+    "pt": "Estou ligando em relação ao seu pedido."
+   },
+   {
+    "en": "The police asked questions in connection with the case.",
+    "pt": "A polícia fez perguntas relacionadas ao caso."
+   },
+   {
+    "en": "We received an email in connection with the project.",
+    "pt": "Recebemos um e-mail relacionado ao projeto."
+   }
+  ]
+ },
+ {
+  "w": "in the middle of",
+  "pt": [
+   "no meio de"
+  ],
+  "br": "in dhe MÍ-del âv",
+  "ex": [
+   {
+    "en": "She is standing in the middle of the room.",
+    "pt": "Ela está parada no meio da sala."
+   },
+   {
+    "en": "I woke up in the middle of the night.",
+    "pt": "Acordei no meio da noite."
+   },
+   {
+    "en": "There is a tree in the middle of the garden.",
+    "pt": "Há uma árvore no meio do jardim."
+   }
+  ]
+ },
+ {
+  "w": "on account of",
+  "pt": [
+   "por causa de"
+  ],
+  "br": "án a-KÁUNT âv",
+  "ex": [
+   {
+    "en": "The game was canceled on account of the rain.",
+    "pt": "O jogo foi cancelado por causa da chuva."
+   },
+   {
+    "en": "He stayed home on account of his illness.",
+    "pt": "Ele ficou em casa por causa da doença."
+   },
+   {
+    "en": "The road was closed on account of an accident.",
+    "pt": "A estrada foi fechada por causa de um acidente."
+   }
+  ]
+ },
+ {
+  "w": "on the basis of",
+  "pt": [
+   "com base em"
+  ],
+  "br": "án dhe BÊI-sis âv",
+  "ex": [
+   {
+    "en": "We made the decision on the basis of the evidence.",
+    "pt": "Tomamos a decisão com base nas evidências."
+   },
+   {
+    "en": "The price is calculated on the basis of weight.",
+    "pt": "O preço é calculado com base no peso."
+   },
+   {
+    "en": "She was chosen on the basis of her experience.",
+    "pt": "Ela foi escolhida com base em sua experiência."
+   }
+  ]
+ },
+ {
+  "w": "with the exception of",
+  "pt": [
+   "com exceção de"
+  ],
+  "br": "uídh dhe ik-SÉP-chen âv",
+  "ex": [
+   {
+    "en": "Everyone passed the test with the exception of John.",
+    "pt": "Todos passaram na prova, com exceção de John."
+   },
+   {
+    "en": "The store is open every day with the exception of Sunday.",
+    "pt": "A loja abre todos os dias, com exceção de domingo."
+   },
+   {
+    "en": "I like all colors with the exception of yellow.",
+    "pt": "Gosto de todas as cores, com exceção do amarelo."
+   }
+  ]
+ },
+ {
+  "w": "prior to",
+  "pt": [
+   "antes de"
+  ],
+  "br": "PRÁI-er tu",
+  "ex": [
+   {
+    "en": "Please arrive prior to the meeting.",
+    "pt": "Por favor, chegue antes da reunião."
+   },
+   {
+    "en": "He had never traveled prior to that year.",
+    "pt": "Ele nunca havia viajado antes daquele ano."
+   },
+   {
+    "en": "The documents must be signed prior to departure.",
+    "pt": "Os documentos devem ser assinados antes da partida."
+   }
+  ]
+ },
+ {
+  "w": "subsequent to",
+  "pt": [
+   "depois de, posteriormente a"
+  ],
+  "br": "SÂB-se-kuent tu",
+  "ex": [
+   {
+    "en": "Subsequent to the meeting, we changed the plan.",
+    "pt": "Depois da reunião, mudamos o plano."
+   },
+   {
+    "en": "He moved to another city subsequent to his graduation.",
+    "pt": "Ele se mudou para outra cidade depois de sua formatura."
+   },
+   {
+    "en": "The payment was made subsequent to the agreement.",
+    "pt": "O pagamento foi feito depois do acordo."
+   }
+  ]
+ },
+ {
+  "w": "up to",
+  "pt": [
+   "até"
+  ],
+  "br": "âp tu",
+  "ex": [
+   {
+    "en": "You can invite up to ten people.",
+    "pt": "Você pode convidar até dez pessoas."
+   },
+   {
+    "en": "The temperature can reach up to forty degrees.",
+    "pt": "A temperatura pode chegar a até quarenta graus."
+   },
+   {
+    "en": "It is up to you to decide.",
+    "pt": "Cabe a você decidir."
+   }
+  ]
+ },
+ {
+  "w": "as opposed to",
+  "pt": [
+   "em oposição a, ao contrário de"
+  ],
+  "br": "éz a-PÓZD tu",
+  "ex": [
+   {
+    "en": "I prefer tea as opposed to coffee.",
+    "pt": "Prefiro chá em vez de café."
+   },
+   {
+    "en": "She likes working alone as opposed to working in a team.",
+    "pt": "Ela gosta de trabalhar sozinha, ao contrário de trabalhar em equipe."
+   },
+   {
+    "en": "This is a practical solution as opposed to a theoretical one.",
+    "pt": "Esta é uma solução prática, em oposição a uma teórica."
+   }
+  ]
+ },
+ {
+  "w": "contrary to",
+  "pt": [
+   "contrário a"
+  ],
+  "br": "KÁN-tré-ri tu",
+  "ex": [
+   {
+    "en": "Contrary to popular belief, this is not difficult.",
+    "pt": "Ao contrário do que muitos acreditam, isso não é difícil."
+   },
+   {
+    "en": "Contrary to expectations, he won the game.",
+    "pt": "Ao contrário das expectativas, ele venceu o jogo."
+   },
+   {
+    "en": "Contrary to the rules, he entered the room.",
+    "pt": "Contrariamente às regras, ele entrou na sala."
+   }
+  ]
+ },
+ {
+  "w": "thanks to",
+  "pt": [
+   "graças a"
+  ],
+  "br": "thénks tu",
+  "ex": [
+   {
+    "en": "Thanks to you, I learned English.",
+    "pt": "Graças a você, aprendi inglês."
+   },
+   {
+    "en": "We arrived on time thanks to the driver.",
+    "pt": "Chegamos a tempo graças ao motorista."
+   },
+   {
+    "en": "Thanks to technology, communication is easier.",
+    "pt": "Graças à tecnologia, a comunicação é mais fácil."
+   }
+  ]
+ },
+ {
+  "w": "regardless of",
+  "pt": [
+   "independentemente de"
+  ],
+  "br": "ri-GÁRD-les âv",
+  "ex": [
+   {
+    "en": "Everyone can participate regardless of age.",
+    "pt": "Todos podem participar independentemente da idade."
+   },
+   {
+    "en": "I will help you regardless of the situation.",
+    "pt": "Vou ajudar você independentemente da situação."
+   },
+   {
+    "en": "She continued regardless of the difficulties.",
+    "pt": "Ela continuou independentemente das dificuldades."
+   }
+  ]
+ },
+ {
+  "w": "rather than",
+  "pt": [
+   "em vez de"
+  ],
+  "br": "RÉ-dher dhén",
+  "ex": [
+   {
+    "en": "I prefer walking rather than driving.",
+    "pt": "Prefiro caminhar em vez de dirigir."
+   },
+   {
+    "en": "She chose tea rather than coffee.",
+    "pt": "Ela escolheu chá em vez de café."
+   },
+   {
+    "en": "He decided to wait rather than leave.",
+    "pt": "Ele decidiu esperar em vez de ir embora."
+   }
+  ]
+ },
+ {
+  "w": "via",
+  "pt": [
+   "via, por meio de"
+  ],
+  "br": "VÁI-a",
+  "ex": [
+   {
+    "en": "I sent the documents via email.",
+    "pt": "Enviei os documentos por e-mail."
+   },
+   {
+    "en": "We traveled to London via Paris.",
+    "pt": "Viajamos para Londres via Paris."
+   },
+   {
+    "en": "You can contact me via WhatsApp.",
+    "pt": "Você pode entrar em contato comigo pelo WhatsApp."
+   }
+  ]
+ },
+ {
+  "w": "per",
+  "pt": [
+   "por, a cada"
+  ],
+  "br": "pâr",
+  "ex": [
+   {
+    "en": "The speed limit is 60 miles per hour.",
+    "pt": "O limite de velocidade é de 60 milhas por hora."
+   },
+   {
+    "en": "The hotel costs $100 per night.",
+    "pt": "O hotel custa 100 dólares por noite."
+   },
+   {
+    "en": "You can take two tablets per day.",
+    "pt": "Você pode tomar dois comprimidos por dia."
+   }
+  ]
+ },
+ {
+  "w": "worth",
+  "pt": [
+   "que vale, no valor de"
+  ],
+  "br": "uârth",
+  "ex": [
+   {
+    "en": "This book is worth reading.",
+    "pt": "Este livro vale a pena ler."
+   },
+   {
+    "en": "The house is worth a million dollars.",
+    "pt": "A casa vale um milhão de dólares."
+   },
+   {
+    "en": "It is worth the effort.",
+    "pt": "Vale o esforço."
+   }
+  ]
+ }
+]

@@ -1,0 +1,2102 @@
+[
+ {
+  "w": "other",
+  "pt": [
+   "outro, outra, diferente"
+  ],
+  "br": "Â-dher",
+  "ex": [
+   {
+    "en": "I have other plans.",
+    "pt": "Tenho outros planos."
+   },
+   {
+    "en": "Do you have any other questions?",
+    "pt": "Você tem outras perguntas?"
+   },
+   {
+    "en": "Let's try another way.",
+    "pt": "Vamos tentar de outra maneira."
+   }
+  ]
+ },
+ {
+  "w": "new",
+  "pt": [
+   "novo, nova"
+  ],
+  "br": "niu",
+  "ex": [
+   {
+    "en": "I bought a new phone.",
+    "pt": "Comprei um celular novo."
+   },
+   {
+    "en": "This is a new opportunity.",
+    "pt": "Esta é uma nova oportunidade."
+   },
+   {
+    "en": "She has a new job.",
+    "pt": "Ela tem um emprego novo."
+   }
+  ]
+ },
+ {
+  "w": "good",
+  "pt": [
+   "bom, boa"
+  ],
+  "br": "gud",
+  "ex": [
+   {
+    "en": "This is a good idea.",
+    "pt": "Esta é uma boa ideia."
+   },
+   {
+    "en": "He is a good person.",
+    "pt": "Ele é uma boa pessoa."
+   },
+   {
+    "en": "The food tastes good.",
+    "pt": "A comida tem um gosto bom."
+   }
+  ]
+ },
+ {
+  "w": "high",
+  "pt": [
+   "alto, elevada"
+  ],
+  "br": "hái",
+  "ex": [
+   {
+    "en": "The mountain is very high.",
+    "pt": "A montanha é muito alta."
+   },
+   {
+    "en": "The price is too high.",
+    "pt": "O preço está muito alto."
+   },
+   {
+    "en": "She has a high salary.",
+    "pt": "Ela tem um salário alto."
+   }
+  ]
+ },
+ {
+  "w": "old",
+  "pt": [
+   "velho, antigo"
+  ],
+  "br": "ôuld",
+  "ex": [
+   {
+    "en": "My car is very old.",
+    "pt": "Meu carro é muito velho."
+   },
+   {
+    "en": "He is an old friend.",
+    "pt": "Ele é um amigo antigo."
+   },
+   {
+    "en": "This is an old house.",
+    "pt": "Esta é uma casa antiga."
+   }
+  ]
+ },
+ {
+  "w": "great",
+  "pt": [
+   "ótimo, excelente, grande"
+  ],
+  "br": "grêit",
+  "ex": [
+   {
+    "en": "You did a great job.",
+    "pt": "Você fez um ótimo trabalho."
+   },
+   {
+    "en": "This is a great movie.",
+    "pt": "Este é um excelente filme."
+   },
+   {
+    "en": "We had a great time.",
+    "pt": "Nós nos divertimos muito."
+   }
+  ]
+ },
+ {
+  "w": "big",
+  "pt": [
+   "grande"
+  ],
+  "br": "big",
+  "ex": [
+   {
+    "en": "That's a big house.",
+    "pt": "Aquela é uma casa grande."
+   },
+   {
+    "en": "I have a big problem.",
+    "pt": "Tenho um grande problema."
+   },
+   {
+    "en": "He has big dreams.",
+    "pt": "Ele tem grandes sonhos."
+   }
+  ]
+ },
+ {
+  "w": "American",
+  "pt": [
+   "americano"
+  ],
+  "br": "a-MÉ-ri-ken",
+  "ex": [
+   {
+    "en": "She is an American citizen.",
+    "pt": "Ela é uma cidadã americana."
+   },
+   {
+    "en": "American culture is interesting.",
+    "pt": "A cultura americana é interessante."
+   },
+   {
+    "en": "He likes American movies.",
+    "pt": "Ele gosta de filmes americanos."
+   }
+  ]
+ },
+ {
+  "w": "small",
+  "pt": [
+   "pequeno"
+  ],
+  "br": "smól",
+  "ex": [
+   {
+    "en": "I live in a small town.",
+    "pt": "Moro em uma cidade pequena."
+   },
+   {
+    "en": "This room is too small.",
+    "pt": "Este quarto é pequeno demais."
+   },
+   {
+    "en": "She has a small dog.",
+    "pt": "Ela tem um cachorro pequeno."
+   }
+  ]
+ },
+ {
+  "w": "large",
+  "pt": [
+   "grande, amplo"
+  ],
+  "br": "lárdj",
+  "ex": [
+   {
+    "en": "They have a large family.",
+    "pt": "Eles têm uma família grande."
+   },
+   {
+    "en": "This is a large building.",
+    "pt": "Este é um prédio grande."
+   },
+   {
+    "en": "We need a large table.",
+    "pt": "Precisamos de uma mesa grande."
+   }
+  ]
+ },
+ {
+  "w": "national",
+  "pt": [
+   "nacional"
+  ],
+  "br": "NÉ-che-nel",
+  "ex": [
+   {
+    "en": "It's a national holiday.",
+    "pt": "É um feriado nacional."
+   },
+   {
+    "en": "He works for a national company.",
+    "pt": "Ele trabalha para uma empresa nacional."
+   },
+   {
+    "en": "This is a national problem.",
+    "pt": "Este é um problema nacional."
+   }
+  ]
+ },
+ {
+  "w": "young",
+  "pt": [
+   "jovem, novo"
+  ],
+  "br": "iâng",
+  "ex": [
+   {
+    "en": "She is very young.",
+    "pt": "Ela é muito jovem."
+   },
+   {
+    "en": "I met a young man.",
+    "pt": "Conheci um rapaz jovem."
+   },
+   {
+    "en": "Young people need opportunities.",
+    "pt": "Os jovens precisam de oportunidades."
+   }
+  ]
+ },
+ {
+  "w": "different",
+  "pt": [
+   "diferente"
+  ],
+  "br": "DÍ-fer-ent",
+  "ex": [
+   {
+    "en": "We have different opinions.",
+    "pt": "Temos opiniões diferentes."
+   },
+   {
+    "en": "This place looks different.",
+    "pt": "Este lugar parece diferente."
+   },
+   {
+    "en": "I want something different.",
+    "pt": "Quero algo diferente."
+   }
+  ]
+ },
+ {
+  "w": "black",
+  "pt": [
+   "preto, negra"
+  ],
+  "br": "blék",
+  "ex": [
+   {
+    "en": "He has a black car.",
+    "pt": "Ele tem um carro preto."
+   },
+   {
+    "en": "I like black coffee.",
+    "pt": "Gosto de café sem leite."
+   },
+   {
+    "en": "She is wearing a black dress.",
+    "pt": "Ela está usando um vestido preto."
+   }
+  ]
+ },
+ {
+  "w": "long",
+  "pt": [
+   "longo, comprido, demorado"
+  ],
+  "br": "lóng",
+  "ex": [
+   {
+    "en": "It's a long story.",
+    "pt": "É uma história longa."
+   },
+   {
+    "en": "We had a long conversation.",
+    "pt": "Tivemos uma longa conversa."
+   },
+   {
+    "en": "This road is very long.",
+    "pt": "Esta estrada é muito comprida."
+   }
+  ]
+ },
+ {
+  "w": "little",
+  "pt": [
+   "pequeno, pouco"
+  ],
+  "br": "LI-tel",
+  "ex": [
+   {
+    "en": "I have a little money.",
+    "pt": "Tenho pouco dinheiro."
+   },
+   {
+    "en": "She has a little brother.",
+    "pt": "Ela tem um irmãozinho."
+   },
+   {
+    "en": "Wait a little longer.",
+    "pt": "Espere um pouco mais."
+   }
+  ]
+ },
+ {
+  "w": "important",
+  "pt": [
+   "importante"
+  ],
+  "br": "im-PÓR-tent",
+  "ex": [
+   {
+    "en": "This is very important.",
+    "pt": "Isto é muito importante."
+   },
+   {
+    "en": "Family is important to me.",
+    "pt": "A família é importante para mim."
+   },
+   {
+    "en": "We have an important meeting.",
+    "pt": "Temos uma reunião importante."
+   }
+  ]
+ },
+ {
+  "w": "political",
+  "pt": [
+   "político"
+  ],
+  "br": "pe-LÍ-ti-kel",
+  "ex": [
+   {
+    "en": "This is a political issue.",
+    "pt": "Esta é uma questão política."
+   },
+   {
+    "en": "He has political experience.",
+    "pt": "Ele tem experiência política."
+   },
+   {
+    "en": "Political decisions affect everyone.",
+    "pt": "Decisões políticas afetam todos."
+   }
+  ]
+ },
+ {
+  "w": "bad",
+  "pt": [
+   "ruim, mau"
+  ],
+  "br": "béd",
+  "ex": [
+   {
+    "en": "I had a bad day.",
+    "pt": "Tive um dia ruim."
+   },
+   {
+    "en": "This is a bad idea.",
+    "pt": "Esta é uma má ideia."
+   },
+   {
+    "en": "The weather is bad today.",
+    "pt": "O tempo está ruim hoje."
+   }
+  ]
+ },
+ {
+  "w": "white",
+  "pt": [
+   "branco"
+  ],
+  "br": "uáit",
+  "ex": [
+   {
+    "en": "She has a white dress.",
+    "pt": "Ela tem um vestido branco."
+   },
+   {
+    "en": "The walls are white.",
+    "pt": "As paredes são brancas."
+   },
+   {
+    "en": "I want a white shirt.",
+    "pt": "Quero uma camisa branca."
+   }
+  ]
+ },
+ {
+  "w": "real",
+  "pt": [
+   "real, verdadeiro"
+  ],
+  "br": "RI-el",
+  "ex": [
+   {
+    "en": "Is this story real?",
+    "pt": "Esta história é real?"
+   },
+   {
+    "en": "He is a real friend.",
+    "pt": "Ele é um amigo de verdade."
+   },
+   {
+    "en": "We have a real problem.",
+    "pt": "Temos um problema real."
+   }
+  ]
+ },
+ {
+  "w": "best",
+  "pt": [
+   "melhor, o melhor"
+  ],
+  "br": "bést",
+  "ex": [
+   {
+    "en": "She is my best friend.",
+    "pt": "Ela é minha melhor amiga."
+   },
+   {
+    "en": "This is the best option.",
+    "pt": "Esta é a melhor opção."
+   },
+   {
+    "en": "He is the best player.",
+    "pt": "Ele é o melhor jogador."
+   }
+  ]
+ },
+ {
+  "w": "right",
+  "pt": [
+   "certo, correto, direito"
+  ],
+  "br": "ráit",
+  "ex": [
+   {
+    "en": "You are right.",
+    "pt": "Você está certo."
+   },
+   {
+    "en": "This is the right answer.",
+    "pt": "Esta é a resposta correta."
+   },
+   {
+    "en": "Turn right at the corner.",
+    "pt": "Vire à direita na esquina."
+   }
+  ]
+ },
+ {
+  "w": "social",
+  "pt": [
+   "social"
+  ],
+  "br": "SÔU-chel",
+  "ex": [
+   {
+    "en": "Social media is popular.",
+    "pt": "As redes sociais são populares."
+   },
+   {
+    "en": "He has a good social life.",
+    "pt": "Ele tem uma boa vida social."
+   },
+   {
+    "en": "This is a social problem.",
+    "pt": "Este é um problema social."
+   }
+  ]
+ },
+ {
+  "w": "only",
+  "pt": [
+   "único, somente"
+  ],
+  "br": "ÔUN-li",
+  "ex": [
+   {
+    "en": "She is my only sister.",
+    "pt": "Ela é minha única irmã."
+   },
+   {
+    "en": "This is the only way.",
+    "pt": "Este é o único caminho."
+   },
+   {
+    "en": "He is the only person here.",
+    "pt": "Ele é a única pessoa aqui."
+   }
+  ]
+ },
+ {
+  "w": "public",
+  "pt": [
+   "público"
+  ],
+  "br": "PÂ-blik",
+  "ex": [
+   {
+    "en": "This is a public place.",
+    "pt": "Este é um lugar público."
+   },
+   {
+    "en": "They use public transportation.",
+    "pt": "Eles usam transporte público."
+   },
+   {
+    "en": "The library is open to the public.",
+    "pt": "A biblioteca é aberta ao público."
+   }
+  ]
+ },
+ {
+  "w": "sure",
+  "pt": [
+   "certo, seguro, confiante"
+  ],
+  "br": "chur",
+  "ex": [
+   {
+    "en": "Are you sure?",
+    "pt": "Você tem certeza?"
+   },
+   {
+    "en": "I'm sure about this.",
+    "pt": "Tenho certeza disso."
+   },
+   {
+    "en": "She is sure of herself.",
+    "pt": "Ela tem confiança em si mesma."
+   }
+  ]
+ },
+ {
+  "w": "low",
+  "pt": [
+   "baixo"
+  ],
+  "br": "lôu",
+  "ex": [
+   {
+    "en": "The price is very low.",
+    "pt": "O preço está muito baixo."
+   },
+   {
+    "en": "My energy is low today.",
+    "pt": "Minha energia está baixa hoje."
+   },
+   {
+    "en": "The table is too low.",
+    "pt": "A mesa é baixa demais."
+   }
+  ]
+ },
+ {
+  "w": "early",
+  "pt": [
+   "cedo, antecipado"
+  ],
+  "br": "ÂR-li",
+  "ex": [
+   {
+    "en": "I woke up early.",
+    "pt": "Acordei cedo."
+   },
+   {
+    "en": "We arrived early.",
+    "pt": "Chegamos cedo."
+   },
+   {
+    "en": "It's too early to leave.",
+    "pt": "É muito cedo para sair."
+   }
+  ]
+ },
+ {
+  "w": "able",
+  "pt": [
+   "capaz, apto"
+  ],
+  "br": "Ê-bel",
+  "ex": [
+   {
+    "en": "I am able to help you.",
+    "pt": "Sou capaz de ajudar você."
+   },
+   {
+    "en": "She is able to speak English.",
+    "pt": "Ela é capaz de falar inglês."
+   },
+   {
+    "en": "He wasn't able to come.",
+    "pt": "Ele não conseguiu vir."
+   }
+  ]
+ },
+ {
+  "w": "human",
+  "pt": [
+   "humano"
+  ],
+  "br": "HIU-men",
+  "ex": [
+   {
+    "en": "We are all human.",
+    "pt": "Somos todos humanos."
+   },
+   {
+    "en": "It's a human problem.",
+    "pt": "É um problema humano."
+   },
+   {
+    "en": "Human life is precious.",
+    "pt": "A vida humana é preciosa."
+   }
+  ]
+ },
+ {
+  "w": "local",
+  "pt": [
+   "local"
+  ],
+  "br": "LÔU-kel",
+  "ex": [
+   {
+    "en": "I like local restaurants.",
+    "pt": "Gosto de restaurantes locais."
+   },
+   {
+    "en": "She works at a local store.",
+    "pt": "Ela trabalha em uma loja local."
+   },
+   {
+    "en": "This is a local tradition.",
+    "pt": "Esta é uma tradição local."
+   }
+  ]
+ },
+ {
+  "w": "late",
+  "pt": [
+   "atrasado, tardio"
+  ],
+  "br": "lêit",
+  "ex": [
+   {
+    "en": "I'm late for work.",
+    "pt": "Estou atrasado para o trabalho."
+   },
+   {
+    "en": "It was a late decision.",
+    "pt": "Foi uma decisão tardia."
+   },
+   {
+    "en": "Sorry for the late reply.",
+    "pt": "Desculpe pela resposta atrasada."
+   }
+  ]
+ },
+ {
+  "w": "hard",
+  "pt": [
+   "difícil, duro"
+  ],
+  "br": "hárd",
+  "ex": [
+   {
+    "en": "This test is hard.",
+    "pt": "Esta prova é difícil."
+   },
+   {
+    "en": "The ground is hard.",
+    "pt": "O chão está duro."
+   },
+   {
+    "en": "It's hard to understand.",
+    "pt": "É difícil entender."
+   }
+  ]
+ },
+ {
+  "w": "major",
+  "pt": [
+   "principal, importante, grande"
+  ],
+  "br": "MÊI-djer",
+  "ex": [
+   {
+    "en": "This is a major problem.",
+    "pt": "Este é um grande problema."
+   },
+   {
+    "en": "He made a major mistake.",
+    "pt": "Ele cometeu um erro grave."
+   },
+   {
+    "en": "It's a major city.",
+    "pt": "É uma cidade importante."
+   }
+  ]
+ },
+ {
+  "w": "better",
+  "pt": [
+   "melhor"
+  ],
+  "br": "BÉ-ter",
+  "ex": [
+   {
+    "en": "I feel better today.",
+    "pt": "Estou me sentindo melhor hoje."
+   },
+   {
+    "en": "This option is better.",
+    "pt": "Esta opção é melhor."
+   },
+   {
+    "en": "You deserve better.",
+    "pt": "Você merece algo melhor."
+   }
+  ]
+ },
+ {
+  "w": "economic",
+  "pt": [
+   "econômico, relativo à economia"
+  ],
+  "br": "i-ke-NÁ-mik",
+  "ex": [
+   {
+    "en": "This is an economic problem.",
+    "pt": "Este é um problema econômico."
+   },
+   {
+    "en": "The country has economic difficulties.",
+    "pt": "O país tem dificuldades econômicas."
+   },
+   {
+    "en": "We need economic growth.",
+    "pt": "Precisamos de crescimento econômico."
+   }
+  ]
+ },
+ {
+  "w": "strong",
+  "pt": [
+   "forte"
+  ],
+  "br": "stróng",
+  "ex": [
+   {
+    "en": "He is very strong.",
+    "pt": "Ele é muito forte."
+   },
+   {
+    "en": "She has a strong personality.",
+    "pt": "Ela tem uma personalidade forte."
+   },
+   {
+    "en": "This coffee is too strong.",
+    "pt": "Este café está muito forte."
+   }
+  ]
+ },
+ {
+  "w": "possible",
+  "pt": [
+   "possível"
+  ],
+  "br": "PÁ-se-bel",
+  "ex": [
+   {
+    "en": "Is it possible?",
+    "pt": "É possível?"
+   },
+   {
+    "en": "Everything is possible.",
+    "pt": "Tudo é possível."
+   },
+   {
+    "en": "We need a possible solution.",
+    "pt": "Precisamos de uma solução possível."
+   }
+  ]
+ },
+ {
+  "w": "whole",
+  "pt": [
+   "inteiro, todo"
+  ],
+  "br": "hôul",
+  "ex": [
+   {
+    "en": "I ate the whole pizza.",
+    "pt": "Comi a pizza inteira."
+   },
+   {
+    "en": "The whole family was there.",
+    "pt": "A família inteira estava lá."
+   },
+   {
+    "en": "I spent the whole day studying.",
+    "pt": "Passei o dia inteiro estudando."
+   }
+  ]
+ },
+ {
+  "w": "free",
+  "pt": [
+   "grátis, livre"
+  ],
+  "br": "fri",
+  "ex": [
+   {
+    "en": "This app is free.",
+    "pt": "Este aplicativo é gratuito."
+   },
+   {
+    "en": "Are you free tonight?",
+    "pt": "Você está livre hoje à noite?"
+   },
+   {
+    "en": "Everyone deserves to be free.",
+    "pt": "Todos merecem ser livres."
+   }
+  ]
+ },
+ {
+  "w": "military",
+  "pt": [
+   "militar"
+  ],
+  "br": "MI-li-té-ri",
+  "ex": [
+   {
+    "en": "He has a military background.",
+    "pt": "Ele tem formação militar."
+   },
+   {
+    "en": "This is a military base.",
+    "pt": "Esta é uma base militar."
+   },
+   {
+    "en": "Military service is mandatory there.",
+    "pt": "O serviço militar é obrigatório lá."
+   }
+  ]
+ },
+ {
+  "w": "true",
+  "pt": [
+   "verdadeiro"
+  ],
+  "br": "tru",
+  "ex": [
+   {
+    "en": "Is that true?",
+    "pt": "Isso é verdade?"
+   },
+   {
+    "en": "It's a true story.",
+    "pt": "É uma história verdadeira."
+   },
+   {
+    "en": "A true friend helps you.",
+    "pt": "Um amigo verdadeiro ajuda você."
+   }
+  ]
+ },
+ {
+  "w": "federal",
+  "pt": [
+   "federal"
+  ],
+  "br": "FÉ-de-rel",
+  "ex": [
+   {
+    "en": "It's a federal law.",
+    "pt": "É uma lei federal."
+   },
+   {
+    "en": "He works for the federal government.",
+    "pt": "Ele trabalha para o governo federal."
+   },
+   {
+    "en": "This is a federal institution.",
+    "pt": "Esta é uma instituição federal."
+   }
+  ]
+ },
+ {
+  "w": "international",
+  "pt": [
+   "internacional"
+  ],
+  "br": "in-ter-NÉ-che-nel",
+  "ex": [
+   {
+    "en": "It's an international company.",
+    "pt": "É uma empresa internacional."
+   },
+   {
+    "en": "English is an international language.",
+    "pt": "O inglês é uma língua internacional."
+   },
+   {
+    "en": "We have international customers.",
+    "pt": "Temos clientes internacionais."
+   }
+  ]
+ },
+ {
+  "w": "full",
+  "pt": [
+   "cheio, completo"
+  ],
+  "br": "ful",
+  "ex": [
+   {
+    "en": "The glass is full.",
+    "pt": "O copo está cheio."
+   },
+   {
+    "en": "I'm full.",
+    "pt": "Estou satisfeito."
+   },
+   {
+    "en": "This is a full report.",
+    "pt": "Este é um relatório completo."
+   }
+  ]
+ },
+ {
+  "w": "special",
+  "pt": [
+   "especial"
+  ],
+  "br": "SPÉ-chel",
+  "ex": [
+   {
+    "en": "Today is a special day.",
+    "pt": "Hoje é um dia especial."
+   },
+   {
+    "en": "You are special to me.",
+    "pt": "Você é especial para mim."
+   },
+   {
+    "en": "We have a special offer.",
+    "pt": "Temos uma oferta especial."
+   }
+  ]
+ },
+ {
+  "w": "easy",
+  "pt": [
+   "fácil"
+  ],
+  "br": "I-zi",
+  "ex": [
+   {
+    "en": "This exercise is easy.",
+    "pt": "Este exercício é fácil."
+   },
+   {
+    "en": "English is not always easy.",
+    "pt": "Inglês nem sempre é fácil."
+   },
+   {
+    "en": "It's easy to learn with practice.",
+    "pt": "É fácil aprender com prática."
+   }
+  ]
+ },
+ {
+  "w": "clear",
+  "pt": [
+   "claro, nítido"
+  ],
+  "br": "klír",
+  "ex": [
+   {
+    "en": "The instructions are clear.",
+    "pt": "As instruções são claras."
+   },
+   {
+    "en": "The water is clear.",
+    "pt": "A água está límpida."
+   },
+   {
+    "en": "I need a clear answer.",
+    "pt": "Preciso de uma resposta clara."
+   }
+  ]
+ },
+ {
+  "w": "recent",
+  "pt": [
+   "recente"
+  ],
+  "br": "RI-sent",
+  "ex": [
+   {
+    "en": "This is a recent photo.",
+    "pt": "Esta é uma foto recente."
+   },
+   {
+    "en": "I read a recent article.",
+    "pt": "Li um artigo recente."
+   },
+   {
+    "en": "There have been recent changes.",
+    "pt": "Houve mudanças recentes."
+   }
+  ]
+ },
+ {
+  "w": "certain",
+  "pt": [
+   "certo, determinado"
+  ],
+  "br": "SÂR-ten",
+  "ex": [
+   {
+    "en": "I'm certain about it.",
+    "pt": "Tenho certeza disso."
+   },
+   {
+    "en": "There are certain rules.",
+    "pt": "Existem determinadas regras."
+   },
+   {
+    "en": "At a certain point, I stopped.",
+    "pt": "Em determinado momento, parei."
+   }
+  ]
+ },
+ {
+  "w": "personal",
+  "pt": [
+   "pessoal"
+  ],
+  "br": "PÂR-se-nel",
+  "ex": [
+   {
+    "en": "This is my personal opinion.",
+    "pt": "Esta é minha opinião pessoal."
+   },
+   {
+    "en": "It's a personal choice.",
+    "pt": "É uma escolha pessoal."
+   },
+   {
+    "en": "I have a personal question.",
+    "pt": "Tenho uma pergunta pessoal."
+   }
+  ]
+ },
+ {
+  "w": "open",
+  "pt": [
+   "aberto"
+  ],
+  "br": "Ô-pen",
+  "ex": [
+   {
+    "en": "The store is open.",
+    "pt": "A loja está aberta."
+   },
+   {
+    "en": "Keep your mind open.",
+    "pt": "Mantenha a mente aberta."
+   },
+   {
+    "en": "Is the window open?",
+    "pt": "A janela está aberta?"
+   }
+  ]
+ },
+ {
+  "w": "red",
+  "pt": [
+   "vermelho"
+  ],
+  "br": "réd",
+  "ex": [
+   {
+    "en": "She has a red car.",
+    "pt": "Ela tem um carro vermelho."
+   },
+   {
+    "en": "The apple is red.",
+    "pt": "A maçã é vermelha."
+   },
+   {
+    "en": "I like red flowers.",
+    "pt": "Gosto de flores vermelhas."
+   }
+  ]
+ },
+ {
+  "w": "difficult",
+  "pt": [
+   "difícil"
+  ],
+  "br": "DÍ-fi-kâlt",
+  "ex": [
+   {
+    "en": "This question is difficult.",
+    "pt": "Esta pergunta é difícil."
+   },
+   {
+    "en": "It's difficult to explain.",
+    "pt": "É difícil explicar."
+   },
+   {
+    "en": "We are facing a difficult situation.",
+    "pt": "Estamos enfrentando uma situação difícil."
+   }
+  ]
+ },
+ {
+  "w": "available",
+  "pt": [
+   "disponível"
+  ],
+  "br": "a-VÊI-le-bel",
+  "ex": [
+   {
+    "en": "Is this room available?",
+    "pt": "Este quarto está disponível?"
+   },
+   {
+    "en": "I'm available tomorrow.",
+    "pt": "Estou disponível amanhã."
+   },
+   {
+    "en": "The information is available online.",
+    "pt": "A informação está disponível online."
+   }
+  ]
+ },
+ {
+  "w": "likely",
+  "pt": [
+   "provável"
+  ],
+  "br": "LÁIK-li",
+  "ex": [
+   {
+    "en": "It is likely to rain.",
+    "pt": "É provável que chova."
+   },
+   {
+    "en": "He is likely to win.",
+    "pt": "É provável que ele vença."
+   },
+   {
+    "en": "That's the most likely answer.",
+    "pt": "Essa é a resposta mais provável."
+   }
+  ]
+ },
+ {
+  "w": "short",
+  "pt": [
+   "curto, baixo (estatura)"
+  ],
+  "br": "chórt",
+  "ex": [
+   {
+    "en": "It's a short story.",
+    "pt": "É uma história curta."
+   },
+   {
+    "en": "We had a short meeting.",
+    "pt": "Tivemos uma reunião rápida."
+   },
+   {
+    "en": "He is short.",
+    "pt": "Ele é baixo."
+   }
+  ]
+ },
+ {
+  "w": "single",
+  "pt": [
+   "solteiro, único, individual"
+  ],
+  "br": "SÍN-guel",
+  "ex": [
+   {
+    "en": "She is single.",
+    "pt": "Ela é solteira."
+   },
+   {
+    "en": "I don't have a single question.",
+    "pt": "Não tenho uma única pergunta."
+   },
+   {
+    "en": "Every single detail matters.",
+    "pt": "Cada detalhe importa."
+   }
+  ]
+ },
+ {
+  "w": "medical",
+  "pt": [
+   "médico, medicinal"
+  ],
+  "br": "MÉ-di-kel",
+  "ex": [
+   {
+    "en": "She needs medical help.",
+    "pt": "Ela precisa de ajuda médica."
+   },
+   {
+    "en": "This is a medical condition.",
+    "pt": "Esta é uma condição médica."
+   },
+   {
+    "en": "He has a medical appointment.",
+    "pt": "Ele tem uma consulta médica."
+   }
+  ]
+ },
+ {
+  "w": "current",
+  "pt": [
+   "atual"
+  ],
+  "br": "KÂ-rent",
+  "ex": [
+   {
+    "en": "What is your current job?",
+    "pt": "Qual é seu emprego atual?"
+   },
+   {
+    "en": "The current situation is difficult.",
+    "pt": "A situação atual é difícil."
+   },
+   {
+    "en": "I like the current version.",
+    "pt": "Gosto da versão atual."
+   }
+  ]
+ },
+ {
+  "w": "wrong",
+  "pt": [
+   "errado"
+  ],
+  "br": "róng",
+  "ex": [
+   {
+    "en": "Your answer is wrong.",
+    "pt": "Sua resposta está errada."
+   },
+   {
+    "en": "Something is wrong.",
+    "pt": "Há algo errado."
+   },
+   {
+    "en": "I made the wrong decision.",
+    "pt": "Tomei a decisão errada."
+   }
+  ]
+ },
+ {
+  "w": "private",
+  "pt": [
+   "privado, particular"
+  ],
+  "br": "PRÁI-vet",
+  "ex": [
+   {
+    "en": "This is a private conversation.",
+    "pt": "Esta é uma conversa particular."
+   },
+   {
+    "en": "He has a private office.",
+    "pt": "Ele tem um escritório particular."
+   },
+   {
+    "en": "Keep this information private.",
+    "pt": "Mantenha esta informação privada."
+   }
+  ]
+ },
+ {
+  "w": "past",
+  "pt": [
+   "passado, anterior"
+  ],
+  "br": "pést",
+  "ex": [
+   {
+    "en": "We cannot change the past.",
+    "pt": "Não podemos mudar o passado."
+   },
+   {
+    "en": "I learned from past mistakes.",
+    "pt": "Aprendi com erros passados."
+   },
+   {
+    "en": "This is a past experience.",
+    "pt": "Esta é uma experiência passada."
+   }
+  ]
+ },
+ {
+  "w": "foreign",
+  "pt": [
+   "estrangeiro"
+  ],
+  "br": "FÓ-ren",
+  "ex": [
+   {
+    "en": "I like foreign languages.",
+    "pt": "Gosto de línguas estrangeiras."
+   },
+   {
+    "en": "She works for a foreign company.",
+    "pt": "Ela trabalha para uma empresa estrangeira."
+   },
+   {
+    "en": "This is a foreign country.",
+    "pt": "Este é um país estrangeiro."
+   }
+  ]
+ },
+ {
+  "w": "fine",
+  "pt": [
+   "bem, ótimo, aceitável"
+  ],
+  "br": "fáin",
+  "ex": [
+   {
+    "en": "Everything is fine.",
+    "pt": "Está tudo bem."
+   },
+   {
+    "en": "That's a fine idea.",
+    "pt": "Essa é uma ótima ideia."
+   },
+   {
+    "en": "The weather is fine today.",
+    "pt": "O tempo está bom hoje."
+   }
+  ]
+ },
+ {
+  "w": "common",
+  "pt": [
+   "comum"
+  ],
+  "br": "KÁ-men",
+  "ex": [
+   {
+    "en": "This is a common mistake.",
+    "pt": "Este é um erro comum."
+   },
+   {
+    "en": "It's common in many countries.",
+    "pt": "É comum em muitos países."
+   },
+   {
+    "en": "We have a common goal.",
+    "pt": "Temos um objetivo em comum."
+   }
+  ]
+ },
+ {
+  "w": "poor",
+  "pt": [
+   "pobre, ruim"
+  ],
+  "br": "pur",
+  "ex": [
+   {
+    "en": "He comes from a poor family.",
+    "pt": "Ele vem de uma família pobre."
+   },
+   {
+    "en": "The service was poor.",
+    "pt": "O serviço foi ruim."
+   },
+   {
+    "en": "I have poor eyesight.",
+    "pt": "Tenho visão ruim."
+   }
+  ]
+ },
+ {
+  "w": "natural",
+  "pt": [
+   "natural"
+  ],
+  "br": "NÉ-tche-rel",
+  "ex": [
+   {
+    "en": "This is a natural process.",
+    "pt": "Este é um processo natural."
+   },
+   {
+    "en": "She has natural beauty.",
+    "pt": "Ela tem beleza natural."
+   },
+   {
+    "en": "It feels natural to me.",
+    "pt": "Isso parece natural para mim."
+   }
+  ]
+ },
+ {
+  "w": "significant",
+  "pt": [
+   "significativo, importante"
+  ],
+  "br": "sig-NÍ-fi-kent",
+  "ex": [
+   {
+    "en": "There is a significant difference.",
+    "pt": "Existe uma diferença significativa."
+   },
+   {
+    "en": "This is a significant change.",
+    "pt": "Esta é uma mudança importante."
+   },
+   {
+    "en": "We made significant progress.",
+    "pt": "Fizemos um progresso significativo."
+   }
+  ]
+ },
+ {
+  "w": "similar",
+  "pt": [
+   "semelhante, parecido"
+  ],
+  "br": "SÍ-me-ler",
+  "ex": [
+   {
+    "en": "Our ideas are similar.",
+    "pt": "Nossas ideias são semelhantes."
+   },
+   {
+    "en": "They have similar interests.",
+    "pt": "Eles têm interesses parecidos."
+   },
+   {
+    "en": "This looks similar to mine.",
+    "pt": "Isto parece semelhante ao meu."
+   }
+  ]
+ },
+ {
+  "w": "hot",
+  "pt": [
+   "quente"
+  ],
+  "br": "hát",
+  "ex": [
+   {
+    "en": "The coffee is hot.",
+    "pt": "O café está quente."
+   },
+   {
+    "en": "It's very hot today.",
+    "pt": "Está muito quente hoje."
+   },
+   {
+    "en": "I like hot weather.",
+    "pt": "Gosto de clima quente."
+   }
+  ]
+ },
+ {
+  "w": "dead",
+  "pt": [
+   "morto"
+  ],
+  "br": "déd",
+  "ex": [
+   {
+    "en": "The battery is dead.",
+    "pt": "A bateria acabou."
+   },
+   {
+    "en": "The plant is dead.",
+    "pt": "A planta está morta."
+   },
+   {
+    "en": "He found a dead bird.",
+    "pt": "Ele encontrou um pássaro morto."
+   }
+  ]
+ },
+ {
+  "w": "central",
+  "pt": [
+   "central"
+  ],
+  "br": "SÉN-trel",
+  "ex": [
+   {
+    "en": "This is the central area.",
+    "pt": "Esta é a área central."
+   },
+   {
+    "en": "The hotel is in a central location.",
+    "pt": "O hotel fica em uma localização central."
+   },
+   {
+    "en": "It's a central part of the city.",
+    "pt": "É uma parte central da cidade."
+   }
+  ]
+ },
+ {
+  "w": "happy",
+  "pt": [
+   "feliz"
+  ],
+  "br": "HÉ-pi",
+  "ex": [
+   {
+    "en": "I'm happy today.",
+    "pt": "Estou feliz hoje."
+   },
+   {
+    "en": "She looks happy.",
+    "pt": "Ela parece feliz."
+   },
+   {
+    "en": "We had a happy childhood.",
+    "pt": "Tivemos uma infância feliz."
+   }
+  ]
+ },
+ {
+  "w": "serious",
+  "pt": [
+   "sério, grave"
+  ],
+  "br": "SÍ-ri-es",
+  "ex": [
+   {
+    "en": "This is a serious problem.",
+    "pt": "Este é um problema sério."
+   },
+   {
+    "en": "Are you serious?",
+    "pt": "Você está falando sério?"
+   },
+   {
+    "en": "He has a serious expression.",
+    "pt": "Ele tem uma expressão séria."
+   }
+  ]
+ },
+ {
+  "w": "ready",
+  "pt": [
+   "pronto, preparado"
+  ],
+  "br": "RÉ-di",
+  "ex": [
+   {
+    "en": "I'm ready to go.",
+    "pt": "Estou pronto para ir."
+   },
+   {
+    "en": "Dinner is ready.",
+    "pt": "O jantar está pronto."
+   },
+   {
+    "en": "Are you ready for the test?",
+    "pt": "Você está preparado para a prova?"
+   }
+  ]
+ },
+ {
+  "w": "simple",
+  "pt": [
+   "simples"
+  ],
+  "br": "SÍM-pel",
+  "ex": [
+   {
+    "en": "It's a simple question.",
+    "pt": "É uma pergunta simples."
+   },
+   {
+    "en": "I like simple things.",
+    "pt": "Gosto de coisas simples."
+   },
+   {
+    "en": "The solution is simple.",
+    "pt": "A solução é simples."
+   }
+  ]
+ },
+ {
+  "w": "left",
+  "pt": [
+   "esquerdo, restante"
+  ],
+  "br": "léft",
+  "ex": [
+   {
+    "en": "My left hand hurts.",
+    "pt": "Minha mão esquerda está doendo."
+   },
+   {
+    "en": "Turn left here.",
+    "pt": "Vire à esquerda aqui."
+   },
+   {
+    "en": "There is only one piece left.",
+    "pt": "Só resta um pedaço."
+   }
+  ]
+ },
+ {
+  "w": "physical",
+  "pt": [
+   "físico"
+  ],
+  "br": "FÍ-zi-kel",
+  "ex": [
+   {
+    "en": "Physical exercise is important.",
+    "pt": "Exercício físico é importante."
+   },
+   {
+    "en": "He has physical strength.",
+    "pt": "Ele tem força física."
+   },
+   {
+    "en": "This job requires physical effort.",
+    "pt": "Este trabalho exige esforço físico."
+   }
+  ]
+ },
+ {
+  "w": "general",
+  "pt": [
+   "geral"
+  ],
+  "br": "DJÉ-ne-rel",
+  "ex": [
+   {
+    "en": "This is a general rule.",
+    "pt": "Esta é uma regra geral."
+   },
+   {
+    "en": "I have a general idea.",
+    "pt": "Tenho uma ideia geral."
+   },
+   {
+    "en": "The general situation is improving.",
+    "pt": "A situação geral está melhorando."
+   }
+  ]
+ },
+ {
+  "w": "environmental",
+  "pt": [
+   "ambiental"
+  ],
+  "br": "in-vái-ren-MÉN-tel",
+  "ex": [
+   {
+    "en": "This is an environmental problem.",
+    "pt": "Este é um problema ambiental."
+   },
+   {
+    "en": "We need environmental protection.",
+    "pt": "Precisamos de proteção ambiental."
+   },
+   {
+    "en": "Environmental changes affect everyone.",
+    "pt": "Mudanças ambientais afetam todos."
+   }
+  ]
+ },
+ {
+  "w": "financial",
+  "pt": [
+   "financeiro"
+  ],
+  "br": "fai-NÉN-chel",
+  "ex": [
+   {
+    "en": "I have financial problems.",
+    "pt": "Tenho problemas financeiros."
+   },
+   {
+    "en": "This is a financial decision.",
+    "pt": "Esta é uma decisão financeira."
+   },
+   {
+    "en": "She needs financial support.",
+    "pt": "Ela precisa de apoio financeiro."
+   }
+  ]
+ },
+ {
+  "w": "blue",
+  "pt": [
+   "azul"
+  ],
+  "br": "blu",
+  "ex": [
+   {
+    "en": "The sky is blue.",
+    "pt": "O céu é azul."
+   },
+   {
+    "en": "He has blue eyes.",
+    "pt": "Ele tem olhos azuis."
+   },
+   {
+    "en": "I bought a blue shirt.",
+    "pt": "Comprei uma camisa azul."
+   }
+  ]
+ },
+ {
+  "w": "democratic",
+  "pt": [
+   "democrático"
+  ],
+  "br": "dé-me-KRÉ-tik",
+  "ex": [
+   {
+    "en": "It was a democratic decision.",
+    "pt": "Foi uma decisão democrática."
+   },
+   {
+    "en": "We need a democratic system.",
+    "pt": "Precisamos de um sistema democrático."
+   },
+   {
+    "en": "The process should be democratic.",
+    "pt": "O processo deveria ser democrático."
+   }
+  ]
+ },
+ {
+  "w": "dark",
+  "pt": [
+   "escuro, sombrio"
+  ],
+  "br": "dárk",
+  "ex": [
+   {
+    "en": "The room is dark.",
+    "pt": "O quarto está escuro."
+   },
+   {
+    "en": "I like dark chocolate.",
+    "pt": "Gosto de chocolate amargo."
+   },
+   {
+    "en": "It was a dark night.",
+    "pt": "Foi uma noite escura."
+   }
+  ]
+ },
+ {
+  "w": "various",
+  "pt": [
+   "vários, diversos"
+  ],
+  "br": "VÉ-ri-es",
+  "ex": [
+   {
+    "en": "I have various reasons.",
+    "pt": "Tenho vários motivos."
+   },
+   {
+    "en": "We discussed various topics.",
+    "pt": "Discutimos diversos assuntos."
+   },
+   {
+    "en": "There are various options.",
+    "pt": "Existem várias opções."
+   }
+  ]
+ },
+ {
+  "w": "entire",
+  "pt": [
+   "inteiro, todo"
+  ],
+  "br": "in-TÁI-er",
+  "ex": [
+   {
+    "en": "I watched the entire movie.",
+    "pt": "Assisti ao filme inteiro."
+   },
+   {
+    "en": "The entire family came.",
+    "pt": "A família inteira veio."
+   },
+   {
+    "en": "He spent the entire morning working.",
+    "pt": "Ele passou a manhã inteira trabalhando."
+   }
+  ]
+ },
+ {
+  "w": "close",
+  "pt": [
+   "próximo, perto"
+  ],
+  "br": "klôus",
+  "ex": [
+   {
+    "en": "We are close friends.",
+    "pt": "Somos amigos próximos."
+   },
+   {
+    "en": "The supermarket is close to my house.",
+    "pt": "O supermercado fica perto da minha casa."
+   },
+   {
+    "en": "They have a close relationship.",
+    "pt": "Eles têm um relacionamento próximo."
+   }
+  ]
+ },
+ {
+  "w": "legal",
+  "pt": [
+   "legal, jurídico"
+  ],
+  "br": "LI-guel",
+  "ex": [
+   {
+    "en": "Is this legal?",
+    "pt": "Isso é legal?"
+   },
+   {
+    "en": "He needs legal advice.",
+    "pt": "Ele precisa de aconselhamento jurídico."
+   },
+   {
+    "en": "It's a legal document.",
+    "pt": "É um documento jurídico."
+   }
+  ]
+ },
+ {
+  "w": "religious",
+  "pt": [
+   "religioso"
+  ],
+  "br": "ri-LÍ-djes",
+  "ex": [
+   {
+    "en": "She comes from a religious family.",
+    "pt": "Ela vem de uma família religiosa."
+   },
+   {
+    "en": "This is a religious tradition.",
+    "pt": "Esta é uma tradição religiosa."
+   },
+   {
+    "en": "He is a religious person.",
+    "pt": "Ele é uma pessoa religiosa."
+   }
+  ]
+ },
+ {
+  "w": "cold",
+  "pt": [
+   "frio"
+  ],
+  "br": "kôuld",
+  "ex": [
+   {
+    "en": "The water is cold.",
+    "pt": "A água está fria."
+   },
+   {
+    "en": "It's cold outside.",
+    "pt": "Está frio lá fora."
+   },
+   {
+    "en": "I don't like cold weather.",
+    "pt": "Não gosto de clima frio."
+   }
+  ]
+ },
+ {
+  "w": "final",
+  "pt": [
+   "final, último"
+  ],
+  "br": "FÁI-nel",
+  "ex": [
+   {
+    "en": "This is my final decision.",
+    "pt": "Esta é minha decisão final."
+   },
+   {
+    "en": "We are preparing for the final exam.",
+    "pt": "Estamos nos preparando para a prova final."
+   },
+   {
+    "en": "This is the final chapter.",
+    "pt": "Este é o capítulo final."
+   }
+  ]
+ },
+ {
+  "w": "main",
+  "pt": [
+   "principal"
+  ],
+  "br": "mêin",
+  "ex": [
+   {
+    "en": "This is the main reason.",
+    "pt": "Esta é a principal razão."
+   },
+   {
+    "en": "What's the main problem?",
+    "pt": "Qual é o principal problema?"
+   },
+   {
+    "en": "The main character is interesting.",
+    "pt": "O personagem principal é interessante."
+   }
+  ]
+ },
+ {
+  "w": "green",
+  "pt": [
+   "verde"
+  ],
+  "br": "grin",
+  "ex": [
+   {
+    "en": "The grass is green.",
+    "pt": "A grama é verde."
+   },
+   {
+    "en": "She has green eyes.",
+    "pt": "Ela tem olhos verdes."
+   },
+   {
+    "en": "I bought a green jacket.",
+    "pt": "Comprei uma jaqueta verde."
+   }
+  ]
+ },
+ {
+  "w": "nice",
+  "pt": [
+   "agradável, legal, simpático"
+  ],
+  "br": "náis",
+  "ex": [
+   {
+    "en": "She is very nice.",
+    "pt": "Ela é muito simpática."
+   },
+   {
+    "en": "That's a nice place.",
+    "pt": "Aquele é um lugar agradável."
+   },
+   {
+    "en": "Have a nice day!",
+    "pt": "Tenha um bom dia!"
+   }
+  ]
+ },
+ {
+  "w": "huge",
+  "pt": [
+   "enorme, gigantesco"
+  ],
+  "br": "hiudj",
+  "ex": [
+   {
+    "en": "That's a huge house.",
+    "pt": "Aquela é uma casa enorme."
+   },
+   {
+    "en": "We have a huge problem.",
+    "pt": "Temos um problema gigantesco."
+   },
+   {
+    "en": "The city has a huge population.",
+    "pt": "A cidade tem uma população enorme."
+   }
+  ]
+ },
+ {
+  "w": "popular",
+  "pt": [
+   "popular, conhecido"
+  ],
+  "br": "PÁ-piu-ler",
+  "ex": [
+   {
+    "en": "This song is very popular.",
+    "pt": "Esta música é muito popular."
+   },
+   {
+    "en": "He is a popular actor.",
+    "pt": "Ele é um ator conhecido."
+   },
+   {
+    "en": "This game is popular among teenagers.",
+    "pt": "Este jogo é popular entre adolescentes."
+   }
+  ]
+ },
+ {
+  "w": "traditional",
+  "pt": [
+   "tradicional"
+  ],
+  "br": "tre-DÍ-che-nel",
+  "ex": [
+   {
+    "en": "This is a traditional dish.",
+    "pt": "Este é um prato tradicional."
+   },
+   {
+    "en": "They wear traditional clothes.",
+    "pt": "Eles usam roupas tradicionais."
+   },
+   {
+    "en": "It's a traditional celebration.",
+    "pt": "É uma celebração tradicional."
+   }
+  ]
+ },
+ {
+  "w": "cultural",
+  "pt": [
+   "cultural"
+  ],
+  "br": "KÂL-tche-rel",
+  "ex": [
+   {
+    "en": "This is a cultural event.",
+    "pt": "Este é um evento cultural."
+   },
+   {
+    "en": "We visited a cultural center.",
+    "pt": "Visitamos um centro cultural."
+   },
+   {
+    "en": "Cultural differences are interesting.",
+    "pt": "Diferenças culturais são interessantes."
+   }
+  ]
+ }
+]

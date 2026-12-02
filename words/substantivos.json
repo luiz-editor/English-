@@ -1,0 +1,2123 @@
+[
+ {
+  "w": "time",
+  "pt": [
+   "tempo",
+   "hora"
+  ],
+  "br": "táim",
+  "ex": [
+   {
+    "en": "What time is it?",
+    "pt": "Que horas são?"
+   },
+   {
+    "en": "I don't have much time.",
+    "pt": "Não tenho muito tempo."
+   },
+   {
+    "en": "Time goes by quickly.",
+    "pt": "O tempo passa rápido."
+   }
+  ]
+ },
+ {
+  "w": "person",
+  "pt": [
+   "pessoa"
+  ],
+  "br": "PÂR-sen",
+  "ex": [
+   {
+    "en": "She is a nice person.",
+    "pt": "Ela é uma pessoa legal."
+   },
+   {
+    "en": "I know that person.",
+    "pt": "Eu conheço aquela pessoa."
+   },
+   {
+    "en": "Every person is different.",
+    "pt": "Cada pessoa é diferente."
+   }
+  ]
+ },
+ {
+  "w": "year",
+  "pt": [
+   "ano"
+  ],
+  "br": "iír",
+  "ex": [
+   {
+    "en": "This year is special.",
+    "pt": "Este ano é especial."
+   },
+   {
+    "en": "I study English every year.",
+    "pt": "Estudo inglês todos os anos."
+   },
+   {
+    "en": "Last year was difficult.",
+    "pt": "O ano passado foi difícil."
+   }
+  ]
+ },
+ {
+  "w": "day",
+  "pt": [
+   "dia"
+  ],
+  "br": "dêi",
+  "ex": [
+   {
+    "en": "Have a nice day!",
+    "pt": "Tenha um bom dia!"
+   },
+   {
+    "en": "Today is a beautiful day.",
+    "pt": "Hoje é um dia bonito."
+   },
+   {
+    "en": "I work every day.",
+    "pt": "Trabalho todos os dias."
+   }
+  ]
+ },
+ {
+  "w": "thing",
+  "pt": [
+   "coisa"
+  ],
+  "br": "thíng",
+  "ex": [
+   {
+    "en": "What is that thing?",
+    "pt": "O que é aquela coisa?"
+   },
+   {
+    "en": "I need one more thing.",
+    "pt": "Preciso de mais uma coisa."
+   },
+   {
+    "en": "This thing is important.",
+    "pt": "Esta coisa é importante."
+   }
+  ]
+ },
+ {
+  "w": "man",
+  "pt": [
+   "homem"
+  ],
+  "br": "mén",
+  "ex": [
+   {
+    "en": "That man is my father.",
+    "pt": "Aquele homem é meu pai."
+   },
+   {
+    "en": "I saw a man outside.",
+    "pt": "Vi um homem lá fora."
+   },
+   {
+    "en": "The man is very tall.",
+    "pt": "O homem é muito alto."
+   }
+  ]
+ },
+ {
+  "w": "world",
+  "pt": [
+   "mundo"
+  ],
+  "br": "uârld",
+  "ex": [
+   {
+    "en": "The world is beautiful.",
+    "pt": "O mundo é bonito."
+   },
+   {
+    "en": "I want to travel around the world.",
+    "pt": "Quero viajar pelo mundo."
+   },
+   {
+    "en": "We live in a big world.",
+    "pt": "Vivemos em um mundo grande."
+   }
+  ]
+ },
+ {
+  "w": "life",
+  "pt": [
+   "vida"
+  ],
+  "br": "láif",
+  "ex": [
+   {
+    "en": "Life is beautiful.",
+    "pt": "A vida é bonita."
+   },
+   {
+    "en": "I love my life.",
+    "pt": "Amo minha vida."
+   },
+   {
+    "en": "Life can be difficult.",
+    "pt": "A vida pode ser difícil."
+   }
+  ]
+ },
+ {
+  "w": "hand",
+  "pt": [
+   "mão"
+  ],
+  "br": "hénd",
+  "ex": [
+   {
+    "en": "Give me your hand.",
+    "pt": "Me dê sua mão."
+   },
+   {
+    "en": "My hand hurts.",
+    "pt": "Minha mão dói."
+   },
+   {
+    "en": "She held my hand.",
+    "pt": "Ela segurou minha mão."
+   }
+  ]
+ },
+ {
+  "w": "part",
+  "pt": [
+   "parte"
+  ],
+  "br": "párt",
+  "ex": [
+   {
+    "en": "This is my favorite part.",
+    "pt": "Esta é minha parte favorita."
+   },
+   {
+    "en": "I know that part.",
+    "pt": "Conheço essa parte."
+   },
+   {
+    "en": "This is an important part of the story.",
+    "pt": "Esta é uma parte importante da história."
+   }
+  ]
+ },
+ {
+  "w": "child",
+  "pt": [
+   "criança",
+   "filho"
+  ],
+  "br": "tcháild",
+  "ex": [
+   {
+    "en": "The child is sleeping.",
+    "pt": "A criança está dormindo."
+   },
+   {
+    "en": "I have one child.",
+    "pt": "Tenho um filho."
+   },
+   {
+    "en": "Every child needs love.",
+    "pt": "Toda criança precisa de amor."
+   }
+  ]
+ },
+ {
+  "w": "eye",
+  "pt": [
+   "olho"
+  ],
+  "br": "ái",
+  "ex": [
+   {
+    "en": "My eyes are tired.",
+    "pt": "Meus olhos estão cansados."
+   },
+   {
+    "en": "Look into my eyes.",
+    "pt": "Olhe nos meus olhos."
+   },
+   {
+    "en": "She has blue eyes.",
+    "pt": "Ela tem olhos azuis."
+   }
+  ]
+ },
+ {
+  "w": "woman",
+  "pt": [
+   "mulher"
+  ],
+  "br": "UÚ-men",
+  "ex": [
+   {
+    "en": "That woman is my teacher.",
+    "pt": "Aquela mulher é minha professora."
+   },
+   {
+    "en": "I saw a woman outside.",
+    "pt": "Vi uma mulher lá fora."
+   },
+   {
+    "en": "The woman is very kind.",
+    "pt": "A mulher é muito gentil."
+   }
+  ]
+ },
+ {
+  "w": "place",
+  "pt": [
+   "lugar"
+  ],
+  "br": "plêis",
+  "ex": [
+   {
+    "en": "This is a beautiful place.",
+    "pt": "Este é um lugar bonito."
+   },
+   {
+    "en": "I want to go to that place.",
+    "pt": "Quero ir àquele lugar."
+   },
+   {
+    "en": "This place is quiet.",
+    "pt": "Este lugar é tranquilo."
+   }
+  ]
+ },
+ {
+  "w": "work",
+  "pt": [
+   "trabalho"
+  ],
+  "br": "uârk",
+  "ex": [
+   {
+    "en": "I have a lot of work.",
+    "pt": "Tenho muito trabalho."
+   },
+   {
+    "en": "My work is important.",
+    "pt": "Meu trabalho é importante."
+   },
+   {
+    "en": "I need to finish my work.",
+    "pt": "Preciso terminar meu trabalho."
+   }
+  ]
+ },
+ {
+  "w": "week",
+  "pt": [
+   "semana"
+  ],
+  "br": "uik",
+  "ex": [
+   {
+    "en": "See you next week.",
+    "pt": "Vejo você na próxima semana."
+   },
+   {
+    "en": "This week is busy.",
+    "pt": "Esta semana está corrida."
+   },
+   {
+    "en": "I study English every week.",
+    "pt": "Estudo inglês toda semana."
+   }
+  ]
+ },
+ {
+  "w": "case",
+  "pt": [
+   "caso"
+  ],
+  "br": "kêis",
+  "ex": [
+   {
+    "en": "This is a different case.",
+    "pt": "Este é um caso diferente."
+   },
+   {
+    "en": "In this case, I agree.",
+    "pt": "Neste caso, concordo."
+   },
+   {
+    "en": "It is a serious case.",
+    "pt": "É um caso sério."
+   }
+  ]
+ },
+ {
+  "w": "point",
+  "pt": [
+   "ponto"
+  ],
+  "br": "póint",
+  "ex": [
+   {
+    "en": "You have a good point.",
+    "pt": "Você tem um bom argumento."
+   },
+   {
+    "en": "That's the main point.",
+    "pt": "Esse é o ponto principal."
+   },
+   {
+    "en": "I understand your point.",
+    "pt": "Entendo seu ponto de vista."
+   }
+  ]
+ },
+ {
+  "w": "government",
+  "pt": [
+   "governo"
+  ],
+  "br": "GÂ-vern-ment",
+  "ex": [
+   {
+    "en": "The government made a decision.",
+    "pt": "O governo tomou uma decisão."
+   },
+   {
+    "en": "The government needs to act.",
+    "pt": "O governo precisa agir."
+   },
+   {
+    "en": "People criticized the government.",
+    "pt": "As pessoas criticaram o governo."
+   }
+  ]
+ },
+ {
+  "w": "company",
+  "pt": [
+   "empresa"
+  ],
+  "br": "KÂM-pa-ni",
+  "ex": [
+   {
+    "en": "I work for a big company.",
+    "pt": "Trabalho para uma grande empresa."
+   },
+   {
+    "en": "The company is growing.",
+    "pt": "A empresa está crescendo."
+   },
+   {
+    "en": "She started her own company.",
+    "pt": "Ela abriu sua própria empresa."
+   }
+  ]
+ },
+ {
+  "w": "number",
+  "pt": [
+   "número"
+  ],
+  "br": "NÂM-ber",
+  "ex": [
+   {
+    "en": "What's your phone number?",
+    "pt": "Qual é seu número de telefone?"
+   },
+   {
+    "en": "I don't know that number.",
+    "pt": "Não conheço esse número."
+   },
+   {
+    "en": "The number is too high.",
+    "pt": "O número é muito alto."
+   }
+  ]
+ },
+ {
+  "w": "group",
+  "pt": [
+   "grupo"
+  ],
+  "br": "grup",
+  "ex": [
+   {
+    "en": "We are a small group.",
+    "pt": "Somos um grupo pequeno."
+   },
+   {
+    "en": "The group is ready.",
+    "pt": "O grupo está pronto."
+   },
+   {
+    "en": "I joined a study group.",
+    "pt": "Entrei em um grupo de estudos."
+   }
+  ]
+ },
+ {
+  "w": "problem",
+  "pt": [
+   "problema"
+  ],
+  "br": "PRÁ-blem",
+  "ex": [
+   {
+    "en": "We have a problem.",
+    "pt": "Temos um problema."
+   },
+   {
+    "en": "This problem is difficult.",
+    "pt": "Este problema é difícil."
+   },
+   {
+    "en": "I can solve this problem.",
+    "pt": "Posso resolver este problema."
+   }
+  ]
+ },
+ {
+  "w": "fact",
+  "pt": [
+   "fato"
+  ],
+  "br": "fékt",
+  "ex": [
+   {
+    "en": "That's a fact.",
+    "pt": "Isso é um fato."
+   },
+   {
+    "en": "I know that fact.",
+    "pt": "Conheço esse fato."
+   },
+   {
+    "en": "The fact is important.",
+    "pt": "O fato é importante."
+   }
+  ]
+ },
+ {
+  "w": "home",
+  "pt": [
+   "lar",
+   "casa"
+  ],
+  "br": "hôum",
+  "ex": [
+   {
+    "en": "I'm going home.",
+    "pt": "Estou indo para casa."
+   },
+   {
+    "en": "My home is comfortable.",
+    "pt": "Meu lar é confortável."
+   },
+   {
+    "en": "I love being at home.",
+    "pt": "Amo estar em casa."
+   }
+  ]
+ },
+ {
+  "w": "water",
+  "pt": [
+   "água"
+  ],
+  "br": "UÓ-ter",
+  "ex": [
+   {
+    "en": "I need some water.",
+    "pt": "Preciso de um pouco de água."
+   },
+   {
+    "en": "The water is cold.",
+    "pt": "A água está fria."
+   },
+   {
+    "en": "Drink more water.",
+    "pt": "Beba mais água."
+   }
+  ]
+ },
+ {
+  "w": "room",
+  "pt": [
+   "quarto",
+   "cômodo"
+  ],
+  "br": "rum",
+  "ex": [
+   {
+    "en": "My room is clean.",
+    "pt": "Meu quarto está limpo."
+   },
+   {
+    "en": "Come into the room.",
+    "pt": "Entre no quarto."
+   },
+   {
+    "en": "This room is very small.",
+    "pt": "Este cômodo é muito pequeno."
+   }
+  ]
+ },
+ {
+  "w": "mother",
+  "pt": [
+   "mãe"
+  ],
+  "br": "MÂ-dher",
+  "ex": [
+   {
+    "en": "My mother is at home.",
+    "pt": "Minha mãe está em casa."
+   },
+   {
+    "en": "I love my mother.",
+    "pt": "Amo minha mãe."
+   },
+   {
+    "en": "Her mother is a doctor.",
+    "pt": "A mãe dela é médica."
+   }
+  ]
+ },
+ {
+  "w": "area",
+  "pt": [
+   "área",
+   "região"
+  ],
+  "br": "É-ri-a",
+  "ex": [
+   {
+    "en": "This area is dangerous.",
+    "pt": "Esta região é perigosa."
+   },
+   {
+    "en": "I live in this area.",
+    "pt": "Moro nesta região."
+   },
+   {
+    "en": "The area is very large.",
+    "pt": "A área é muito grande."
+   }
+  ]
+ },
+ {
+  "w": "money",
+  "pt": [
+   "dinheiro"
+  ],
+  "br": "MÂ-ni",
+  "ex": [
+   {
+    "en": "I need more money.",
+    "pt": "Preciso de mais dinheiro."
+   },
+   {
+    "en": "Money is important.",
+    "pt": "Dinheiro é importante."
+   },
+   {
+    "en": "I don't have enough money.",
+    "pt": "Não tenho dinheiro suficiente."
+   }
+  ]
+ },
+ {
+  "w": "story",
+  "pt": [
+   "história"
+  ],
+  "br": "STÓ-ri",
+  "ex": [
+   {
+    "en": "Tell me a story.",
+    "pt": "Conte-me uma história."
+   },
+   {
+    "en": "This is a true story.",
+    "pt": "Esta é uma história verdadeira."
+   },
+   {
+    "en": "I love this story.",
+    "pt": "Amo esta história."
+   }
+  ]
+ },
+ {
+  "w": "side",
+  "pt": [
+   "lado"
+  ],
+  "br": "sáid",
+  "ex": [
+   {
+    "en": "Look at the other side.",
+    "pt": "Olhe para o outro lado."
+   },
+   {
+    "en": "Stay by my side.",
+    "pt": "Fique ao meu lado."
+   },
+   {
+    "en": "Which side do you prefer?",
+    "pt": "Qual lado você prefere?"
+   }
+  ]
+ },
+ {
+  "w": "student",
+  "pt": [
+   "estudante",
+   "aluno"
+  ],
+  "br": "STU-dent",
+  "ex": [
+   {
+    "en": "He is a good student.",
+    "pt": "Ele é um bom aluno."
+   },
+   {
+    "en": "The students are studying.",
+    "pt": "Os alunos estão estudando."
+   },
+   {
+    "en": "I am a student.",
+    "pt": "Sou estudante."
+   }
+  ]
+ },
+ {
+  "w": "book",
+  "pt": [
+   "livro"
+  ],
+  "br": "buk",
+  "ex": [
+   {
+    "en": "This book is interesting.",
+    "pt": "Este livro é interessante."
+   },
+   {
+    "en": "I read a book every month.",
+    "pt": "Leio um livro todo mês."
+   },
+   {
+    "en": "Where is my book?",
+    "pt": "Onde está meu livro?"
+   }
+  ]
+ },
+ {
+  "w": "job",
+  "pt": [
+   "emprego",
+   "trabalho"
+  ],
+  "br": "djáb",
+  "ex": [
+   {
+    "en": "I need a new job.",
+    "pt": "Preciso de um novo emprego."
+   },
+   {
+    "en": "She loves her job.",
+    "pt": "Ela ama o trabalho dela."
+   },
+   {
+    "en": "He got a better job.",
+    "pt": "Ele conseguiu um emprego melhor."
+   }
+  ]
+ },
+ {
+  "w": "word",
+  "pt": [
+   "palavra"
+  ],
+  "br": "uârd",
+  "ex": [
+   {
+    "en": "I don't know this word.",
+    "pt": "Não conheço esta palavra."
+   },
+   {
+    "en": "What does this word mean?",
+    "pt": "O que esta palavra significa?"
+   },
+   {
+    "en": "That's a difficult word.",
+    "pt": "Essa é uma palavra difícil."
+   }
+  ]
+ },
+ {
+  "w": "business",
+  "pt": [
+   "negócio",
+   "empresa"
+  ],
+  "br": "BIZ-nes",
+  "ex": [
+   {
+    "en": "This is good business.",
+    "pt": "Este é um bom negócio."
+   },
+   {
+    "en": "He owns a small business.",
+    "pt": "Ele possui uma pequena empresa."
+   },
+   {
+    "en": "Business is going well.",
+    "pt": "Os negócios estão indo bem."
+   }
+  ]
+ },
+ {
+  "w": "issue",
+  "pt": [
+   "questão",
+   "problema"
+  ],
+  "br": "Í-chu",
+  "ex": [
+   {
+    "en": "We need to discuss this issue.",
+    "pt": "Precisamos discutir esta questão."
+   },
+   {
+    "en": "It's a serious issue.",
+    "pt": "É um problema sério."
+   },
+   {
+    "en": "I understand the issue.",
+    "pt": "Entendo a questão."
+   }
+  ]
+ },
+ {
+  "w": "friend",
+  "pt": [
+   "amigo"
+  ],
+  "br": "frénd",
+  "ex": [
+   {
+    "en": "He is my best friend.",
+    "pt": "Ele é meu melhor amigo."
+   },
+   {
+    "en": "I miss my friends.",
+    "pt": "Sinto falta dos meus amigos."
+   },
+   {
+    "en": "She is a good friend.",
+    "pt": "Ela é uma boa amiga."
+   }
+  ]
+ },
+ {
+  "w": "father",
+  "pt": [
+   "pai"
+  ],
+  "br": "FÁ-dher",
+  "ex": [
+   {
+    "en": "My father is working.",
+    "pt": "Meu pai está trabalhando."
+   },
+   {
+    "en": "I called my father.",
+    "pt": "Liguei para meu pai."
+   },
+   {
+    "en": "Her father is very kind.",
+    "pt": "O pai dela é muito gentil."
+   }
+  ]
+ },
+ {
+  "w": "night",
+  "pt": [
+   "noite"
+  ],
+  "br": "náit",
+  "ex": [
+   {
+    "en": "Good night!",
+    "pt": "Boa noite!"
+   },
+   {
+    "en": "I work at night.",
+    "pt": "Trabalho à noite."
+   },
+   {
+    "en": "The night is beautiful.",
+    "pt": "A noite está bonita."
+   }
+  ]
+ },
+ {
+  "w": "morning",
+  "pt": [
+   "manhã"
+  ],
+  "br": "MÓR-ning",
+  "ex": [
+   {
+    "en": "I wake up every morning.",
+    "pt": "Acordo todas as manhãs."
+   },
+   {
+    "en": "Good morning!",
+    "pt": "Bom dia!"
+   },
+   {
+    "en": "I study in the morning.",
+    "pt": "Estudo de manhã."
+   }
+  ]
+ },
+ {
+  "w": "food",
+  "pt": [
+   "comida",
+   "alimento"
+  ],
+  "br": "fud",
+  "ex": [
+   {
+    "en": "The food is delicious.",
+    "pt": "A comida está deliciosa."
+   },
+   {
+    "en": "I love Italian food.",
+    "pt": "Amo comida italiana."
+   },
+   {
+    "en": "We need more food.",
+    "pt": "Precisamos de mais comida."
+   }
+  ]
+ },
+ {
+  "w": "house",
+  "pt": [
+   "casa"
+  ],
+  "br": "háus",
+  "ex": [
+   {
+    "en": "My house is big.",
+    "pt": "Minha casa é grande."
+   },
+   {
+    "en": "This house is beautiful.",
+    "pt": "Esta casa é bonita."
+   },
+   {
+    "en": "They bought a new house.",
+    "pt": "Eles compraram uma casa nova."
+   }
+  ]
+ },
+ {
+  "w": "family",
+  "pt": [
+   "família"
+  ],
+  "br": "FÉ-mi-li",
+  "ex": [
+   {
+    "en": "My family is important to me.",
+    "pt": "Minha família é importante para mim."
+   },
+   {
+    "en": "I love my family.",
+    "pt": "Amo minha família."
+   },
+   {
+    "en": "Her family lives here.",
+    "pt": "A família dela mora aqui."
+   }
+  ]
+ },
+ {
+  "w": "country",
+  "pt": [
+   "país"
+  ],
+  "br": "KÂN-tri",
+  "ex": [
+   {
+    "en": "Brazil is a beautiful country.",
+    "pt": "O Brasil é um país bonito."
+   },
+   {
+    "en": "What country are you from?",
+    "pt": "De qual país você é?"
+   },
+   {
+    "en": "I want to visit another country.",
+    "pt": "Quero visitar outro país."
+   }
+  ]
+ },
+ {
+  "w": "name",
+  "pt": [
+   "nome"
+  ],
+  "br": "nêim",
+  "ex": [
+   {
+    "en": "What's your name?",
+    "pt": "Qual é o seu nome?"
+   },
+   {
+    "en": "I remember his name.",
+    "pt": "Lembro do nome dele."
+   },
+   {
+    "en": "My name is easy to pronounce.",
+    "pt": "Meu nome é fácil de pronunciar."
+   }
+  ]
+ },
+ {
+  "w": "school",
+  "pt": [
+   "escola"
+  ],
+  "br": "skul",
+  "ex": [
+   {
+    "en": "The school is closed.",
+    "pt": "A escola está fechada."
+   },
+   {
+    "en": "My brother goes to school.",
+    "pt": "Meu irmão vai à escola."
+   },
+   {
+    "en": "I met her at school.",
+    "pt": "Conheci ela na escola."
+   }
+  ]
+ },
+ {
+  "w": "question",
+  "pt": [
+   "pergunta",
+   "questão"
+  ],
+  "br": "KUÉS-tchen",
+  "ex": [
+   {
+    "en": "I have a question.",
+    "pt": "Tenho uma pergunta."
+   },
+   {
+    "en": "That's a good question.",
+    "pt": "Essa é uma boa pergunta."
+   },
+   {
+    "en": "Can you answer my question?",
+    "pt": "Você pode responder à minha pergunta?"
+   }
+  ]
+ },
+ {
+  "w": "answer",
+  "pt": [
+   "resposta"
+  ],
+  "br": "ÉN-ser",
+  "ex": [
+   {
+    "en": "I know the answer.",
+    "pt": "Sei a resposta."
+   },
+   {
+    "en": "That's the correct answer.",
+    "pt": "Essa é a resposta correta."
+   },
+   {
+    "en": "I need an answer.",
+    "pt": "Preciso de uma resposta."
+   }
+  ]
+ },
+ {
+  "w": "city",
+  "pt": [
+   "cidade"
+  ],
+  "br": "SI-ti",
+  "ex": [
+   {
+    "en": "This city is beautiful.",
+    "pt": "Esta cidade é bonita."
+   },
+   {
+    "en": "I live in a big city.",
+    "pt": "Moro em uma cidade grande."
+   },
+   {
+    "en": "The city is very busy.",
+    "pt": "A cidade é muito movimentada."
+   }
+  ]
+ },
+ {
+  "w": "car",
+  "pt": [
+   "carro"
+  ],
+  "br": "kár",
+  "ex": [
+   {
+    "en": "My car is old.",
+    "pt": "Meu carro é velho."
+   },
+   {
+    "en": "I need a new car.",
+    "pt": "Preciso de um carro novo."
+   },
+   {
+    "en": "The car is outside.",
+    "pt": "O carro está lá fora."
+   }
+  ]
+ },
+ {
+  "w": "street",
+  "pt": [
+   "rua"
+  ],
+  "br": "strit",
+  "ex": [
+   {
+    "en": "This street is quiet.",
+    "pt": "Esta rua é tranquila."
+   },
+   {
+    "en": "I live on this street.",
+    "pt": "Moro nesta rua."
+   },
+   {
+    "en": "The street is full of people.",
+    "pt": "A rua está cheia de pessoas."
+   }
+  ]
+ },
+ {
+  "w": "door",
+  "pt": [
+   "porta"
+  ],
+  "br": "dór",
+  "ex": [
+   {
+    "en": "Close the door, please.",
+    "pt": "Feche a porta, por favor."
+   },
+   {
+    "en": "Someone is at the door.",
+    "pt": "Alguém está na porta."
+   },
+   {
+    "en": "The door is open.",
+    "pt": "A porta está aberta."
+   }
+  ]
+ },
+ {
+  "w": "body",
+  "pt": [
+   "corpo"
+  ],
+  "br": "BÁ-di",
+  "ex": [
+   {
+    "en": "My body is tired.",
+    "pt": "Meu corpo está cansado."
+   },
+   {
+    "en": "Exercise is good for the body.",
+    "pt": "Exercícios fazem bem ao corpo."
+   },
+   {
+    "en": "The human body is amazing.",
+    "pt": "O corpo humano é incrível."
+   }
+  ]
+ },
+ {
+  "w": "head",
+  "pt": [
+   "cabeça"
+  ],
+  "br": "héd",
+  "ex": [
+   {
+    "en": "My head hurts.",
+    "pt": "Minha cabeça dói."
+   },
+   {
+    "en": "Turn your head.",
+    "pt": "Vire sua cabeça."
+   },
+   {
+    "en": "He has a big head.",
+    "pt": "Ele tem uma cabeça grande."
+   }
+  ]
+ },
+ {
+  "w": "face",
+  "pt": [
+   "rosto"
+  ],
+  "br": "fêis",
+  "ex": [
+   {
+    "en": "Wash your face.",
+    "pt": "Lave seu rosto."
+   },
+   {
+    "en": "I know that face.",
+    "pt": "Conheço aquele rosto."
+   },
+   {
+    "en": "She has a beautiful face.",
+    "pt": "Ela tem um rosto bonito."
+   }
+  ]
+ },
+ {
+  "w": "heart",
+  "pt": [
+   "coração"
+  ],
+  "br": "hárt",
+  "ex": [
+   {
+    "en": "My heart is beating fast.",
+    "pt": "Meu coração está batendo rápido."
+   },
+   {
+    "en": "Follow your heart.",
+    "pt": "Siga seu coração."
+   },
+   {
+    "en": "He has a kind heart.",
+    "pt": "Ele tem um coração bondoso."
+   }
+  ]
+ },
+ {
+  "w": "parent",
+  "pt": [
+   "pai ou mãe"
+  ],
+  "br": "PÉ-rent",
+  "ex": [
+   {
+    "en": "My parents are at home.",
+    "pt": "Meus pais estão em casa."
+   },
+   {
+    "en": "Every parent wants the best for their child.",
+    "pt": "Todo pai ou mãe quer o melhor para seu filho."
+   },
+   {
+    "en": "She is a single parent.",
+    "pt": "Ela é mãe solteira."
+   }
+  ]
+ },
+ {
+  "w": "teacher",
+  "pt": [
+   "professor"
+  ],
+  "br": "TI-tcher",
+  "ex": [
+   {
+    "en": "My teacher is very patient.",
+    "pt": "Meu professor é muito paciente."
+   },
+   {
+    "en": "She is an English teacher.",
+    "pt": "Ela é professora de inglês."
+   },
+   {
+    "en": "The teacher explained the lesson.",
+    "pt": "O professor explicou a lição."
+   }
+  ]
+ },
+ {
+  "w": "language",
+  "pt": [
+   "idioma",
+   "língua"
+  ],
+  "br": "LÉN-guidj",
+  "ex": [
+   {
+    "en": "English is an important language.",
+    "pt": "Inglês é um idioma importante."
+   },
+   {
+    "en": "I want to learn another language.",
+    "pt": "Quero aprender outro idioma."
+   },
+   {
+    "en": "Language connects people.",
+    "pt": "A língua conecta as pessoas."
+   }
+  ]
+ },
+ {
+  "w": "music",
+  "pt": [
+   "música"
+  ],
+  "br": "MIU-zik",
+  "ex": [
+   {
+    "en": "I love listening to music.",
+    "pt": "Amo ouvir música."
+   },
+   {
+    "en": "This music is beautiful.",
+    "pt": "Esta música é bonita."
+   },
+   {
+    "en": "Music makes me happy.",
+    "pt": "A música me deixa feliz."
+   }
+  ]
+ },
+ {
+  "w": "game",
+  "pt": [
+   "jogo"
+  ],
+  "br": "guêim",
+  "ex": [
+   {
+    "en": "Let's play a game.",
+    "pt": "Vamos jogar um jogo."
+   },
+   {
+    "en": "This game is difficult.",
+    "pt": "Este jogo é difícil."
+   },
+   {
+    "en": "I bought a new game.",
+    "pt": "Comprei um jogo novo."
+   }
+  ]
+ },
+ {
+  "w": "power",
+  "pt": [
+   "poder",
+   "energia"
+  ],
+  "br": "PÁU-er",
+  "ex": [
+   {
+    "en": "Knowledge is power.",
+    "pt": "Conhecimento é poder."
+   },
+   {
+    "en": "The power is out.",
+    "pt": "A energia acabou."
+   },
+   {
+    "en": "He has a lot of power.",
+    "pt": "Ele tem muito poder."
+   }
+  ]
+ },
+ {
+  "w": "idea",
+  "pt": [
+   "ideia"
+  ],
+  "br": "ai-DI-a",
+  "ex": [
+   {
+    "en": "That's a great idea.",
+    "pt": "Essa é uma ótima ideia."
+   },
+   {
+    "en": "I have an idea.",
+    "pt": "Tenho uma ideia."
+   },
+   {
+    "en": "Your idea is interesting.",
+    "pt": "Sua ideia é interessante."
+   }
+  ]
+ },
+ {
+  "w": "change",
+  "pt": [
+   "mudança"
+  ],
+  "br": "tchêindj",
+  "ex": [
+   {
+    "en": "Change is difficult.",
+    "pt": "A mudança é difícil."
+   },
+   {
+    "en": "I need a change.",
+    "pt": "Preciso de uma mudança."
+   },
+   {
+    "en": "This change is important.",
+    "pt": "Esta mudança é importante."
+   }
+  ]
+ },
+ {
+  "w": "information",
+  "pt": [
+   "informação"
+  ],
+  "br": "in-fer-MÊI-chen",
+  "ex": [
+   {
+    "en": "I need more information.",
+    "pt": "Preciso de mais informações."
+   },
+   {
+    "en": "This information is useful.",
+    "pt": "Esta informação é útil."
+   },
+   {
+    "en": "Thank you for the information.",
+    "pt": "Obrigado pela informação."
+   }
+  ]
+ },
+ {
+  "w": "doctor",
+  "pt": [
+   "médico"
+  ],
+  "br": "DÁK-ter",
+  "ex": [
+   {
+    "en": "I need to see a doctor.",
+    "pt": "Preciso consultar um médico."
+   },
+   {
+    "en": "The doctor is very kind.",
+    "pt": "O médico é muito gentil."
+   },
+   {
+    "en": "She works as a doctor.",
+    "pt": "Ela trabalha como médica."
+   }
+  ]
+ },
+ {
+  "w": "picture",
+  "pt": [
+   "imagem",
+   "fotografia"
+  ],
+  "br": "PIK-tcher",
+  "ex": [
+   {
+    "en": "I love this picture.",
+    "pt": "Amo esta imagem."
+   },
+   {
+    "en": "Take a picture of me.",
+    "pt": "Tire uma foto minha."
+   },
+   {
+    "en": "The picture is beautiful.",
+    "pt": "A imagem é bonita."
+   }
+  ]
+ },
+ {
+  "w": "window",
+  "pt": [
+   "janela"
+  ],
+  "br": "UÍN-dôu",
+  "ex": [
+   {
+    "en": "Open the window.",
+    "pt": "Abra a janela."
+   },
+   {
+    "en": "Look through the window.",
+    "pt": "Olhe pela janela."
+   },
+   {
+    "en": "The window is broken.",
+    "pt": "A janela está quebrada."
+   }
+  ]
+ },
+ {
+  "w": "office",
+  "pt": [
+   "escritório"
+  ],
+  "br": "Ó-fis",
+  "ex": [
+   {
+    "en": "I work in an office.",
+    "pt": "Trabalho em um escritório."
+   },
+   {
+    "en": "The office is closed.",
+    "pt": "O escritório está fechado."
+   },
+   {
+    "en": "She left the office early.",
+    "pt": "Ela saiu do escritório cedo."
+   }
+  ]
+ },
+ {
+  "w": "reason",
+  "pt": [
+   "razão",
+   "motivo"
+  ],
+  "br": "RI-zen",
+  "ex": [
+   {
+    "en": "What's the reason?",
+    "pt": "Qual é o motivo?"
+   },
+   {
+    "en": "I have a good reason.",
+    "pt": "Tenho um bom motivo."
+   },
+   {
+    "en": "There is no reason to worry.",
+    "pt": "Não há motivo para se preocupar."
+   }
+  ]
+ },
+ {
+  "w": "experience",
+  "pt": [
+   "experiência"
+  ],
+  "br": "iks-PÍ-ri-ens",
+  "ex": [
+   {
+    "en": "It was a great experience.",
+    "pt": "Foi uma ótima experiência."
+   },
+   {
+    "en": "I have a lot of experience.",
+    "pt": "Tenho muita experiência."
+   },
+   {
+    "en": "Learning English is a good experience.",
+    "pt": "Aprender inglês é uma boa experiência."
+   }
+  ]
+ },
+ {
+  "w": "love",
+  "pt": [
+   "amor"
+  ],
+  "br": "lâv",
+  "ex": [
+   {
+    "en": "Love is important.",
+    "pt": "O amor é importante."
+   },
+   {
+    "en": "I feel your love.",
+    "pt": "Sinto seu amor."
+   },
+   {
+    "en": "Their love is strong.",
+    "pt": "O amor deles é forte."
+   }
+  ]
+ },
+ {
+  "w": "community",
+  "pt": [
+   "comunidade"
+  ],
+  "br": "ke-MIU-ni-ti",
+  "ex": [
+   {
+    "en": "This community is very friendly.",
+    "pt": "Esta comunidade é muito acolhedora."
+   },
+   {
+    "en": "I live in a small community.",
+    "pt": "Moro em uma pequena comunidade."
+   },
+   {
+    "en": "The community needs help.",
+    "pt": "A comunidade precisa de ajuda."
+   }
+  ]
+ },
+ {
+  "w": "minute",
+  "pt": [
+   "minuto"
+  ],
+  "br": "MI-nit",
+  "ex": [
+   {
+    "en": "Wait a minute.",
+    "pt": "Espere um minuto."
+   },
+   {
+    "en": "Give me five minutes.",
+    "pt": "Me dê cinco minutos."
+   },
+   {
+    "en": "It takes one minute.",
+    "pt": "Leva um minuto."
+   }
+  ]
+ },
+ {
+  "w": "moment",
+  "pt": [
+   "momento"
+  ],
+  "br": "MÔU-ment",
+  "ex": [
+   {
+    "en": "Wait a moment.",
+    "pt": "Espere um momento."
+   },
+   {
+    "en": "This is a special moment.",
+    "pt": "Este é um momento especial."
+   },
+   {
+    "en": "I remember that moment.",
+    "pt": "Lembro daquele momento."
+   }
+  ]
+ },
+ {
+  "w": "end",
+  "pt": [
+   "fim"
+  ],
+  "br": "énd",
+  "ex": [
+   {
+    "en": "This is the end.",
+    "pt": "Este é o fim."
+   },
+   {
+    "en": "The end of the story is sad.",
+    "pt": "O fim da história é triste."
+   },
+   {
+    "en": "Everything has an end.",
+    "pt": "Tudo tem um fim."
+   }
+  ]
+ },
+ {
+  "w": "beginning",
+  "pt": [
+   "começo",
+   "início"
+  ],
+  "br": "bi-GUI-ning",
+  "ex": [
+   {
+    "en": "This is just the beginning.",
+    "pt": "Este é apenas o começo."
+   },
+   {
+    "en": "I remember the beginning.",
+    "pt": "Lembro do começo."
+   },
+   {
+    "en": "The beginning was difficult.",
+    "pt": "O início foi difícil."
+   }
+  ]
+ },
+ {
+  "w": "evening",
+  "pt": [
+   "noite",
+   "fim de tarde"
+  ],
+  "br": "IV-ning",
+  "ex": [
+   {
+    "en": "I study in the evening.",
+    "pt": "Estudo à noite."
+   },
+   {
+    "en": "Have a nice evening.",
+    "pt": "Tenha uma boa noite."
+   },
+   {
+    "en": "We met yesterday evening.",
+    "pt": "Nós nos encontramos ontem à noite."
+   }
+  ]
+ },
+ {
+  "w": "bed",
+  "pt": [
+   "cama"
+  ],
+  "br": "béd",
+  "ex": [
+   {
+    "en": "I want to go to bed.",
+    "pt": "Quero ir para a cama."
+   },
+   {
+    "en": "My bed is comfortable.",
+    "pt": "Minha cama é confortável."
+   },
+   {
+    "en": "The cat is on the bed.",
+    "pt": "O gato está na cama."
+   }
+  ]
+ },
+ {
+  "w": "air",
+  "pt": [
+   "ar"
+  ],
+  "br": "ér",
+  "ex": [
+   {
+    "en": "The air is fresh.",
+    "pt": "O ar está fresco."
+   },
+   {
+    "en": "I need some fresh air.",
+    "pt": "Preciso de um pouco de ar fresco."
+   },
+   {
+    "en": "The air is cold today.",
+    "pt": "O ar está frio hoje."
+   }
+  ]
+ },
+ {
+  "w": "fire",
+  "pt": [
+   "fogo",
+   "incêndio"
+  ],
+  "br": "FÁI-er",
+  "ex": [
+   {
+    "en": "The fire is hot.",
+    "pt": "O fogo está quente."
+   },
+   {
+    "en": "They made a fire.",
+    "pt": "Eles fizeram uma fogueira."
+   },
+   {
+    "en": "The fire destroyed the house.",
+    "pt": "O incêndio destruiu a casa."
+   }
+  ]
+ },
+ {
+  "w": "light",
+  "pt": [
+   "luz"
+  ],
+  "br": "láit",
+  "ex": [
+   {
+    "en": "Turn on the light.",
+    "pt": "Acenda a luz."
+   },
+   {
+    "en": "The light is too bright.",
+    "pt": "A luz está muito forte."
+   },
+   {
+    "en": "I can see a light.",
+    "pt": "Consigo ver uma luz."
+   }
+  ]
+ },
+ {
+  "w": "mind",
+  "pt": [
+   "mente"
+  ],
+  "br": "máind",
+  "ex": [
+   {
+    "en": "Keep an open mind.",
+    "pt": "Mantenha a mente aberta."
+   },
+   {
+    "en": "It changed my mind.",
+    "pt": "Isso mudou minha opinião."
+   },
+   {
+    "en": "My mind is full of ideas.",
+    "pt": "Minha mente está cheia de ideias."
+   }
+  ]
+ },
+ {
+  "w": "dream",
+  "pt": [
+   "sonho"
+  ],
+  "br": "drim",
+  "ex": [
+   {
+    "en": "I had a strange dream.",
+    "pt": "Tive um sonho estranho."
+   },
+   {
+    "en": "Follow your dreams.",
+    "pt": "Siga seus sonhos."
+   },
+   {
+    "en": "My dream is to travel.",
+    "pt": "Meu sonho é viajar."
+   }
+  ]
+ },
+ {
+  "w": "hope",
+  "pt": [
+   "esperança"
+  ],
+  "br": "hôup",
+  "ex": [
+   {
+    "en": "Never lose hope.",
+    "pt": "Nunca perca a esperança."
+   },
+   {
+    "en": "I have hope for the future.",
+    "pt": "Tenho esperança no futuro."
+   },
+   {
+    "en": "Hope keeps us going.",
+    "pt": "A esperança nos mantém seguindo em frente."
+   }
+  ]
+ },
+ {
+  "w": "war",
+  "pt": [
+   "guerra"
+  ],
+  "br": "uór",
+  "ex": [
+   {
+    "en": "The war lasted many years.",
+    "pt": "A guerra durou muitos anos."
+   },
+   {
+    "en": "Nobody wants war.",
+    "pt": "Ninguém quer guerra."
+   },
+   {
+    "en": "The country is at war.",
+    "pt": "O país está em guerra."
+   }
+  ]
+ },
+ {
+  "w": "peace",
+  "pt": [
+   "paz"
+  ],
+  "br": "pis",
+  "ex": [
+   {
+    "en": "I just want peace.",
+    "pt": "Só quero paz."
+   },
+   {
+    "en": "Peace is important.",
+    "pt": "A paz é importante."
+   },
+   {
+    "en": "They want peace.",
+    "pt": "Eles querem paz."
+   }
+  ]
+ },
+ {
+  "w": "age",
+  "pt": [
+   "idade"
+  ],
+  "br": "êidj",
+  "ex": [
+   {
+    "en": "What is your age?",
+    "pt": "Qual é a sua idade?"
+   },
+   {
+    "en": "Age is just a number.",
+    "pt": "Idade é apenas um número."
+   },
+   {
+    "en": "At my age, I need more rest.",
+    "pt": "Na minha idade, preciso de mais descanso."
+   }
+  ]
+ },
+ {
+  "w": "level",
+  "pt": [
+   "nível"
+  ],
+  "br": "LÉ-vel",
+  "ex": [
+   {
+    "en": "My English level is improving.",
+    "pt": "Meu nível de inglês está melhorando."
+   },
+   {
+    "en": "This game has many levels.",
+    "pt": "Este jogo tem muitos níveis."
+   },
+   {
+    "en": "The water level is rising.",
+    "pt": "O nível da água está subindo."
+   }
+  ]
+ },
+ {
+  "w": "service",
+  "pt": [
+   "serviço",
+   "atendimento"
+  ],
+  "br": "SÂR-vis",
+  "ex": [
+   {
+    "en": "The service was excellent.",
+    "pt": "O atendimento foi excelente."
+   },
+   {
+    "en": "This service is free.",
+    "pt": "Este serviço é gratuito."
+   },
+   {
+    "en": "We need better service.",
+    "pt": "Precisamos de um serviço melhor."
+   }
+  ]
+ },
+ {
+  "w": "market",
+  "pt": [
+   "mercado"
+  ],
+  "br": "MÁR-ket",
+  "ex": [
+   {
+    "en": "I went to the market.",
+    "pt": "Fui ao mercado."
+   },
+   {
+    "en": "The market is growing.",
+    "pt": "O mercado está crescendo."
+   },
+   {
+    "en": "This product is new to the market.",
+    "pt": "Este produto é novo no mercado."
+   }
+  ]
+ },
+ {
+  "w": "health",
+  "pt": [
+   "saúde"
+  ],
+  "br": "hélth",
+  "ex": [
+   {
+    "en": "Health is more important than money.",
+    "pt": "Saúde é mais importante que dinheiro."
+   },
+   {
+    "en": "I care about my health.",
+    "pt": "Eu me preocupo com minha saúde."
+   },
+   {
+    "en": "Exercise is good for your health.",
+    "pt": "Exercícios fazem bem à sua saúde."
+   }
+  ]
+ },
+ {
+  "w": "future",
+  "pt": [
+   "futuro"
+  ],
+  "br": "FIU-tcher",
+  "ex": [
+   {
+    "en": "I think about my future.",
+    "pt": "Penso sobre meu futuro."
+   },
+   {
+    "en": "The future is uncertain.",
+    "pt": "O futuro é incerto."
+   },
+   {
+    "en": "We need to prepare for the future.",
+    "pt": "Precisamos nos preparar para o futuro."
+   }
+  ]
+ },
+ {
+  "w": "doubt",
+  "pt": [
+   "dúvida"
+  ],
+  "br": "dáut",
+  "ex": [
+   {
+    "en": "I have a doubt.",
+    "pt": "Tenho uma dúvida."
+   },
+   {
+    "en": "There is no doubt about it.",
+    "pt": "Não há dúvida sobre isso."
+   },
+   {
+    "en": "I still have some doubts.",
+    "pt": "Ainda tenho algumas dúvidas."
+   }
+  ]
+ },
+ {
+  "w": "result",
+  "pt": [
+   "resultado"
+  ],
+  "br": "ri-ZÂLT",
+  "ex": [
+   {
+    "en": "I am happy with the result.",
+    "pt": "Estou feliz com o resultado."
+   },
+   {
+    "en": "The result was unexpected.",
+    "pt": "O resultado foi inesperado."
+   },
+   {
+    "en": "We need a better result.",
+    "pt": "Precisamos de um resultado melhor."
+   }
+  ]
+ },
+ {
+  "w": "news",
+  "pt": [
+   "notícia",
+   "notícias"
+  ],
+  "br": "niuz",
+  "ex": [
+   {
+    "en": "I have good news.",
+    "pt": "Tenho boas notícias."
+   },
+   {
+    "en": "Did you hear the news?",
+    "pt": "Você ouviu a notícia?"
+   },
+   {
+    "en": "The news surprised me.",
+    "pt": "A notícia me surpreendeu."
+   }
+  ]
+ },
+ {
+  "w": "support",
+  "pt": [
+   "apoio",
+   "suporte"
+  ],
+  "br": "se-PÓRT",
+  "ex": [
+   {
+    "en": "Thank you for your support.",
+    "pt": "Obrigado pelo seu apoio."
+   },
+   {
+    "en": "I need your support.",
+    "pt": "Preciso do seu apoio."
+   },
+   {
+    "en": "The team gave me support.",
+    "pt": "A equipe me deu apoio."
+   }
+  ]
+ },
+ {
+  "w": "voice",
+  "pt": [
+   "voz"
+  ],
+  "br": "vóis",
+  "ex": [
+   {
+    "en": "I love your voice.",
+    "pt": "Amo sua voz."
+   },
+   {
+    "en": "She has a beautiful voice.",
+    "pt": "Ela tem uma voz bonita."
+   },
+   {
+    "en": "I heard a strange voice.",
+    "pt": "Ouvi uma voz estranha."
+   }
+  ]
+ }
+]

@@ -1,0 +1,803 @@
+[
+ {
+  "w": "How are you?",
+  "pt": [
+   "Como você está?"
+  ],
+  "br": "háu ár iu",
+  "ex": []
+ },
+ {
+  "w": "What's up?",
+  "pt": [
+   "E aí?"
+  ],
+  "br": "uáts âp",
+  "ex": []
+ },
+ {
+  "w": "How's it going?",
+  "pt": [
+   "Como vão as coisas?"
+  ],
+  "br": "háuz it GÔU-ing",
+  "ex": []
+ },
+ {
+  "w": "I'm doing well.",
+  "pt": [
+   "Estou bem."
+  ],
+  "br": "áim DU-ing uél",
+  "ex": []
+ },
+ {
+  "w": "Nice to meet you.",
+  "pt": [
+   "Prazer em conhecer você."
+  ],
+  "br": "náis tu mit iu",
+  "ex": []
+ },
+ {
+  "w": "Long time no see.",
+  "pt": [
+   "Quanto tempo!"
+  ],
+  "br": "lóng táim nôu si",
+  "ex": []
+ },
+ {
+  "w": "See you later.",
+  "pt": [
+   "Até mais tarde."
+  ],
+  "br": "si iu LÊI-ter",
+  "ex": []
+ },
+ {
+  "w": "Take care.",
+  "pt": [
+   "Se cuida."
+  ],
+  "br": "têik kér",
+  "ex": []
+ },
+ {
+  "w": "Have a good day.",
+  "pt": [
+   "Tenha um bom dia."
+  ],
+  "br": "hév a gud dêi",
+  "ex": []
+ },
+ {
+  "w": "What's going on?",
+  "pt": [
+   "O que está acontecendo?"
+  ],
+  "br": "uáts GÔU-ing án",
+  "ex": []
+ },
+ {
+  "w": "I don't know.",
+  "pt": [
+   "Eu não sei."
+  ],
+  "br": "ái dôunt nôu",
+  "ex": []
+ },
+ {
+  "w": "I have no idea.",
+  "pt": [
+   "Não faço ideia."
+  ],
+  "br": "ái hév nôu ai-DI-a",
+  "ex": []
+ },
+ {
+  "w": "I think so.",
+  "pt": [
+   "Acho que sim."
+  ],
+  "br": "ái thínk sôu",
+  "ex": []
+ },
+ {
+  "w": "I don't think so.",
+  "pt": [
+   "Acho que não."
+  ],
+  "br": "ái dôunt thínk sôu",
+  "ex": []
+ },
+ {
+  "w": "I guess so.",
+  "pt": [
+   "Acho que sim."
+  ],
+  "br": "ái gués sôu",
+  "ex": []
+ },
+ {
+  "w": "It depends.",
+  "pt": [
+   "Depende."
+  ],
+  "br": "it di-PÉNDZ",
+  "ex": []
+ },
+ {
+  "w": "That makes sense.",
+  "pt": [
+   "Isso faz sentido."
+  ],
+  "br": "dhét mêiks séns",
+  "ex": []
+ },
+ {
+  "w": "I get it.",
+  "pt": [
+   "Entendi."
+  ],
+  "br": "ái guét it",
+  "ex": []
+ },
+ {
+  "w": "I see.",
+  "pt": [
+   "Entendo."
+  ],
+  "br": "ái si",
+  "ex": []
+ },
+ {
+  "w": "You know what I mean?",
+  "pt": [
+   "Sabe o que quero dizer?"
+  ],
+  "br": "iu nôu uát ái min",
+  "ex": []
+ },
+ {
+  "w": "What do you mean?",
+  "pt": [
+   "O que você quer dizer?"
+  ],
+  "br": "uát du iu min",
+  "ex": []
+ },
+ {
+  "w": "Are you serious?",
+  "pt": [
+   "Você está falando sério?"
+  ],
+  "br": "ár iu SÍ-ri-es",
+  "ex": []
+ },
+ {
+  "w": "Are you kidding me?",
+  "pt": [
+   "Você está brincando comigo?"
+  ],
+  "br": "ár iu KI-ding mi",
+  "ex": []
+ },
+ {
+  "w": "No way!",
+  "pt": [
+   "Não acredito!"
+  ],
+  "br": "nôu uêi",
+  "ex": []
+ },
+ {
+  "w": "Really?",
+  "pt": [
+   "Sério?"
+  ],
+  "br": "RI-li",
+  "ex": []
+ },
+ {
+  "w": "Of course.",
+  "pt": [
+   "É claro."
+  ],
+  "br": "âv kórs",
+  "ex": []
+ },
+ {
+  "w": "Not really.",
+  "pt": [
+   "Na verdade, não."
+  ],
+  "br": "nát RI-li",
+  "ex": []
+ },
+ {
+  "w": "Absolutely.",
+  "pt": [
+   "Com certeza."
+  ],
+  "br": "É-bse-lut-li",
+  "ex": []
+ },
+ {
+  "w": "That's true.",
+  "pt": [
+   "Isso é verdade."
+  ],
+  "br": "dhéts tru",
+  "ex": []
+ },
+ {
+  "w": "You're right.",
+  "pt": [
+   "Você está certo."
+  ],
+  "br": "iur ráit",
+  "ex": []
+ },
+ {
+  "w": "I agree.",
+  "pt": [
+   "Eu concordo."
+  ],
+  "br": "ái a-GRI",
+  "ex": []
+ },
+ {
+  "w": "I disagree.",
+  "pt": [
+   "Eu discordo."
+  ],
+  "br": "ái dis-a-GRI",
+  "ex": []
+ },
+ {
+  "w": "I don't mind.",
+  "pt": [
+   "Eu não me importo."
+  ],
+  "br": "ái dôunt máind",
+  "ex": []
+ },
+ {
+  "w": "It doesn't matter.",
+  "pt": [
+   "Não importa."
+  ],
+  "br": "it DÂ-zent MÉ-ter",
+  "ex": []
+ },
+ {
+  "w": "That's fine.",
+  "pt": [
+   "Tudo bem."
+  ],
+  "br": "dhéts fáin",
+  "ex": []
+ },
+ {
+  "w": "No problem.",
+  "pt": [
+   "Sem problema."
+  ],
+  "br": "nôu PRÁ-blem",
+  "ex": []
+ },
+ {
+  "w": "Don't worry.",
+  "pt": [
+   "Não se preocupe."
+  ],
+  "br": "dôunt UÂ-ri",
+  "ex": []
+ },
+ {
+  "w": "It's okay.",
+  "pt": [
+   "Está tudo bem."
+  ],
+  "br": "its ôu-KÊI",
+  "ex": []
+ },
+ {
+  "w": "Never mind.",
+  "pt": [
+   "Deixa pra lá."
+  ],
+  "br": "NÉ-ver máind",
+  "ex": []
+ },
+ {
+  "w": "Forget about it.",
+  "pt": [
+   "Esqueça isso."
+  ],
+  "br": "fer-GUÉT a-BÁUT it",
+  "ex": []
+ },
+ {
+  "w": "Thank you so much.",
+  "pt": [
+   "Muito obrigado."
+  ],
+  "br": "thénk iu sôu mâtch",
+  "ex": []
+ },
+ {
+  "w": "I appreciate it.",
+  "pt": [
+   "Eu agradeço."
+  ],
+  "br": "ái a-PRI-chi-êit it",
+  "ex": []
+ },
+ {
+  "w": "You're welcome.",
+  "pt": [
+   "De nada."
+  ],
+  "br": "iur UÉL-kem",
+  "ex": []
+ },
+ {
+  "w": "My pleasure.",
+  "pt": [
+   "O prazer é meu."
+  ],
+  "br": "mái PLÉ-jer",
+  "ex": []
+ },
+ {
+  "w": "I'm sorry.",
+  "pt": [
+   "Desculpe."
+  ],
+  "br": "áim SÁ-ri",
+  "ex": []
+ },
+ {
+  "w": "I apologize.",
+  "pt": [
+   "Peço desculpas."
+  ],
+  "br": "ái a-PÁ-le-djaiz",
+  "ex": []
+ },
+ {
+  "w": "Excuse me.",
+  "pt": [
+   "Com licença."
+  ],
+  "br": "iks-KIUZ mi",
+  "ex": []
+ },
+ {
+  "w": "That's too bad.",
+  "pt": [
+   "Que pena."
+  ],
+  "br": "dhéts tu béd",
+  "ex": []
+ },
+ {
+  "w": "It happens.",
+  "pt": [
+   "Acontece."
+  ],
+  "br": "it HÉ-penz",
+  "ex": []
+ },
+ {
+  "w": "Don't mention it.",
+  "pt": [
+   "Não precisa agradecer."
+  ],
+  "br": "dôunt MÉN-chen it",
+  "ex": []
+ },
+ {
+  "w": "Let me see.",
+  "pt": [
+   "Deixe-me ver."
+  ],
+  "br": "lét mi si",
+  "ex": []
+ },
+ {
+  "w": "Let me know.",
+  "pt": [
+   "Me avise."
+  ],
+  "br": "lét mi nôu",
+  "ex": []
+ },
+ {
+  "w": "Give me a second.",
+  "pt": [
+   "Me dê um segundo."
+  ],
+  "br": "guiv mi a SÉ-kend",
+  "ex": []
+ },
+ {
+  "w": "Just a moment.",
+  "pt": [
+   "Só um momento."
+  ],
+  "br": "djâst a MÔU-ment",
+  "ex": []
+ },
+ {
+  "w": "Hold on.",
+  "pt": [
+   "Espere um pouco."
+  ],
+  "br": "hôuld án",
+  "ex": []
+ },
+ {
+  "w": "Wait a minute.",
+  "pt": [
+   "Espere um minuto."
+  ],
+  "br": "uêit a MI-nit",
+  "ex": []
+ },
+ {
+  "w": "Come on!",
+  "pt": [
+   "Vamos!",
+   "Ah, qual é!"
+  ],
+  "br": "kâm án",
+  "ex": []
+ },
+ {
+  "w": "Let's go!",
+  "pt": [
+   "Vamos!"
+  ],
+  "br": "léts gôu",
+  "ex": []
+ },
+ {
+  "w": "Hurry up!",
+  "pt": [
+   "Apresse-se!"
+  ],
+  "br": "HÂ-ri âp",
+  "ex": []
+ },
+ {
+  "w": "Calm down.",
+  "pt": [
+   "Acalme-se."
+  ],
+  "br": "kám dáun",
+  "ex": []
+ },
+ {
+  "w": "What's the matter?",
+  "pt": [
+   "Qual é o problema?"
+  ],
+  "br": "uáts dhe MÉ-ter",
+  "ex": []
+ },
+ {
+  "w": "What's wrong?",
+  "pt": [
+   "O que há de errado?"
+  ],
+  "br": "uáts róng",
+  "ex": []
+ },
+ {
+  "w": "Are you okay?",
+  "pt": [
+   "Você está bem?"
+  ],
+  "br": "ár iu ôu-KÊI",
+  "ex": []
+ },
+ {
+  "w": "I'm just kidding.",
+  "pt": [
+   "Estou só brincando."
+  ],
+  "br": "áim djâst KI-ding",
+  "ex": []
+ },
+ {
+  "w": "I'm serious.",
+  "pt": [
+   "Estou falando sério."
+  ],
+  "br": "áim SÍ-ri-es",
+  "ex": []
+ },
+ {
+  "w": "To be honest.",
+  "pt": [
+   "Para ser sincero."
+  ],
+  "br": "tu bi Á-nist",
+  "ex": []
+ },
+ {
+  "w": "Honestly speaking.",
+  "pt": [
+   "Falando honestamente."
+  ],
+  "br": "Á-nist-li SPI-king",
+  "ex": []
+ },
+ {
+  "w": "As far as I know.",
+  "pt": [
+   "Até onde eu sei."
+  ],
+  "br": "éz fár éz ái nôu",
+  "ex": []
+ },
+ {
+  "w": "By the way.",
+  "pt": [
+   "A propósito."
+  ],
+  "br": "bái dhe uêi",
+  "ex": []
+ },
+ {
+  "w": "Actually.",
+  "pt": [
+   "Na verdade."
+  ],
+  "br": "ÉK-tchu-e-li",
+  "ex": []
+ },
+ {
+  "w": "In my opinion.",
+  "pt": [
+   "Na minha opinião."
+  ],
+  "br": "in mái e-PÍN-ien",
+  "ex": []
+ },
+ {
+  "w": "For example.",
+  "pt": [
+   "Por exemplo."
+  ],
+  "br": "fór ig-ZÉM-pel",
+  "ex": []
+ },
+ {
+  "w": "In other words.",
+  "pt": [
+   "Em outras palavras."
+  ],
+  "br": "in Â-dher uârdz",
+  "ex": []
+ },
+ {
+  "w": "At least.",
+  "pt": [
+   "Pelo menos."
+  ],
+  "br": "ét list",
+  "ex": []
+ },
+ {
+  "w": "More or less.",
+  "pt": [
+   "Mais ou menos."
+  ],
+  "br": "mór ór lés",
+  "ex": []
+ },
+ {
+  "w": "So far, so good.",
+  "pt": [
+   "Até agora, tudo bem."
+  ],
+  "br": "sôu fár sôu gud",
+  "ex": []
+ },
+ {
+  "w": "Once in a while.",
+  "pt": [
+   "De vez em quando."
+  ],
+  "br": "uáns in a uáil",
+  "ex": []
+ },
+ {
+  "w": "All the time.",
+  "pt": [
+   "O tempo todo."
+  ],
+  "br": "ól dhe táim",
+  "ex": []
+ },
+ {
+  "w": "From time to time.",
+  "pt": [
+   "De tempos em tempos."
+  ],
+  "br": "frâm táim tu táim",
+  "ex": []
+ },
+ {
+  "w": "Right away.",
+  "pt": [
+   "Imediatamente."
+  ],
+  "br": "ráit a-UÊI",
+  "ex": []
+ },
+ {
+  "w": "As soon as possible.",
+  "pt": [
+   "O mais rápido possível."
+  ],
+  "br": "éz sun éz PÁ-se-bel",
+  "ex": []
+ },
+ {
+  "w": "In a hurry.",
+  "pt": [
+   "Com pressa."
+  ],
+  "br": "in a HÂ-ri",
+  "ex": []
+ },
+ {
+  "w": "I'm looking forward to it.",
+  "pt": [
+   "Estou ansioso por isso."
+  ],
+  "br": "áim LU-king FÓR-uerd tu it",
+  "ex": []
+ },
+ {
+  "w": "I can't wait.",
+  "pt": [
+   "Mal posso esperar."
+  ],
+  "br": "ái ként uêit",
+  "ex": []
+ },
+ {
+  "w": "It sounds good.",
+  "pt": [
+   "Parece bom."
+  ],
+  "br": "it sáundz gud",
+  "ex": []
+ },
+ {
+  "w": "Sounds like a plan.",
+  "pt": [
+   "Parece um bom plano."
+  ],
+  "br": "sáundz láik a plén",
+  "ex": []
+ },
+ {
+  "w": "That sounds great.",
+  "pt": [
+   "Isso parece ótimo."
+  ],
+  "br": "dhét sáundz grêit",
+  "ex": []
+ },
+ {
+  "w": "I'm not sure.",
+  "pt": [
+   "Não tenho certeza."
+  ],
+  "br": "áim nát chur",
+  "ex": []
+ },
+ {
+  "w": "I'm afraid so.",
+  "pt": [
+   "Receio que sim."
+  ],
+  "br": "áim a-FRÊID sôu",
+  "ex": []
+ },
+ {
+  "w": "I'm afraid not.",
+  "pt": [
+   "Receio que não."
+  ],
+  "br": "áim a-FRÊID nát",
+  "ex": []
+ },
+ {
+  "w": "It turns out...",
+  "pt": [
+   "Acontece que..."
+  ],
+  "br": "it târnz áut",
+  "ex": []
+ },
+ {
+  "w": "Here you go.",
+  "pt": [
+   "Aqui está."
+  ],
+  "br": "hír iu gôu",
+  "ex": []
+ },
+ {
+  "w": "There you go.",
+  "pt": [
+   "Aí está."
+  ],
+  "br": "dhér iu gôu",
+  "ex": []
+ },
+ {
+  "w": "What's the point?",
+  "pt": [
+   "Qual é o sentido?"
+  ],
+  "br": "uáts dhe póint",
+  "ex": []
+ },
+ {
+  "w": "Make yourself at home.",
+  "pt": [
+   "Sinta-se em casa."
+  ],
+  "br": "mêik ior-SÉLF ét hôum",
+  "ex": []
+ },
+ {
+  "w": "It's up to you.",
+  "pt": [
+   "Você que decide."
+  ],
+  "br": "its âp tu iu",
+  "ex": []
+ },
+ {
+  "w": "I'm on my way.",
+  "pt": [
+   "Estou a caminho."
+  ],
+  "br": "áim án mái uêi",
+  "ex": []
+ },
+ {
+  "w": "Keep in touch.",
+  "pt": [
+   "Mantenha contato."
+  ],
+  "br": "kip in tâtch",
+  "ex": []
+ },
+ {
+  "w": "That reminds me.",
+  "pt": [
+   "Isso me lembra..."
+  ],
+  "br": "dhét ri-MÁINDZ mi",
+  "ex": []
+ },
+ {
+  "w": "What a shame!",
+  "pt": [
+   "Que pena!"
+  ],
+  "br": "uát a chêim",
+  "ex": []
+ }
+]
